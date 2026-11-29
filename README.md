@@ -149,4 +149,4 @@ Nothing is ever sent to a real customer.
 
 **Built with:** Qwen through Alibaba Cloud Model Studio; [Qwen-Agent](https://github.com/QwenLM/Qwen-Agent), [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk), [openai](https://github.com/openai/openai-python), [python-dotenv](https://github.com/theskumar/python-dotenv), [openpyxl](https://openpyxl.readthedocs.io/); [React](https://react.dev/), [Vite](https://vite.dev/), [Tailwind CSS](https://tailwindcss.com/), [Radix UI](https://www.radix-ui.com/), [Sonner](https://sonner.emilkowal.ski/), [Lucide](https://lucide.dev/).
 
-Made for the 2026 L'Oréal Beauty Tech Hackathon. This is an independent student project: it is not affiliated with or endorsed by L'Oréal, and the sample shop, products and policies are fictional.
+Built for the 2026 L'Oréal Beauty Tech Hackathon. A student project, not an official L'Oréal product. The sample shop, products and policies are fictional.

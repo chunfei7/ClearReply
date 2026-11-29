@@ -151,4 +151,4 @@ python -m unittest discover -s tests
 
 **使用的技术：** 通义千问（阿里云百炼）；Qwen-Agent、MCP Python SDK、openai、python-dotenv、openpyxl；React、Vite、Tailwind CSS、Radix UI、Sonner、Lucide。完整链接见 [README.md](README.md)。
 
-本项目为 2026 欧莱雅美妆科技黑客松而作，是独立的学生项目，与欧莱雅无隶属或背书关系；示例店铺、商品和政策均为虚构。
+本项目为 2026 欧莱雅美妆科技黑客松而作的学生项目，并非欧莱雅官方产品。示例店铺、商品和政策均为虚构。
