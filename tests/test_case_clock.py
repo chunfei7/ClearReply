@@ -298,7 +298,7 @@ class CheckinTests(Base):
         self.assertEqual(followups.read_reply('好')['verdict'], 'unclear')
 
     def test_no_reply_closes_the_case_as_no_reply_not_as_recovered(self):
-        item = self.sent()                                       # S00005 has no scripted reply
+        item = self.sent()                                       # S10001 has no scripted reply
         self.assertEqual(followups.run_checkins(reader('recovered'))['closed_no_reply'], [])
         out = followups.run_checkins(reader('recovered'), minutes=followups.CHECKIN_WAIT_MINUTES + 1)
         self.assertEqual([r['id'] for r in out['closed_no_reply']], [item['id']])
@@ -612,7 +612,7 @@ class NoNewsNoMessageTests(Base):
         self.assertIn('已通过审核', followups.find(other['id'])['customer_updates'][-1]['text'])
 
     def test_the_first_update_still_goes_out_when_nothing_has_moved_since_the_chat(self):
-        self.add()                                                       # S00005: no routine status, nothing new
+        self.add()                                                       # S10001: no routine status, nothing new
         out = followups.run_clock(fake_model(GOOD_DRAFT), minutes=300)
         self.assertEqual(len(out['drafted_for_approval']), 1)
         self.assertEqual(out['no_change'], [])
@@ -633,7 +633,7 @@ class WaitSamplesCanBeAnalysed(unittest.TestCase):
 
 
 class ResendParcelTests(unittest.TestCase):
-    """S00004: the order's courier record is the wrong-shade parcel; the exchange has its own waybill and no record."""
+    """S10004: the order's courier record is the wrong-shade parcel; the exchange has its own waybill and no record."""
 
     def setUp(self):
         case = next(c for c in backend.load_dataset()['cases'] if c['id'] == 'S10004')

@@ -1,7 +1,7 @@
 """Reuse an unchanged workstation analysis instead of paying for the same Qwen run again.
 
 Used only by the workstation UI routes. Official evaluation and comparison runs never
-call this module, and the store lives outside evaluation/ and outside the web root.
+call this module, and the store lives outside the web root.
 
 A saved result is reused only when every input that could change the model's answer is
 unchanged: the evidence visible at the cutoff (including image bytes and retrieved

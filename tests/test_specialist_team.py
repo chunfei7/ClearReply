@@ -228,7 +228,7 @@ class EndToEnd(unittest.TestCase):
 
     def test_team_board_index_gives_warehouse_and_shared_batches_without_held_out_cases(self):
         import business_records as br
-        held_out = {'S00018', 'S00009', 'S00012', 'S00026', 'S00028', 'S00070', 'S00092', 'S00095'}
+        held_out = {'S10003', 'S10005'}     # any chats kept back as a test set
         index = br.operations_index(held_out)
         self.assertTrue(index['synthetic'])
         self.assertFalse(held_out & set(index['by_case']))

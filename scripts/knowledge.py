@@ -48,7 +48,7 @@ def approved_url(url):
     return parsed.scheme == 'https' and (host in APPROVED_HOSTS or host.endswith('.gov.cn'))
 
 
-# Agreed by Chunfei and Youxuan on 2 October 2026, before Step 17b; reused unchanged for Step 19.
+# The date rule: which sources may be used for a chat on a given date.
 DATE_RULE = ('Laws and regulations must be in force on the case date (effective_from). Other sources are a current '
              'reference library: no case-date filter, but they must be within their review date and exact scope. '
              'Chat and order records keep the strict cutoff.')

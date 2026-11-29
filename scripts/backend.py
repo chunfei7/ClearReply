@@ -1,6 +1,6 @@
-"""Local Service Studio backend with a time-aware Qwen analysis endpoint.
+"""Local ClearReply backend with a time-aware Qwen analysis endpoint.
 
-Run from the Service Studio directory:
+Run from the project folder:
     python scripts/backend.py
 
 This server binds to localhost, serves dist/, and exposes:
@@ -348,7 +348,7 @@ def growth_draft_call(messages):
     return done.choices[0].message.content, usage
 
 
-# single: one Qwen call. multi-agent-v1: router + one specialist (PR 34).
+# single: one Qwen call. multi-agent-v1: router + one specialist.
 # multi-agent-v2: Qwen-Agent orchestrator + any number of specialists with their own MCP tools (specialist_team.py).
 WORKFLOWS = {"single", "multi-agent-v1", "multi-agent-v2"}
 
@@ -1115,7 +1115,7 @@ def main() -> None:
         raise SystemExit("For safety, this prototype only binds to localhost")
     handler = partial(ServiceStudioHandler, directory=str(DIST))
     server = ThreadingHTTPServer((args.host, args.port), handler)
-    print(f"Service Studio + Qwen backend: http://{args.host}:{args.port}", flush=True)
+    print(f"ClearReply backend: http://{args.host}:{args.port}", flush=True)
     print("Health check: /api/health", flush=True)
     try:
         # First run of a fresh copy: start from the saved demo start (demo-start/), so the samples and 重置演示 work at once.

@@ -47,13 +47,13 @@ class MultiAgentTests(unittest.TestCase):
 
     def test_official_experiment_rejected(self):
         with patch.object(backend,'analyse_case') as run:
-            response = post({'case_id':'S00005','workflow':'multi-agent-v1','log':'official'})
+            response = post({'case_id':'S10001','workflow':'multi-agent-v1','log':'official'})
         self.assertEqual(response['status'],400)
         run.assert_not_called()
 
     def test_practice_uses_workflow_scoped_saved_results(self):
         with patch.object(backend,'analyse_case',return_value={}) as run, patch('result_reuse.run', side_effect=lambda *a, **k: a[5]()) as reuse:
-            response=post({'case_id':'S00005','workflow':'multi-agent-v1','log':'practice','reuse':'prefer'})
+            response=post({'case_id':'S10001','workflow':'multi-agent-v1','log':'practice','reuse':'prefer'})
         self.assertEqual(response['status'],200)
         self.assertEqual(reuse.call_args.kwargs['workflow'], 'multi-agent-v1')
         self.assertFalse(reuse.call_args.kwargs['review_enabled'])

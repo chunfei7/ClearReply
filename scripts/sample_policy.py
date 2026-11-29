@@ -1,8 +1,8 @@
 """Sample shop policy lines for staff, looked up by keyword in the customer's own messages.
 
 The lines are a general industry reference written by the team (knowledge/sample_policy.json), never official
-brand policy. They are shown to staff beside the draft and are never sent to Qwen: in the Gate 1 test of
-4 October 2026 (evaluation/scoring/20261004-gate1-version2) Qwen turned a line into a promise to the customer.
+brand policy. They are shown to staff beside the draft and are never sent to Qwen: in an early test
+Qwen turned a line into a promise to the customer.
 A line the customer may be told carries a sentence written in advance, which staff can add to the reply after
 checking that it applies. No embeddings, network access or model calls.
 """

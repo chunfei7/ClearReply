@@ -37,14 +37,14 @@ class WorkstationLogModeTests(unittest.TestCase):
 
     def test_practice_run_logs_outside_evaluation(self):
         with patch.object(backend, 'analyse_case', return_value=dict(FAKE)) as model:
-            sent = post({'case_id': 'S00005', 'reuse': 'prefer', 'log': 'practice'})
+            sent = post({'case_id': 'S10001', 'reuse': 'prefer', 'log': 'practice'})
         self.assertEqual(model.call_args.kwargs['trace_directory'], backend.ROOT / 'workstation-runs')
         self.assertEqual(sent['data']['log_mode'], 'practice')
 
     def test_official_run_keeps_evaluation_log_and_never_reuses(self):
         with patch.object(backend, 'analyse_case', return_value=dict(FAKE)) as model:
-            post({'case_id': 'S00005', 'reuse': 'prefer', 'log': 'practice'})
-            sent = post({'case_id': 'S00005', 'reuse': 'prefer', 'log': 'official'})
+            post({'case_id': 'S10001', 'reuse': 'prefer', 'log': 'practice'})
+            sent = post({'case_id': 'S10001', 'reuse': 'prefer', 'log': 'official'})
         self.assertEqual(model.call_count, 2)
         self.assertIsNone(model.call_args.kwargs['trace_directory'])
         self.assertFalse(sent['data']['reuse']['reused'])
@@ -52,20 +52,20 @@ class WorkstationLogModeTests(unittest.TestCase):
 
     def test_practice_reuses_without_model_call(self):
         with patch.object(backend, 'analyse_case', return_value=dict(FAKE)) as model:
-            post({'case_id': 'S00005', 'reuse': 'prefer', 'log': 'practice'})
-            sent = post({'case_id': 'S00005', 'reuse': 'prefer', 'log': 'practice'})
+            post({'case_id': 'S10001', 'reuse': 'prefer', 'log': 'practice'})
+            sent = post({'case_id': 'S10001', 'reuse': 'prefer', 'log': 'practice'})
         self.assertEqual(model.call_count, 1)
         self.assertTrue(sent['data']['reuse']['reused'])
 
     def test_default_request_unchanged(self):
         with patch.object(backend, 'analyse_case', return_value=dict(FAKE)) as model:
-            sent = post({'case_id': 'S00005'})
+            sent = post({'case_id': 'S10001'})
         self.assertIsNone(model.call_args.kwargs['trace_directory'])
         self.assertNotIn('reuse', sent['data'])
 
     def test_invalid_log_mode_rejected_without_model_call(self):
         with patch.object(backend, 'analyse_case') as model:
-            sent = post({'case_id': 'S00005', 'log': 'somewhere'})
+            sent = post({'case_id': 'S10001', 'log': 'somewhere'})
         model.assert_not_called()
         self.assertEqual(sent['status'], 400)
 

@@ -52,7 +52,7 @@ class SourceLinkTests(unittest.TestCase):
                     self.assertIn(str(attachment['messageId']), message_ids, case['id'])
 
     def test_model_evidence_maps_to_the_displayed_source_row(self):
-        """For every development case at its cutoff, each evidence ID the model may cite opens the same sheet row the UI shows."""
+        """For every chat with a reviewed cut-off, each evidence ID the model may cite opens the same sheet row the UI shows."""
         cases = {c['id']: c for c in DATA['cases']}
         for case_id, cutoff in backend.DEFAULT_DEMO_CUTOFFS.items():
             prepared = backend.prepare_case(case_id, cutoff)

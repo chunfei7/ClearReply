@@ -1,4 +1,4 @@
-"""Step 17b: Chinese consumer-rights and cosmetics-safety rules. Local data only; no Qwen calls."""
+"""Chinese consumer-rights and cosmetics-safety rules (knowledge/sources.json). Local data only; no Qwen calls."""
 import json
 import sys
 import tempfile
@@ -35,7 +35,7 @@ class CatalogueTests(unittest.TestCase):
             self.assertTrue(row['limitations'])
 
     def test_rule_versions_checked_for_case_date(self):
-        """Agreed 17b rule: each copied law version was in force on the case date (5 May 2026)."""
+        """Each copied law version was in force on the case date."""
         data, _ = knowledge.catalogue(ROOT)
         for row in (r for r in data['sources'] if r['kind'] in knowledge.RULE_KINDS):
             check = row.get('in_force_check') or {}
@@ -94,7 +94,7 @@ PART_B = {'KB-CN-CPLIR-PROMISE', 'KB-CN-CPLIR-LIVESTREAM', 'KB-CN-CPLIR-REFUND',
 
 
 class PartBSourceTests(unittest.TestCase):
-    """Step 17b Part B: 18 laws and regulations plus 4 official guidance pages, all general Chinese sources."""
+    """18 laws and regulations plus 4 official guidance pages, all general Chinese sources."""
     def rows(self):
         data, _ = knowledge.catalogue(ROOT)
         return {r['id']: r for r in data['sources'] if r['id'] in PART_B}
@@ -120,7 +120,7 @@ class PartBSourceTests(unittest.TestCase):
 
 
     def test_shopping_words_and_product_names_do_not_pull_in_rules(self):
-        """PR #17 review: one shopping word or a fictional product name must not retrieve an unrelated law."""
+        """One shopping word or a fictional product name must not retrieve an unrelated law."""
         for query in ('送朋友的，想买个套装，哪套好', '赠品别再漏发了', '再买一支能凑到满减吗'):
             with self.subTest(query=query):
                 self.assertNotIn('KB-CN-7DAY-REFUND', ids(query))

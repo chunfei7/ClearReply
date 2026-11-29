@@ -14,7 +14,7 @@ class StaffPracticeTests(unittest.TestCase):
 
     def test_cannot_run_official_case(self):
         with patch.object(staff_practice.backend, 'analyse_case') as model:
-            with self.assertRaises(ValueError): staff_practice.analyse('S00005')
+            with self.assertRaises(ValueError): staff_practice.analyse('S10001')
             model.assert_not_called()
 
     def test_fixed_cutoff_and_separate_log_directory(self):

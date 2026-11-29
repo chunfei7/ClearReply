@@ -37,7 +37,7 @@ def post(payload):
 class ApiFailureTests(unittest.TestCase):
     def check(self, exc, status, words):
         with patch.object(backend, 'analyse_case', side_effect=exc):
-            sent = post({'case_id': 'S00005'})
+            sent = post({'case_id': 'S10001'})
         self.assertEqual(sent['status'], status)
         self.assertTrue(sent['data']['nothing_sent'])
         for word in words:
@@ -81,7 +81,7 @@ class ApiFailureTests(unittest.TestCase):
             with patch.object(backend, 'ROOT', Path(temp)), \
                     patch.object(backend, '_analyse_case', side_effect=RuntimeError('boom')):
                 with self.assertRaises(RuntimeError) as caught:
-                    backend.analyse_case('S00005', trace_directory=temp)
+                    backend.analyse_case('S10001', trace_directory=temp)
             run_id = caught.exception.run_id
             trace = json.loads((Path(temp) / run_id / 'trace.json').read_text(encoding='utf-8'))
             self.assertEqual(trace['status'], 'failed')
@@ -92,7 +92,7 @@ class ApiFailureTests(unittest.TestCase):
                 patch.object(result_reuse, 'STORE', Path(temp) / 'store'), \
                 patch.object(result_reuse, 'fingerprint', return_value=('b' * 64, {})), \
                 patch.object(backend, 'analyse_case', side_effect=APITimeoutError(request=REQUEST)):
-            sent = post({'case_id': 'S00005', 'reuse': 'prefer', 'log': 'practice'})
+            sent = post({'case_id': 'S10001', 'reuse': 'prefer', 'log': 'practice'})
             self.assertEqual(sent['status'], 504)
             self.assertFalse((Path(temp) / 'store').exists())
 

@@ -24,7 +24,7 @@ class DemoTests(unittest.TestCase):
         self.assertEqual(c['messages'][0]['关联订单号'],demo_store.fixture()['order_id'])
         self.assertEqual(c['orders'][0]['订单号'],demo_store.fixture()['order_id'])
         with patch.object(mcp_demo,'run') as run:
-            with self.assertRaises(ValueError):mcp_demo.workstation_run('S00005',True)
+            with self.assertRaises(ValueError):mcp_demo.workstation_run('S10001',True)
             with self.assertRaises(ValueError):mcp_demo.workstation_run(c['id'],False)
             run.assert_not_called()
 

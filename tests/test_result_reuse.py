@@ -76,7 +76,7 @@ class ResultReuseTests(unittest.TestCase):
 
     def test_official_case_rejected_before_lookup(self):
         with self.assertRaises(ValueError):
-            staff_practice.saved('S00005')
+            staff_practice.saved('S10001')
 
 
 if __name__ == '__main__':

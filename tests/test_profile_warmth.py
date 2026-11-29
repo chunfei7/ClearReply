@@ -1,4 +1,4 @@
-"""Customer profile line (dist/profile-card.js) and warmth check phrases (dist/creative.js), 3 Oct 2026.
+"""Customer profile line (dist/profile-card.js) and warmth check phrases (react/src/lib/replycheck.js).
 Synthetic text only; skipped if Node.js is not installed."""
 import json
 import re
@@ -46,7 +46,7 @@ class ProfileFactsTests(unittest.TestCase):
 class WarmthPhraseTests(unittest.TestCase):
     """The waiting sentence our own prompt asks for must not count as a template phrase."""
     def setUp(self):
-        src = (DIST / 'creative.js').read_text(encoding='utf-8')
+        src = (DIST.parent / 'react/src/lib/replycheck.js').read_text(encoding='utf-8')
         m = re.search(r'const TEMPLATE_PHRASES = /(.+?)/g;', src)
         self.assertIsNotNone(m)
         self.pattern = re.compile(m.group(1))

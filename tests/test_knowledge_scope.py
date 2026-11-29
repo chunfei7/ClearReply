@@ -1,5 +1,4 @@
 """Extra retrieval-scope checks for Section 6. Local data only; no Qwen calls."""
-import glob
 import json
 import sys
 import unittest
@@ -50,18 +49,6 @@ class KnowledgeScopeTests(unittest.TestCase):
             self.assertIn('Not an approved refund policy', row['limitations'])
         self.assertIn('Do not treat website terms as transaction policies', knowledge.RAG_PROMPT)
 
-    def test_no_reference_answer_text_in_knowledge_base(self):
-        """No 30-character run of the knowledge base appears in the evaluation reference documents (read only)."""
-        data, _ = knowledge.catalogue(ROOT)
-        kb = ' '.join(r['title'] + ' ' + r['summary'] + ' ' + r['limitations'] + ' ' + ' '.join(r['keywords']) for r in data['sources'])
-        windows = {kb[i:i + 30] for i in range(len(kb) - 29)}
-        files = glob.glob(str(ROOT / 'evaluation/owner-review-v1/*.md')) + [str(ROOT / 'evaluation/YOUXUAN_REFERENCE_DRAFTS.md')]
-        for name in files:
-            if not Path(name).is_file():
-                continue
-            text = Path(name).read_text(encoding='utf-8')
-            overlap = [text[i:i + 30] for i in range(len(text) - 29) if text[i:i + 30] in windows]
-            self.assertEqual(overlap, [], name)
 
 
 if __name__ == '__main__':

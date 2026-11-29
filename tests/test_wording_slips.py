@@ -1,4 +1,4 @@
-"""Reply wording slips found in 17b round 3 (also seen with RAG off), the health risk floor, and the grounding check.
+"""Reply wording slips found in testing, the health risk floor, and the grounding check.
 No Qwen calls."""
 import sys
 import unittest
@@ -9,7 +9,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import backend
 import test_rag_safety
 from test_step16_guardrails import run
-from test_step16_prompts import review_prompt
+from test_prompt_rules import review_prompt
 
 
 def reply(text, **kw):

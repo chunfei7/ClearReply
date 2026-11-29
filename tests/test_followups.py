@@ -81,7 +81,7 @@ class FollowupTests(unittest.TestCase):
 
     def test_owner_status_and_next_action_are_logged(self):
         item = self.add()
-        item = followups.update({'id': item['id'], 'owner': 'Youxuan', 'status': 'in_progress', 'next_action': 'Check refund records'})
+        item = followups.update({'id': item['id'], 'owner': 'Alex', 'status': 'in_progress', 'next_action': 'Check refund records'})
         changes = ' | '.join(h['change'] for h in item['history'])
         self.assertIn('Owner set', changes)
         self.assertIn('in_progress', changes)
@@ -93,7 +93,7 @@ class FollowupTests(unittest.TestCase):
             'service_priority': {'level': 'high', 'evidence_ids': [MSG]}, 'potential_risk': {'level': 'medium', 'evidence_ids': []},
             'outstanding_issue': 'Refund delayed'}}}
         (result_reuse.STORE / ('a' * 64 + '.json')).write_text(json.dumps(record), encoding='utf-8')
-        low = {'saved_utc': '2026-10-01T00:00:00+00:00', 'result': {'case_id': 'S00002', 'analysis': {
+        low = {'saved_utc': '2026-10-01T00:00:00+00:00', 'result': {'case_id': 'S10010', 'analysis': {
             'service_priority': {'level': 'low'}, 'potential_risk': {'level': 'low'}}}}
         (result_reuse.STORE / ('b' * 64 + '.json')).write_text(json.dumps(low), encoding='utf-8')
         suggestions = followups.suggestions()

@@ -40,7 +40,7 @@ class RealChats(unittest.TestCase):
     def test_held_out_test_cases_never_appear(self):
         seen = {r['case_id'] for r in self.board['not_recovered_rows'] + self.board['waiting_rows']}
         self.assertFalse(seen & rc.HELD_OUT)
-        self.assertIsNone(rc.for_case('S00018'))
+        self.assertIsNone(rc.for_case('S99999'))
 
 
 

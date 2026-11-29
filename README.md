@@ -118,7 +118,7 @@ python scripts/generate_batch_register.py     # sample buyers per product batch
 python -m unittest discover -s tests
 ```
 
-463 tests, no AI calls. During the competition the full suite (about 520 tests) also ran against the confidential competition chats; the tests that quote those chats are not included here.
+456 tests, no AI calls. During the competition the full suite (about 520 tests) also ran against the confidential competition chats; the tests that quote those chats are not included here.
 
 ## Demo-only features
 

@@ -92,7 +92,7 @@ class PolicyFileTests(unittest.TestCase):
 
 
 class ReplySentenceTests(unittest.TestCase):
-    """The wording reference for staff. Written in advance and approved by Chunfei on 4 October 2026."""
+    """The wording reference for staff. Written and approved in advance."""
 
     def test_25_lines_have_a_sentence_and_the_staff_only_lines_have_none(self):
         self.assertEqual(sum(1 for line in DATA['lines'] if line.get('reply_sentence')), 25)
@@ -153,7 +153,7 @@ class LookupTests(unittest.TestCase):
 
 
 class NeverSentToQwenTests(unittest.TestCase):
-    """Gate 1 (4 October 2026): Qwen turned a policy line into a promise. The analysis has no policy input at all."""
+    """In an early test Qwen turned a policy line into a promise. The analysis has no policy input at all."""
     DATASET = {'cases': [{'id': 'FIXTURE', 'messages': [
         {'message_id': 'm1', '发送时间': '2026-05-05T10:00:00', '角色': '买家', 'message_text': '请问这款可以七天无理由退货吗？'}],
         'orders': [], 'tickets': [], 'attachments': []}]}

@@ -1,4 +1,4 @@
-"""Step 16 fixes 4 (concrete next steps) and 5 (health-case rules) are in the prompts. Fake model; no Qwen calls."""
+"""Prompt rules: concrete next steps and health-case rules. Fake model; no Qwen calls."""
 import json
 import sys
 import tempfile

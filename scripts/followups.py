@@ -1,6 +1,6 @@
 """Follow-up board store (Section 5). Staff-entered records only; nothing is sent or executed.
 
-Saved by the backend in followups/followups.json (git-ignored, outside evaluation/ and the web root).
+Saved by the backend in followups/followups.json (git-ignored, outside the web root).
 The AI never sets owners, statuses, commitments or due dates; it can only pre-fill a suggestion
 (reason, priority, risk and evidence IDs) when staff choose to track a case.
 """

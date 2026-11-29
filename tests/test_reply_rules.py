@@ -1,4 +1,4 @@
-"""Step 16 round 2: fixes for what Step 17 found. Fake model and local fixtures only; no Qwen calls."""
+"""Reply rules and guardrail fixes. Fake model and local fixtures only; no Qwen calls."""
 import hashlib
 import json
 import sys
@@ -15,7 +15,7 @@ import test_evaluation_plumbing as plumbing
 from multimodal import attach_images
 from priority_definitions import PRIORITY_DEFINITIONS
 from test_step16_guardrails import run
-from test_step16_prompts import review_prompt
+from test_prompt_rules import review_prompt
 
 
 class ReplyStylePromptTests(unittest.TestCase):
@@ -142,7 +142,7 @@ class OnlyNewProductTests(unittest.TestCase):
 
 
 class Round3Tests(unittest.TestCase):
-    """Round 3: gaps found in Step 17 round 2."""
+    """More guardrail gaps found in testing."""
     def reply(self, text, **kw):
         return run(draft_reply=text, **kw)[0]['draft_reply']
 
@@ -187,8 +187,8 @@ class Round3Tests(unittest.TestCase):
         self.assertIn('如“确保…送达”', review_prompt())
 
 
-class ReviewFixesPR13Tests(unittest.TestCase):
-    """Fixes from the code review of PR #13."""
+class ReviewFixesTests(unittest.TestCase):
+    """Fixes from a code review."""
     def reply(self, text):
         return run(draft_reply=text)[0]['draft_reply']
 

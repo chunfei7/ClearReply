@@ -31,25 +31,25 @@ class DuplicateRunTests(unittest.TestCase):
         backend.RUNNING_CASES.clear()
 
     def test_second_request_for_a_running_case_is_refused_without_model_call(self):
-        backend.RUNNING_CASES.add('S00005')
+        backend.RUNNING_CASES.add('S10001')
         with patch.object(backend, 'analyse_case') as model:
-            sent = post({'case_id': 'S00005'})
+            sent = post({'case_id': 'S10001'})
         model.assert_not_called()
         self.assertEqual(sent['status'], 409)
         self.assertTrue(sent['data']['nothing_sent'])
 
     def test_other_cases_are_not_blocked_and_lock_is_released(self):
-        backend.RUNNING_CASES.add('S00006')
+        backend.RUNNING_CASES.add('S10006')
         with patch.object(backend, 'analyse_case', return_value=dict(FAKE)) as model:
-            sent = post({'case_id': 'S00005'})
+            sent = post({'case_id': 'S10001'})
         self.assertEqual(sent['status'], 200)
         model.assert_called_once()
-        self.assertEqual(backend.RUNNING_CASES, {'S00006'})
+        self.assertEqual(backend.RUNNING_CASES, {'S10006'})
 
     def test_lock_is_released_after_a_failure(self):
         with patch.object(backend, 'analyse_case', side_effect=RuntimeError('boom')):
-            post({'case_id': 'S00005'})
-        self.assertNotIn('S00005', backend.RUNNING_CASES)
+            post({'case_id': 'S10001'})
+        self.assertNotIn('S10001', backend.RUNNING_CASES)
 
 
 class PriceConfigTests(unittest.TestCase):
@@ -76,7 +76,7 @@ class TimingTests(unittest.TestCase):
     def test_elapsed_seconds_reported(self):
         with tempfile.TemporaryDirectory() as temp, patch.object(backend, 'ROOT', Path(temp)), \
                 patch.object(backend, '_analyse_case', return_value={'usage': {}}):
-            result = backend.analyse_case('S00005', trace_directory=temp)
+            result = backend.analyse_case('S10001', trace_directory=temp)
         self.assertIsInstance(result['elapsed_seconds'], float)
 
 

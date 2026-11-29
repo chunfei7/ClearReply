@@ -1,32 +1,31 @@
-# 示例店铺政策 — Sample shop policy (version 2, 4 October 2026)
+# 示例店铺政策 — Sample shop policy
 
 **行业通用参考，非欧莱雅官方政策**
 (General industry reference, not L'Oréal's official policy.)
 
 This is the readable copy of `knowledge/sample_policy.json`, which the system reads. A test checks that every line here matches that file.
 
-## Why it exists and what allows it
+## Why it exists
 
-- The competition data has no shop rules for returns, refunds or shipping, so the frozen system can only answer "we will check".
-- The brief lets teams add scenario data from public industry material. The organiser confirmed in the DingTalk group on 4 October 2026 that shop rules may be added from common beauty e-commerce practice, labelled "行业通用参考". Chunfei states that this covers pre-sale and points as well; the question he asked named returns, refunds and shipping.
-- The five extra topics (gifts, price protection, genuine check, invoices, livestream promises) were chosen from the topic labels of all 138 cases. No unused conversation was read.
+- The sample chats have no shop rules for returns, refunds or shipping, so without these lines the system could only answer "we will check".
+- The lines are written by the team from common beauty e-commerce practice and public sources, and labelled 行业通用参考 (general industry reference).
 
-## Rules it was written by (agreed by Chunfei, 4 October 2026)
+## How the lines were written
 
 1. Our own words, never copied text. Each line names its sources.
 2. Where sources differ, the safer one is taken (for example 7 days, not one retailer's 14).
 3. Written from the sources only, not shaped to fit a test case.
 4. Each line is marked "may be told" (staff may add its sentence to the reply) or "staff-only" (shown to staff, with no sentence to add).
-5. Parts that clash with the existing reply checks are staff-only notes: possible deductions, causes of a delay, and reasons a gift or a price difference may not apply.
+5. Parts that clash with the reply checks are staff-only notes: possible deductions, causes of a delay, and reasons a gift or a price difference may not apply.
 
 ## How the system uses it
 
-- **The lines are for staff only and are never sent to Qwen.** In the Gate 1 test of 4 October 2026, Qwen received a line and promised an exchange, so that design was not adopted (`evaluation/scoring/20261004-gate1-version2/GATE1_SCORES.md`).
-- The address `GET /api/policy-lines?case_id=…` reads only the customer's messages up to the stopping point and returns at most 3 lines, found by keyword. It makes no Qwen call.
+- **The lines are for staff only and are never sent to the AI as text to reuse.** In an early test the AI turned a line into a promise to the customer, so that design was not adopted.
+- The address `GET /api/policy-lines?case_id=…` reads only the customer's messages up to the stopping point and returns at most 3 lines, found by keyword. It makes no AI call.
 - The website shows the lines beside the draft, marked as not seen by the AI.
-- A line marked "may be told" has a sentence written in advance ("Sentence staff can add" below). It is a wording reference only: the website shows the line itself, read-only, and adds nothing to the reply. Staff write and send the reply themselves, after checking that the line applies to this customer's order.
+- A line marked "may be told" has a sentence written in advance ("Sentence staff can add" below). It is a wording reference only: the website shows the line, read-only, and adds nothing to the reply. Staff write and send the reply themselves, after checking that the line applies to this customer's order.
 - A line is a general rule. It never decides by itself whether a customer or an order qualifies; a person does.
-- Review date: the sources were checked on 4 October 2026. After 3 November 2026 the address returns no lines until they are re-checked.
+- Review date: the sources were checked on 4 October 2026. After the review date in the JSON file (`review_by`), the lines are withheld until they are checked again.
 
 ## 退换货 (Returns and exchanges)
 

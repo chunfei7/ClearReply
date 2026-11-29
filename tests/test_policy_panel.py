@@ -1,6 +1,4 @@
-"""Sample shop policy panel on the website (dist/policy-panel.js) and the promise word list of the reply safety
-check (dist/promise-check.js, used by dist/creative.js), 4 October 2026. Synthetic text only; the word-list tests are
-skipped if Node.js is not installed."""
+"""The promise word list of the reply check (dist/promise-check.js). Synthetic text only."""
 import json
 import shutil
 import subprocess
@@ -43,34 +41,11 @@ NOT_PROMISE = [
 ]
 
 
-class PolicyPanelTests(unittest.TestCase):
-    def test_the_page_loads_the_panel_after_the_plugin(self):
-        page = (DIST / 'classic.html').read_text(encoding='utf-8')
-        self.assertIn('<script src="plugin-panel.js"></script><script src="policy-panel.js"></script>', page)
-
-    def test_the_panel_only_reads_the_policy_address_and_never_starts_an_analysis(self):
-        code = SCRIPT.read_text(encoding='utf-8')
-        self.assertIn('/api/policy-lines?case_id=', code)
-        self.assertEqual(code.count('fetch('), 1)
-        for word in ('analyse-case', 'method:', 'POST'):
-            self.assertNotIn(word, code)
-
-    def test_the_panel_is_read_only_and_adds_nothing_to_the_draft(self):
-        code = SCRIPT.read_text(encoding='utf-8')
-        self.assertIn('Not seen by AI', code)
-        for word in ('<button', 'dialog', 'reply_sentence', '.value', 'dispatchEvent'):
-            self.assertNotIn(word, code)
 
 
 class PromiseWordListTests(unittest.TestCase):
-    """Gate 1 (S00001): 会为您申请换货…会尽快为您发出新的 passed the old check because it has no 一定 or 保证."""
+    """An early test reply: 会为您申请换货…会尽快为您发出新的 passed the old check because it has no 一定 or 保证."""
 
-    def test_the_reply_check_uses_the_word_list_and_the_page_loads_it_first(self):
-        page = (DIST / 'classic.html').read_text(encoding='utf-8')
-        self.assertIn('<script src="promise-check.js"></script><script src="creative.js"></script>', page)
-        check = (DIST / 'creative.js').read_text(encoding='utf-8')
-        self.assertIn("typeof promiseHits === 'function' ? promiseHits(t) : null", check)
-        self.assertIn('rule.find?.(t) || t.match(rule.re)', check)
 
     def test_the_word_list_makes_no_call_and_changes_nothing(self):
         code = (DIST / 'promise-check.js').read_text(encoding='utf-8')

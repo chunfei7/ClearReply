@@ -146,7 +146,7 @@ Nothing is ever sent to a real customer, and no refund or order change is ever m
 python -m unittest discover -s tests
 ```
 
-463 tests. They use fake AI answers, so they cost nothing.
+456 tests. They use fake AI answers, so they cost nothing.
 
 ## Common problems
 

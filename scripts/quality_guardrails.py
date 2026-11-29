@@ -3,7 +3,7 @@ import copy
 import re
 
 HEALTH_WORDS = r'过敏|红肿|发红|泛红|刺痛|痒|疼|起疹|疹子|脱皮|灼热|肿|医院|就医|看医生|皮炎'
-# A legal or medical category applied to the case; only the responsible team can decide it (17b: S00010, S00015).
+# A legal or medical category applied to the case; only the responsible team can decide it.
 CASE_LABEL = r'严重(?:化妆品)?不良反应|严重情形|符合.{0,12}?(?:定义|特征|表现|情形)|属于.{0,8}?不良反应|典型(?:的)?(?:化妆品)?不良反应'
 # "出现了皮肤不良反应" turns the customer's report into a classification; "皮肤不适" keeps the report without it.
 SOFT_LABEL = r'((?:出现了?|陈述了?|表现为)[^，。；]{0,8}?)(?:皮肤|化妆品)?不良反应(?!监测|团队|流程|工单)'
@@ -14,7 +14,7 @@ LAW_REASON = (r'(?:依据|根据|按照|按)《[^》]{1,40}》|《[^》]{1,40}�
               r'|(?:根据|依据|按照?)(?:官方)?指引')
 # KB evidence restates a general rule; a clause about this case (但本案涉及的是质量问题) is a conclusion, not evidence.
 CASE_MENTION = r'本案|该案|此案|本次|本订单|该订单|此订单|该客户'
-# Possible reasons for a shortfall listed to the customer before anything is checked (17b: S00029).
+# Possible reasons for a shortfall listed to the customer before anything is checked.
 DEDUCTION = r'(?:赠品|优惠|满减|运费险|运费|手续费|其他费用)[^。！？，,]{0,14}?(?:扣除|扣减|扣款|调整)|(?:可能|会)影响[^。！？，,]{0,8}?(?:退款|金额)'
 # The customer's photo is treated as their real photo; labels printed on the mock images are not evidence.
 SYNTHETIC = r'合成|测试图|模拟(?:直播)?(?:画面|截图|图片?)|SYNTHETIC|TEST IMAGE|非实时(?:直播)?截图|(?:图片|截图|照片|其)的?真实性'
@@ -40,7 +40,7 @@ MATERIAL = r'病历|诊断|资料|照片|图片|截图|视频'
 REMEDY = r'换货|更换|补发|退款|补差价?|差价补偿|赔偿|补偿|退货'
 REMEDY_STEM = {'换货': '换', '更换': '换', '补发': '补', '补差': '补', '补差价': '补', '差价补偿': '补', '补偿': '补',
                '退款': '退', '退货': '退', '赔偿': '赔'}
-# Reply wording slips (17b round 3; also seen with RAG off). Each was checked against all 48 saved replies.
+# Reply wording slips found in testing. Each was checked against the saved replies.
 # A cause guessed before anything is checked (有时会因银行处理而延迟, 看看是不是因为满减…造成的, 活动细节可能会有调整).
 GUESSED_CAUSE = r'(?:有时候?|可能|也许|或许)[^。！？，,]{0,14}?(?:因|由于|调整|变动|延迟|延误|原因|造成|导致)|是不是因为|是否因为'
 # Also the stock explanation that banks or payment channels differ in processing time (由于不同银行或支付机构的处理时效会有差异),
@@ -63,7 +63,7 @@ POLICY_WINDOW = (r'(?:是否仍在|是否还在|是否超过|已超过|超过|�
                  r'|超过\s*[0-9一二三四五六七八九十]+\s*[日天]的情况')
 # Laws, rules and reporting duties never belong in the customer reply.
 REPLY_LAW = r'《[^》]{1,40}》|法律|法规|条例|国家规定|第[一二三四五六七八九十百零〇\d]+条|监测(?:信息)?系统|监管部门'
-# Outcome promises nobody has approved yet (17b: 绝不会让您承担任何损失).
+# Outcome promises nobody has approved yet (for example 绝不会让您承担任何损失).
 PROMISE = (r'(?:绝|决|也|都)?不会让您(?:再)?(?:承担|吃亏|受损|蒙受|白白|多花|自掏|有任何损失|损失)'
            r'|(?:一定|肯定)(?:会)?(?:给您|为您|帮您)?(?:退款|退还|退回|补发|补偿|赔偿|赔付|换货|更换|补差|补给您)'
            r'|(?:承担|负责)(?:全部|所有|任何|一切)(?:的)?(?:损失|费用|责任)|全额(?:退款|赔偿|补偿)')
@@ -388,13 +388,13 @@ def apply_guardrails(analysis, prepared):
     if law_reasons:
         edits.append('Removed laws given as the reason for the risk or priority level; levels come from customer evidence; levels unchanged.')
     # The shared definitions rate a reported skin or health reaction high risk, even without a hospital visit; Qwen
-    # sometimes said medium (17b round 3, S00010). Denied or asked symptoms (没有过敏, 会不会痒？) don't count.
+    # sometimes said medium. Denied or asked symptoms (没有过敏, 会不会痒？) don't count.
     if reported and risk['level'] != 'high':
         risk['level']='high'
         risk['explanation']=f"客户报告使用后出现皮肤或健康反应（客户原话：{'、'.join(reported)}），按共享定义属于high；不代表诊断或产品导致。"
         edits.append(f"Raised risk to high: the customer reported a skin or health reaction ({'、'.join(reported)}), which the shared definitions rate high.")
     # Priority floor, also from the shared definitions: high for a reported health impact, or for an unresolved money
-    # or goods problem with strong distress. Qwen kept S00005 (退款一周没到, 急死了) at medium in all ten saved runs.
+    # or goods problem with strong distress. Qwen kept a late refund with a very upset customer at medium in every saved run.
     if isinstance(priority, dict) and priority.get('level') != 'high':
         distress=isinstance(emotion, dict) and emotion.get('intensity') == 'high'
         if reported:

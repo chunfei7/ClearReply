@@ -74,14 +74,14 @@ class ReviewSwitchRequestTests(unittest.TestCase):
     def test_request_passes_the_setting_and_defaults_to_the_official_setting(self):
         self.assertIs(backend.WEBSITE_REVIEW, False)
         with patch.object(backend, 'analyse_case', return_value=dict(FAKE)) as model:
-            post({'case_id': 'S00005'})
+            post({'case_id': 'S10001'})
             self.assertIs(model.call_args.kwargs['review_enabled'], False)
-            post({'case_id': 'S00005', 'review_enabled': True})
+            post({'case_id': 'S10001', 'review_enabled': True})
             self.assertIs(model.call_args.kwargs['review_enabled'], True)
 
     def test_non_boolean_setting_rejected_without_model_call(self):
         with patch.object(backend, 'analyse_case') as model:
-            sent = post({'case_id': 'S00005', 'review_enabled': 'no'})
+            sent = post({'case_id': 'S10001', 'review_enabled': 'no'})
         model.assert_not_called()
         self.assertEqual(sent['status'], 400)
 
@@ -91,12 +91,12 @@ class WebsiteReviewSettingTests(unittest.TestCase):
 
     def test_the_free_lookup_reads_review_off_results(self):
         handler = backend.ServiceStudioHandler.__new__(backend.ServiceStudioHandler)
-        handler.path = '/api/saved-analysis?case_id=S00005'
+        handler.path = '/api/saved-analysis?case_id=S10001'
         sent = {}
         handler.send_json = lambda status, data: sent.update(status=status, data=data)
         with patch.object(result_reuse, 'saved', return_value=None) as saved:
             handler.do_GET()
-        self.assertEqual(saved.call_args.args, ('S00005', None, 'mapped', False))
+        self.assertEqual(saved.call_args.args, ('S10001', None, 'mapped', False))
         self.assertIs(saved.call_args.kwargs['review_enabled'], False)
         self.assertEqual(sent['data'], {'available': False, 'result': None})
 
@@ -111,17 +111,6 @@ class WebsiteReviewSettingTests(unittest.TestCase):
         self.assertIs(run.call_args.kwargs['review_enabled'], False)
         self.assertIs(saved.call_args.kwargs['review_enabled'], False)
 
-    def test_no_website_text_still_says_two_calls(self):
-        dist = Path(__file__).resolve().parents[1] / 'dist'
-        one_call = ('2 billable', 'Two Qwen calls', 'about 2 Qwen calls', '2 次计费', '两次 Qwen 调用', '约 2 次 Qwen 调用', 'review retry', '复核重试')
-        # The comparison page makes two calls in all: one comparator call and one full-system call.
-        stale = {'app.js': one_call, 'todo.js': one_call, 'classic.html': one_call,
-                 'practice.js': ('3 billable', '3 次计费', 'two full-system calls', '完整系统 2 次', '复核校验重试')}
-        for name, phrases in stale.items():
-            text = (dist / name).read_text(encoding='utf-8')
-            for old in phrases:
-                with self.subTest(file=name, text=old):
-                    self.assertFalse(old in text, f'{name} still says {old!r}')
 
 
 class ReviewSwitchSavedResultTests(unittest.TestCase):

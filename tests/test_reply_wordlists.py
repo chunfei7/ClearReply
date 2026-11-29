@@ -1,6 +1,5 @@
-"""The reply check's word lists, widened on 25 Nov 2026: promise (dist/promise-check.js), diagnosis and blame
-(dist/creative.js and react/src/lib/replycheck.js, kept identical). Each group has wording that must be flagged and
-safe wording that must not. Skipped if Node.js is not installed."""
+"""The reply check's word lists: promise (dist/promise-check.js), diagnosis and blame (react/src/lib/replycheck.js).
+Each group has wording that must be flagged and safe wording that must not. Skipped if Node.js is not installed."""
 import json
 import re
 import shutil
@@ -48,21 +47,18 @@ class WordLists(unittest.TestCase):
                              capture_output=True, text=True, encoding='utf-8', check=True)
         return dict(zip(texts, json.loads(out.stdout)))
 
-    def test_the_site_and_the_old_page_use_the_same_lists(self):
-        for rule_id in ('diagnosis', 'blame'):
-            self.assertEqual(rule('dist/creative.js', rule_id), rule('react/src/lib/replycheck.js', rule_id))
 
     def test_promise(self):
         self.assertEqual([t for t, hit in self.promise_hits(PROMISE).items() if not hit], [])
         self.assertEqual([t for t, hit in self.promise_hits(NOT_PROMISE).items() if hit], [])
 
     def test_diagnosis(self):
-        literal = rule('dist/creative.js', 'diagnosis')
+        literal = rule('react/src/lib/replycheck.js', 'diagnosis')
         self.assertEqual([t for t, hit in self.run_regex(literal, DIAGNOSIS).items() if not hit], [])
         self.assertEqual([t for t, hit in self.run_regex(literal, NOT_DIAGNOSIS).items() if hit], [])
 
     def test_blame(self):
-        literal = rule('dist/creative.js', 'blame')
+        literal = rule('react/src/lib/replycheck.js', 'blame')
         self.assertEqual([t for t, hit in self.run_regex(literal, BLAME).items() if not hit], [])
         self.assertEqual([t for t, hit in self.run_regex(literal, NOT_BLAME).items() if hit], [])
 

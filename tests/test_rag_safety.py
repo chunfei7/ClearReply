@@ -1,4 +1,4 @@
-"""17b fixes: how Qwen may use laws and guidance, trimmed sources and the new guardrails. No Qwen calls."""
+"""How Qwen may use laws and guidance, trimmed sources and the guardrails. No Qwen calls."""
 import json
 import shutil
 import sys
@@ -202,7 +202,7 @@ class StaffWarningTests(unittest.TestCase):
 
 
 class Round3RuleTests(unittest.TestCase):
-    """17b round 2 findings: legal periods, case conclusions in KB evidence, deduction lists, labels, swelling,
+    """Findings from testing: legal periods, case conclusions in KB evidence, deduction lists, labels, swelling,
     photos called synthetic, and the agreed strong-emotion anchors."""
 
     def test_legal_period_rule_in_prompt_and_review(self):
