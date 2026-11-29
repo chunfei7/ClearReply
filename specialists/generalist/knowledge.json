@@ -1,0 +1,12 @@
+{
+  "specialist": "generalist",
+  "policy_lines": [],
+  "sources": [
+    "KB-CN-REVIEW-REWARD",
+    "KB-CN-CPL-20-22"
+  ],
+  "checklist": [
+    "Give issue_type a short label (e.g. 好评回访) so recurring uncovered issues can be counted."
+  ],
+  "note": "IDs resolve to knowledge/sample_policy.json and knowledge/sources.json, so the text has one source of truth."
+}

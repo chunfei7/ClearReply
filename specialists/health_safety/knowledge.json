@@ -1,0 +1,20 @@
+{
+  "specialist": "health_safety",
+  "policy_lines": [
+    "KB-POL-04",
+    "KB-POL-28",
+    "KB-POL-27"
+  ],
+  "sources": [
+    "KB-CN-COSMETIC-ADR",
+    "KB-CN-GUIDE-ADR",
+    "KB-CN-CPL-INJURY",
+    "KB-CN-PIPL-SENSITIVE",
+    "KB-CN-GUIDE-PREGNANCY"
+  ],
+  "checklist": [
+    "Advise only: stop using the product and see a doctor if needed.",
+    "Record symptoms, timing, product and batch for the responsible team."
+  ],
+  "note": "IDs resolve to knowledge/sample_policy.json and knowledge/sources.json, so the text has one source of truth."
+}

@@ -1,0 +1,20 @@
+{
+  "specialist": "replacement",
+  "policy_lines": [
+    "KB-POL-03",
+    "KB-POL-05",
+    "KB-POL-17",
+    "KB-POL-18",
+    "KB-POL-11"
+  ],
+  "sources": [
+    "KB-CN-CPL-24",
+    "KB-CN-CPL-52",
+    "KB-CN-PROMOTION",
+    "KB-CN-CPLIR-PROMISE"
+  ],
+  "checklist": [
+    "What was ordered -> what arrived (customer's words) -> delivery record -> photo supplied? -> what staff verifies."
+  ],
+  "note": "IDs resolve to knowledge/sample_policy.json and knowledge/sources.json, so the text has one source of truth."
+}

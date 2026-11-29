@@ -1,0 +1,18 @@
+{
+  "specialist": "logistics",
+  "policy_lines": [
+    "KB-POL-08",
+    "KB-POL-09",
+    "KB-POL-10",
+    "KB-POL-11",
+    "KB-POL-12"
+  ],
+  "sources": [
+    "KB-CN-ECL-20",
+    "KB-CN-COURIER-MARKET"
+  ],
+  "checklist": [
+    "Latest event -> time since -> carrier -> what staff should ask the courier."
+  ],
+  "note": "IDs resolve to knowledge/sample_policy.json and knowledge/sources.json, so the text has one source of truth."
+}

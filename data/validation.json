@@ -1,0 +1,31 @@
+{
+  "sourceName": "sample_workbook.xlsx",
+  "sourceSha256": "9805f6b77a1e9fd1d828c733215c8d6c2d7c348c68793703711bd39d28e07fa6",
+  "counts": {
+    "聊天记录": 67,
+    "订单": 20,
+    "不良反应工单": 1,
+    "售后退货工单": 1,
+    "物流工单": 1,
+    "补发换货工单": 1
+  },
+  "sessions": 20,
+  "messages": 67,
+  "orders": 20,
+  "tickets": 4,
+  "attachments": 0,
+  "missingAttachments": 0,
+  "issues": [],
+  "demos": [
+    {
+      "id": "S10004",
+      "label": "Replacement"
+    },
+    {
+      "id": "S10002",
+      "label": "Adverse reaction"
+    }
+  ],
+  "orphanOrders": [],
+  "orphanTickets": []
+}

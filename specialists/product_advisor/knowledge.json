@@ -1,0 +1,21 @@
+{
+  "specialist": "product_advisor",
+  "policy_lines": [
+    "KB-POL-25",
+    "KB-POL-26",
+    "KB-POL-27",
+    "KB-POL-28",
+    "KB-POL-21",
+    "KB-POL-17"
+  ],
+  "sources": [
+    "KB-CN-COSMETIC-LABEL",
+    "KB-CN-COSMETIC-CLAIMS",
+    "KB-CN-GUIDE-PREGNANCY",
+    "KB-CN-GUIDE-LOOKUP"
+  ],
+  "checklist": [
+    "Product identified? -> catalogue facts -> past purchases -> what is unknown -> question back to the customer."
+  ],
+  "note": "IDs resolve to knowledge/sample_policy.json and knowledge/sources.json, so the text has one source of truth."
+}

@@ -1,0 +1,70 @@
+{
+  "version": "specialists-v1-2026-11-15",
+  "note": "Each specialist reads its own rules.md and knowledge.json in its folder. Tools are read-only MCP lookups bound to one case and cutoff. Actions are the only prepared actions a specialist may propose for staff approval (scripts/prepared_actions.py).",
+  "specialists": [
+    {
+      "id": "refund",
+      "name_en": "Refund specialist",
+      "name_zh": "退款专员",
+      "covers": "Refund progress, refunds that have not arrived, refunds lower than paid, return shipping-fee claims, price-protection differences (保价/价保).",
+      "tools": ["get_refund_record", "get_price_history", "lookup_policy", "get_customer_history"],
+      "actions": ["refund_investigation", "price_protection_review"]
+    },
+    {
+      "id": "logistics",
+      "name_en": "Logistics specialist",
+      "name_zh": "物流专员",
+      "covers": "Where is my parcel, hurry shipping, parcels stuck or possibly lost, shown as signed but not received, intercept or change address.",
+      "tools": ["get_tracking", "lookup_policy", "get_customer_history"],
+      "actions": ["courier_enquiry", "intercept_request"]
+    },
+    {
+      "id": "replacement",
+      "name_en": "Replacement specialist",
+      "name_zh": "补发换货专员",
+      "covers": "Missing gifts, wrong shade sent, damaged items, missing full-size items or parts, missing member bonus gifts; anything needing a resend or exchange.",
+      "tools": ["get_fulfilment_record", "get_stock", "get_tracking", "get_product_info", "get_member_account", "lookup_policy", "get_customer_history", "get_related_products"],
+      "actions": ["resend_request"]
+    },
+    {
+      "id": "returns",
+      "name_en": "Returns specialist",
+      "name_zh": "退货专员",
+      "covers": "Seven-day no-reason returns, returns for wrong shade or discomfort, refund-only requests, returns over authenticity doubts, refused deliveries.",
+      "tools": ["get_refund_record", "get_fulfilment_record", "get_tracking", "get_product_info", "lookup_policy"],
+      "actions": ["return_authorisation"]
+    },
+    {
+      "id": "product_advisor",
+      "name_en": "Product advisor",
+      "name_zh": "产品顾问",
+      "covers": "Ingredients and skin-type questions, shade choice, how to use, sets and gift recommendations, authenticity checks, price comparison and promotions.",
+      "tools": ["get_product_info", "get_member_account", "get_fulfilment_record", "search_sources", "get_customer_history", "lookup_policy", "get_related_products"],
+      "actions": []
+    },
+    {
+      "id": "health_safety",
+      "name_en": "Health and safety specialist",
+      "name_zh": "健康安全专员",
+      "covers": "Any skin reaction, redness, itching, breakouts, allergy, hospital visit, or use during pregnancy. Always included when health is mentioned.",
+      "tools": ["get_fulfilment_record", "search_sources", "get_customer_history", "lookup_policy", "get_product_info"],
+      "actions": ["safety_handoff"]
+    },
+    {
+      "id": "orders_membership",
+      "name_en": "Orders and membership specialist",
+      "name_zh": "订单与会员专员",
+      "covers": "Presale deposits and balances, invoices, livestream promise disputes, rejected price-protection applications, member points and benefits.",
+      "tools": ["get_member_account", "get_price_history", "lookup_policy", "get_customer_history", "search_sources"],
+      "actions": ["livestream_check", "invoice_request", "price_protection_review"]
+    },
+    {
+      "id": "generalist",
+      "name_en": "Generalist",
+      "name_zh": "通用专员",
+      "covers": "Anything no other specialist covers, such as follow-up calls and review requests; logs issue types that keep recurring.",
+      "tools": ["lookup_policy", "get_customer_history"],
+      "actions": []
+    }
+  ]
+}

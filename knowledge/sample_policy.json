@@ -1,0 +1,287 @@
+{
+  "version": "sample-policy-v2-2026-10-04",
+  "label": "行业通用参考，非欧莱雅官方政策",
+  "status": "sample",
+  "market": "CN",
+  "verified_on": "2026-10-04",
+  "review_by": "2026-11-03",
+  "permission": "The competition organiser confirmed in the DingTalk group on 4 October 2026 that teams may add shop rules from common beauty e-commerce practice, labelled 行业通用参考. Written by the team in its own words from the sources listed per line; not L'Oréal's official policy.",
+  "pages": {
+    "SEPHORA-RETURN": {"title": "丝芙兰官网：退换货规定", "url": "https://www.sephora.cn/content/exchangeprescribe/"},
+    "SEPHORA-REFUND": {"title": "丝芙兰官网：退换及退款说明", "url": "https://www.sephora.cn/content/exchangedeliver/"},
+    "SEPHORA-DELIVERY": {"title": "丝芙兰官网：配送时间", "url": "https://www.sephora.cn/content/deliverytime/"},
+    "JD-BEAUTY": {"title": "京东帮助中心：个护化妆类商品售后服务细则（自营）", "url": "https://help.jd.com/user/issue/325-914.html"},
+    "JD-7DAY": {"title": "京东帮助中心：京东自营商品7天无理由退货标准", "url": "https://help.jd.com/user/issue/127-427.html"},
+    "JD-WRONG-ITEM": {"title": "京东帮助中心：京东发错货，该怎么办？", "url": "https://help.jd.com/user/issue/127-456.html"},
+    "JD-REFUND-TIME": {"title": "京东帮助中心：退款多久可以到账？", "url": "https://help.jd.com/user/issue/130-546.html"},
+    "JD-REFUND-WHERE": {"title": "京东帮助中心：退款会退到哪里？", "url": "https://help.jd.com/user/issue/130-262.html"},
+    "JD-DISPATCH": {"title": "京东帮助中心：发货与签收规范", "url": "https://help.jd.com/user/issue/312-968.html"},
+    "JD-SIGNED": {"title": "京东帮助中心：为何物流显示签收，却没有收到？", "url": "https://help.jd.com/user/issue/108-385.html"},
+    "JD-POINTS": {"title": "京东帮助中心：什么是京豆？", "url": "https://help.jd.com/user/issue/167-330.html"},
+    "JD-POINTS-VALID": {"title": "京东帮助中心：京豆的有效期是多久？", "url": "https://help.jd.com/user/issue/167-333.html"},
+    "JD-GIFT": {"title": "京东帮助中心：为何商品页面有赠品，下单之后无赠品？", "url": "https://help.jd.com/user/issue/38-302.html"},
+    "JD-PRICE": {"title": "京东帮助中心：什么是价格保护服务？", "url": "https://help.jd.com/user/issue/291-4537.html"},
+    "JD-PRICE-DROP": {"title": "京东帮助中心：商品降价可以价保吗？", "url": "https://help.jd.com/user/issue/293-120.html"},
+    "JD-INVOICE": {"title": "京东帮助中心：可以开发票吗？", "url": "https://help.jd.com/user/issue/502-247.html"},
+    "JD-INVOICE-RULES": {"title": "京东帮助中心：发票制度说明", "url": "https://help.jd.com/user/issue/502-974.html"},
+    "GOV-618-NOTICE": {"title": "京津冀三地市场监督管理部门联合发布“6·18”网络消费提示（2026年6月9日）", "url": "https://scjgj.beijing.gov.cn/hdjl/xfts/202608/t20260828_4840847.html"},
+    "GOV-DEPOSIT-NOTICE": {"title": "泉州市市场监督管理局：“定金”和“订金”，一字之差有何不同？（2025年11月6日）", "url": "https://scjgj.quanzhou.gov.cn/xxgk/ztzl/xfts/xfjs/202511/t20251106_3228239.htm"},
+    "GOV-LABEL-7-15": {"title": "化妆品标签管理办法 第七条、第十五条（标签内容与使用方法标注）", "url": "https://www.gov.cn/gongbao/content/2021/content_5631831.htm"},
+    "GOV-ECL-14": {"title": "中华人民共和国电子商务法 第十四条（电子发票）", "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/201905/t20190522_61389.html"},
+    "GOV-SENSITIVE-SKIN": {"title": "福建省药品监督管理局：这样护肤让你告别敏感肌苦恼（2021年4月8日）", "url": "https://yjj.scjgj.fujian.gov.cn/ztzl/kpzl/hzpkpzs/202104/t20210408_5568209.htm"}
+  },
+  "lines": [
+    {
+      "id": "KB-POL-01", "topic": "退换货", "title": "七天无理由退货",
+      "text": "自签收次日起七天内，商品保持完好的，可以申请无理由退货。",
+      "reply_sentence": "自签收第二天起的七天内，只要商品保持完好，您都可以申请无理由退货的哦。",
+      "tell_customer": true, "staff_note": "", "staff_terms": [],
+      "keywords": ["七天无理由", "7天无理由", "无理由", "七天", "7天", "想退货", "要退货", "申请退货", "能退吗", "可以退吗", "能不能退", "退货吗", "怎么退", "退掉"],
+      "needs_any": ["退"],
+      "basis": ["KB-CN-CPL-25", "KB-CN-7DAY-MEASURES", "JD-7DAY"], "single_source": false
+    },
+    {
+      "id": "KB-POL-02", "topic": "退换货", "title": "拆封与完好",
+      "text": "为检查商品而打开外包装，不影响退货；但化妆品必要的一次性密封包装已被破坏的，视为商品不完好，不能办理无理由退货。",
+      "reply_sentence": "您拆开外包装检查商品是没关系的，不影响退货；不过化妆品的一次性密封包装要是已经拆坏了，就没办法办理无理由退货了，还请您留意一下。",
+      "tell_customer": true, "staff_note": "", "staff_terms": [],
+      "keywords": ["拆封", "开封", "未拆", "没拆", "拆了", "拆开", "塑封", "封膜", "用过"],
+      "needs_any": ["退", "换"],
+      "basis": ["KB-CN-7DAY-MEASURES", "KB-CN-CPLIR-REFUND", "SEPHORA-RETURN"], "single_source": false
+    },
+    {
+      "id": "KB-POL-03", "topic": "退换货", "title": "质量问题与错发",
+      "text": "收到的商品有质量问题或与订单不符的，可以联系客服申请退货或换货；客服核实时可能需要顾客提供照片。换货按“先退后换”办理：店铺收到退回的商品并检查无误后，再发出新商品。",
+      "reply_sentence": "这种情况您可以申请退货或者换货。如果想换货，麻烦您先把商品寄回来，我们收到并检查没问题后，就给您发出新的商品。",
+      "tell_customer": true, "staff_note": "", "staff_terms": [],
+      "keywords": ["质量问题", "发错", "错发", "不是我买的", "色号不对", "货不对", "少发", "漏发", "少件", "里面少", "缺少", "破损", "碎了", "坏了", "坏的", "坏掉", "损坏", "裂了", "断了", "漏液", "漏了", "按不出", "换货", "换一个"],
+      "basis": ["KB-CN-CPL-24", "JD-BEAUTY", "JD-WRONG-ITEM", "SEPHORA-RETURN", "SEPHORA-REFUND"], "single_source": false
+    },
+    {
+      "id": "KB-POL-04", "topic": "退换货", "title": "使用后过敏",
+      "text": "使用后出现过敏等不适、需要退货的，需提供医院出具的有效证明。",
+      "tell_customer": false,
+      "staff_note": "健康类案例先按健康规则处理：建议停用、症状加重及时就医、交由负责产品安全的团队；顾客之后提出退货时再使用本条。",
+      "staff_terms": ["医院出具", "有效证明", "医院证明", "就医证明", "诊断证明"],
+      "keywords": ["过敏", "红肿", "泛红", "刺痛", "痒", "起疹", "爆痘", "闷痘", "长痘", "不适"],
+      "needs_any": ["退", "换"],
+      "basis": ["SEPHORA-RETURN", "JD-BEAUTY"], "single_source": false
+    },
+    {
+      "id": "KB-POL-05", "topic": "退换货", "title": "赠品与运费",
+      "text": "退货时，赠品和配件应与商品一并退回。无理由退货的退回运费由顾客承担；因质量问题退换的，运费由店铺承担。",
+      "reply_sentence": "退货的时候，麻烦您把赠品和配件跟商品一起寄回来哦。无理由退货的话，寄回的运费需要您这边承担；如果是质量问题退换，运费由我们来承担。",
+      "tell_customer": true,
+      "staff_note": "赠品无法退回的，退款时可能扣除相应金额；不得在核实前向顾客预先列出可能的扣款。",
+      "staff_terms": ["扣除相应金额", "扣除赠品"],
+      "keywords": ["运费", "邮费", "运费险", "谁出", "谁承担", "赠品要退", "赠品一起"],
+      "needs_any": ["退", "换"],
+      "basis": ["KB-CN-7DAY-REFUND", "KB-CN-CPL-25", "KB-CN-CPL-24", "SEPHORA-RETURN", "JD-BEAUTY", "JD-7DAY"], "single_source": false
+    },
+    {
+      "id": "KB-POL-06", "topic": "退款", "title": "退款时间",
+      "text": "店铺收到退回的商品并检查无误后办理退款；无理由退货的，最迟在收到退回商品之日起七天内退款。",
+      "reply_sentence": "我们收到您退回的商品、检查没问题后，就会为您办理退款；无理由退货的话，最晚在我们收到商品之日起七天内退款。",
+      "tell_customer": true, "staff_note": "", "staff_terms": [],
+      "keywords": ["多久", "什么时候", "啥时候", "几天", "进度", "到账", "没到", "还没退", "没退"],
+      "needs_any": ["退款", "退钱", "退回", "退货"],
+      "basis": ["KB-CN-CPL-25", "KB-CN-7DAY-MEASURES", "SEPHORA-REFUND", "JD-BEAUTY"], "single_source": false
+    },
+    {
+      "id": "KB-POL-07", "topic": "退款", "title": "退款方式与金额",
+      "text": "退款按原支付方式退回，金额以顾客实际支付的金额为准。",
+      "reply_sentence": "退款会按您原来的支付方式退回去，金额以您实际支付的为准哦。",
+      "tell_customer": true,
+      "staff_note": "具体到账时间因支付方式和银行而不同；不得在回复中以此解释退款延迟的原因。",
+      "staff_terms": ["支付方式和银行", "银行处理"],
+      "keywords": ["退到哪", "原路", "退回哪", "退款金额", "少退", "退少了", "金额不对", "只退了", "退款方式", "少了"],
+      "needs_any": ["退款", "退钱", "退回"],
+      "basis": ["KB-CN-7DAY-REFUND", "KB-CN-CPLIR-REFUND", "SEPHORA-REFUND", "JD-REFUND-TIME", "JD-REFUND-WHERE"], "single_source": false
+    },
+    {
+      "id": "KB-POL-08", "topic": "配送与发货", "title": "发货时间",
+      "text": "有现货的商品一般在下单并付款后48小时内发货；商品页面或订单另有约定的，按约定时间发货。",
+      "reply_sentence": "有现货的商品，一般付款后48小时内就会发货；如果商品页面或订单上另外写了发货时间，就按那个时间来哦。",
+      "tell_customer": true,
+      "staff_note": "大型促销和法定节假日期间可能延迟；不得在回复中猜测延迟原因。",
+      "staff_terms": ["大型促销", "节假日"],
+      "keywords": ["什么时候发", "多久发货", "几天发货", "还没发货", "没发货", "还不发", "催发货", "尽快发货", "发货了吗", "啥时候发", "何时发货"],
+      "basis": ["SEPHORA-DELIVERY", "KB-CN-ECL-20"], "single_source": true
+    },
+    {
+      "id": "KB-POL-09", "topic": "配送与发货", "title": "配送时效",
+      "text": "页面显示的送达时间是预计时间，不是承诺。超过预计时间仍未送达的，可以联系客服，由客服向快递公司查询。",
+      "reply_sentence": "页面上显示的送达时间是预计时间，实际到的时间可能会有些出入。要是过了预计时间还没收到，您随时告诉我，我们帮您向快递公司查询。",
+      "tell_customer": true,
+      "staff_note": "偏远地区、天气、交通等因素可能造成延迟；不得在回复中猜测延迟原因。",
+      "staff_terms": ["偏远地区", "天气", "交通"],
+      "keywords": ["什么时候到", "多久到", "几天到", "还没到", "到哪了", "没更新", "不动了", "物流", "快递"],
+      "basis": ["SEPHORA-DELIVERY"], "single_source": true
+    },
+    {
+      "id": "KB-POL-10", "topic": "配送与发货", "title": "修改地址",
+      "text": "需要修改收货地址的，应在商品发出前联系客服，经店铺同意后修改；商品已发出的，需与客服协商处理。",
+      "reply_sentence": "想修改收货地址的话，需要在商品发出之前联系我们，确认后就可以帮您改；如果商品已经发出了，就需要我们再一起商量怎么处理。",
+      "tell_customer": true, "staff_note": "", "staff_terms": [],
+      "keywords": ["改地址", "地址填错", "地址写错", "地址错了", "换地址", "修改地址", "改一下地址", "改收货", "拦截"],
+      "basis": ["JD-DISPATCH"], "single_source": true
+    },
+    {
+      "id": "KB-POL-11", "topic": "配送与发货", "title": "签收与验货",
+      "text": "签收时请当面检查包裹；发现外包装破损、商品错误或数量短缺的，可以拒收。建议保留外包装，方便日后办理退换。",
+      "reply_sentence": "签收的时候，建议您当面检查一下包裹，如果发现外包装破了、商品不对或者数量少了，是可以拒收的。外包装也建议您先留着，之后办理退换会方便一些。",
+      "tell_customer": true, "staff_note": "", "staff_terms": [],
+      "keywords": ["拒收", "验货", "签收前", "开箱", "包装破损", "外包装", "箱子破", "压坏"],
+      "basis": ["SEPHORA-DELIVERY", "JD-DISPATCH", "KB-CN-COURIER-MARKET"], "single_source": false
+    },
+    {
+      "id": "KB-POL-12", "topic": "配送与发货", "title": "显示已签收但未收到",
+      "text": "请先确认是否由家人、同事、前台、门卫或代收点代收；仍未找到的，请联系客服，由客服向快递公司核实签收情况。",
+      "reply_sentence": "辛苦您先帮忙看一下，包裹有没有可能被家人、同事、前台、门卫或者代收点代收了；如果还是找不到，我们就向快递公司核实签收的情况。",
+      "tell_customer": true, "staff_note": "", "staff_terms": [],
+      "keywords": ["显示签收", "已签收", "签收了", "没收到", "未收到", "代签", "不是我签", "被签收"],
+      "needs_any": ["签收"],
+      "basis": ["JD-SIGNED", "KB-CN-COURIER-MARKET"], "single_source": false
+    },
+    {
+      "id": "KB-POL-13", "topic": "预售", "title": "预售规则以页面为准",
+      "text": "预售商品的定金金额、尾款支付时间和发货时间，以该商品预售页面和订单页面显示的规则为准。",
+      "reply_sentence": "预售商品的定金金额、尾款支付时间和发货时间，都是以这款商品的预售页面和订单页面上显示的规则为准的哦。",
+      "tell_customer": true, "staff_note": "", "staff_terms": [],
+      "keywords": ["预售", "尾款", "定金", "预定", "预订"],
+      "basis": ["GOV-618-NOTICE", "KB-CN-PLATFORM-PRICE", "KB-CN-ECL-20"], "single_source": false
+    },
+    {
+      "id": "KB-POL-14", "topic": "预售", "title": "定金与尾款",
+      "text": "尾款应在预售页面规定的时间内支付。未在规定时间内支付尾款的，已付定金能否退还，以预售页面的规则为准，由客服核实后答复。",
+      "reply_sentence": "尾款需要在预售页面规定的时间内支付哦。如果没能在规定时间内支付，已付的定金能不能退，要以预售页面的规则为准，我们核实之后再答复您。",
+      "tell_customer": true,
+      "staff_note": "法律上“定金”在付款方不履行时一般不退、收款方不履行时双倍返还，“订金”可退；不得据此直接告诉顾客“定金不退”。",
+      "staff_terms": ["定金不退", "不予退还", "双倍返还"],
+      "keywords": ["尾款", "定金", "订金", "退定金", "定金能退"],
+      "basis": ["KB-CN-CIVIL-DEPOSIT", "GOV-DEPOSIT-NOTICE", "GOV-618-NOTICE"], "single_source": false
+    },
+    {
+      "id": "KB-POL-15", "topic": "积分", "title": "积分规则以店铺公布的为准",
+      "text": "积分的获取方式、兑换规则、使用范围和有效期，以店铺公布的会员规则为准。",
+      "reply_sentence": "积分怎么获得、怎么兑换、能用在哪里、有效期多久，都是以店铺公布的会员规则为准的哦。",
+      "tell_customer": true, "staff_note": "", "staff_terms": [],
+      "keywords": ["积分", "会员积分", "积分兑换", "积分商城"],
+      "basis": ["KB-CN-PROMOTION", "KB-CN-PLATFORM-PRICE", "JD-POINTS", "JD-POINTS-VALID"], "single_source": false
+    },
+    {
+      "id": "KB-POL-16", "topic": "积分", "title": "积分与退货",
+      "text": "订单退货后，该订单获得的积分会相应扣回。",
+      "reply_sentence": "订单退货之后，这笔订单获得的积分也会相应扣回，跟您说明一下。",
+      "tell_customer": true, "staff_note": "", "staff_terms": [],
+      "keywords": ["积分"],
+      "needs_any": ["退"],
+      "basis": ["SEPHORA-RETURN"], "single_source": true
+    },
+    {
+      "id": "KB-POL-17", "topic": "赠品", "title": "赠品以订单和活动规则为准",
+      "text": "某笔订单是否含赠品，以订单记录和下单时的活动页面规则为准。",
+      "reply_sentence": "订单里有没有赠品，是以订单记录和您下单时活动页面的规则为准的。",
+      "tell_customer": true,
+      "staff_note": "赠品活动通常数量有限、送完即止；不得在核实前以此解释赠品缺失。",
+      "staff_terms": ["数量有限", "送完即止"],
+      "keywords": ["赠品", "小样", "中样", "加赠", "买赠", "赠送"],
+      "basis": ["JD-GIFT", "KB-CN-PLATFORM-PRICE"], "single_source": false
+    },
+    {
+      "id": "KB-POL-18", "topic": "赠品", "title": "赠品未收到",
+      "text": "订单或活动规则中包含的赠品没有随包裹收到的，请联系客服；客服核实订单、活动规则和发货记录后答复处理方式。",
+      "reply_sentence": "如果订单或活动规则里包含的赠品没有跟着包裹一起收到，我们会核实订单、活动规则和发货记录，再答复您怎么处理。",
+      "tell_customer": true,
+      "staff_note": "核实前不得承诺补发。",
+      "staff_terms": [],
+      "keywords": ["赠品没", "没有赠品", "没赠品", "赠品少", "漏发赠品", "少了赠品", "赠品呢", "小样没", "没收到赠品", "没送"],
+      "basis": ["KB-CN-CPLIR-PROMISE", "SEPHORA-DELIVERY"], "single_source": false
+    },
+    {
+      "id": "KB-POL-19", "topic": "价保", "title": "价保以页面承诺为准",
+      "text": "商品页面标明价保服务的，在页面约定的期限和条件内，同一商品降价可以申请退还差价；价保的期限和条件以下单时商品页面显示的规则为准。",
+      "reply_sentence": "如果商品页面上标明了价保服务，在页面约定的期限和条件内，同一款商品降价了是可以申请退还差价的；具体的期限和条件，以您下单时商品页面显示的规则为准哦。",
+      "tell_customer": true, "staff_note": "", "staff_terms": [],
+      "keywords": ["价保", "保价", "降价", "差价", "补差", "便宜了", "买贵", "退差价"],
+      "basis": ["KB-CN-GUIDE-PRICE-PROTECTION", "JD-PRICE", "JD-PRICE-DROP"], "single_source": false
+    },
+    {
+      "id": "KB-POL-20", "topic": "价保", "title": "价保的常见限制",
+      "text": "差价按顾客实际支付的金额计算；商品规格不同、使用特定优惠或参加特殊促销的，可能不适用。是否符合条件由客服核实后答复。",
+      "tell_customer": false,
+      "staff_note": "不得告诉顾客“没有补差的权利”；先核对下单时页面的价保规则。",
+      "staff_terms": ["可能不适用", "规格不同", "特定优惠", "特殊促销"],
+      "keywords": ["价保", "保价", "差价", "补差"],
+      "basis": ["JD-PRICE"], "single_source": true
+    },
+    {
+      "id": "KB-POL-21", "topic": "正品", "title": "正品查询",
+      "text": "顾客可以通过国家药监局的“化妆品监管”App，查询产品的注册或备案信息。查询结果只说明该产品是否依法注册或备案；对某一件商品的疑问，由客服核实进货渠道和批号后答复。",
+      "reply_sentence": "您可以在国家药监局的“化妆品监管”App上，查到产品的注册或备案信息。至于您手上这件商品，我们会核实进货渠道和批号之后再答复您。",
+      "tell_customer": true,
+      "staff_note": "不得断言商品一定是正品，也不得指责顾客。",
+      "staff_terms": [],
+      "keywords": ["正品", "假货", "假的", "真假", "是不是真", "山寨", "仿品", "防伪", "验真", "鉴别"],
+      "basis": ["KB-CN-GUIDE-LOOKUP"], "single_source": true
+    },
+    {
+      "id": "KB-POL-22", "topic": "发票", "title": "发票开具",
+      "text": "购买商品后可以申请开具发票。电子发票一般在订单完成后开具，可以在订单页面查看和下载，与纸质发票具有同等效力。",
+      "reply_sentence": "购买之后是可以申请开发票的。电子发票一般在订单完成后开具，您在订单页面就能查看和下载，它和纸质发票的效力是一样的。",
+      "tell_customer": true, "staff_note": "", "staff_terms": [],
+      "keywords": ["发票", "开票", "电子发票"],
+      "basis": ["KB-CN-CPL-20-22", "GOV-ECL-14", "JD-INVOICE", "JD-INVOICE-RULES"], "single_source": false
+    },
+    {
+      "id": "KB-POL-23", "topic": "发票", "title": "发票金额与抬头",
+      "text": "发票金额按实际支付的金额开具，用优惠券等抵扣的部分不开具；公司抬头需要提供纳税人识别号或统一社会信用代码。",
+      "reply_sentence": "发票是按您实际支付的金额开具的，用优惠券等抵扣的部分不在内；如果需要开公司抬头，麻烦您提供一下纳税人识别号或统一社会信用代码。",
+      "tell_customer": true, "staff_note": "", "staff_terms": [],
+      "keywords": ["抬头", "公司发票", "发票金额", "税号", "专票", "增值税"],
+      "basis": ["JD-INVOICE-RULES", "KB-CN-TAX-INVOICE"], "single_source": false
+    },
+    {
+      "id": "KB-POL-24", "topic": "直播间承诺", "title": "直播间承诺",
+      "text": "直播间对赠品、价格或售后作出的承诺应当履行。客服核实直播记录、活动规则和订单后答复；建议顾客保留直播截图或录屏。",
+      "reply_sentence": "直播间里对赠品、价格或售后作出的承诺，是应当兑现的。我们会核实直播记录、活动规则和您的订单，再给您答复；也建议您先把直播截图或录屏留好。",
+      "tell_customer": true, "staff_note": "", "staff_terms": [],
+      "keywords": ["直播", "主播", "直播间"],
+      "basis": ["KB-CN-CPLIR-PROMISE", "KB-CN-CPLIR-LIVESTREAM", "GOV-618-NOTICE"], "single_source": false
+    },
+    {
+      "id": "KB-POL-25", "topic": "产品咨询", "title": "使用方法",
+      "text": "商品的使用方法印在销售包装或随附的说明书上，请以包装和说明书为准；客服可以帮忙核实后答复。",
+      "reply_sentence": "商品的使用方法印在包装或者随附的说明书上，建议您以包装和说明书为准哦；我也可以帮您核实之后再答复您。",
+      "tell_customer": true, "staff_note": "", "staff_terms": [],
+      "keywords": ["怎么用", "使用方法", "用法", "使用顺序", "顺序", "先用", "怎么使用", "如何使用", "用多少", "用几次"],
+      "basis": ["GOV-LABEL-7-15", "KB-CN-COSMETIC-LABEL"], "single_source": false
+    },
+    {
+      "id": "KB-POL-26", "topic": "产品咨询", "title": "成分",
+      "text": "商品的全部成分按规定印在销售包装上（以“成分”开头），需要提醒的安全警示用语也印在包装上。未经核实成分表，客服不能回答“含有”或“不含”某种成分。",
+      "reply_sentence": "商品的全部成分都印在销售包装上（以“成分”开头），需要提醒的安全警示也印在包装上。我需要先核实一下成分表，才能准确回答您是否含有某种成分。",
+      "tell_customer": true, "staff_note": "", "staff_terms": [],
+      "keywords": ["成分", "含不含", "有没有酒精", "酒精", "香精", "防腐剂", "配方", "烟酰胺", "视黄醇"],
+      "basis": ["KB-CN-COSMETIC-LABEL", "GOV-LABEL-7-15"], "single_source": false
+    },
+    {
+      "id": "KB-POL-27", "topic": "产品咨询", "title": "孕期与哺乳期",
+      "text": "孕期和哺乳期选用化妆品需要格外谨慎，建议查看包装上的成分表和警示用语，并咨询医生。客服不能判断某件商品孕期能否使用。",
+      "reply_sentence": "孕期和哺乳期选用化妆品确实要格外谨慎，建议您看一下包装上的成分表和警示用语，再咨询一下医生。某件商品孕期能不能用，我们这边没办法替您判断，还请您理解。",
+      "tell_customer": true, "staff_note": "", "staff_terms": [],
+      "keywords": ["孕妇", "怀孕", "孕期", "哺乳", "备孕", "孕晚期", "孕早期", "喂奶"],
+      "basis": ["KB-CN-GUIDE-PREGNANCY", "KB-CN-COSMETIC-LABEL"], "single_source": false
+    },
+    {
+      "id": "KB-POL-28", "topic": "产品咨询", "title": "敏感肌",
+      "text": "敏感肌日常护肤以清洁、保湿和防晒为基础，避免过度清洁和同时使用过多产品。客服不能判断某件商品是否适合敏感肌。",
+      "tell_customer": false,
+      "staff_note": "皮肤不适类案例中，回复里的护理建议会被当成治疗建议；本条只供客服参考。",
+      "staff_terms": ["过度清洁", "清洁、保湿和防晒", "同时使用过多"],
+      "keywords": ["敏感肌", "敏感皮", "敏皮", "皮肤敏感", "易过敏"],
+      "not_any": ["发红", "泛红", "红肿", "刺痛", "痒", "疹", "脱皮", "灼热", "爆痘", "闷痘", "长痘", "医院", "就医"],
+      "basis": ["GOV-SENSITIVE-SKIN", "KB-CN-COSMETIC-CLAIMS"], "single_source": false
+    }
+  ]
+}

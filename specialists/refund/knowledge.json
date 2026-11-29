@@ -1,0 +1,21 @@
+{
+  "specialist": "refund",
+  "policy_lines": [
+    "KB-POL-06",
+    "KB-POL-07",
+    "KB-POL-05",
+    "KB-POL-19",
+    "KB-POL-20"
+  ],
+  "sources": [
+    "KB-CN-CPLIR-REFUND",
+    "KB-CN-7DAY-REFUND",
+    "KB-CN-GUIDE-PRICE-PROTECTION",
+    "KB-CN-PLATFORM-PRICE"
+  ],
+  "checklist": [
+    "Refund status -> amount -> payment method -> date recorded -> what is still unknown.",
+    "Say what the record shows and what staff will check next."
+  ],
+  "note": "IDs resolve to knowledge/sample_policy.json and knowledge/sources.json, so the text has one source of truth."
+}

@@ -1,0 +1,3252 @@
+{
+ "synthetic": true,
+ "version": "business-demo-v5",
+ "notice": "Synthetic records for the ClearReply specialist demo. Not L’Oréal systems, records or policy.",
+ "refunds": [
+  {
+   "order_id": "7300110001000000001",
+   "case_id": "S10001",
+   "currency": "CNY",
+   "paid_amount": 268,
+   "evidence_id": "DEMO-REF-S10001-1",
+   "type": "refund",
+   "status": "approved",
+   "recorded_at": "2026-06-04 09:02:10",
+   "amount": 268
+  },
+  {
+   "order_id": "7300110001000000001",
+   "case_id": "S10001",
+   "currency": "CNY",
+   "paid_amount": 268,
+   "evidence_id": "DEMO-REF-S10001-2",
+   "type": "refund",
+   "status": "paid_to_original_method",
+   "recorded_at": "2026-06-05 09:02:10",
+   "amount": 268,
+   "note": "Payout sent to the original payment method; arrival in the customer account is not recorded."
+  },
+  {
+   "order_id": "7300110012000000001",
+   "case_id": "S10012",
+   "currency": "CNY",
+   "paid_amount": 329,
+   "evidence_id": "DEMO-REF-S10012-1",
+   "type": "price_protection",
+   "status": "under_review",
+   "recorded_at": "2026-06-07 12:00:00",
+   "note": "Application received; difference amount not yet calculated."
+  }
+ ],
+ "tracking": [
+  {
+   "evidence_id": "DEMO-TRK-7300110002000000001",
+   "order_id": "7300110002000000001",
+   "case_id": "S10002",
+   "carrier": "中通快递",
+   "waybill": "ZT1410002000001",
+   "events": [
+    {
+     "status": "已揽收",
+     "at": "2026-06-04 13:40:00",
+     "location": "天津市"
+    },
+    {
+     "status": "运输中",
+     "at": "2026-06-05 07:40:00",
+     "location": "四川省转运中心"
+    },
+    {
+     "status": "派送中",
+     "at": "2026-06-06 11:40:00",
+     "location": "成都市"
+    },
+    {
+     "status": "已签收",
+     "at": "2026-06-06 17:40:00",
+     "location": "成都市",
+     "signed_by": "收件人本人"
+    }
+   ]
+  },
+  {
+   "evidence_id": "DEMO-TRK-7300110003000000002",
+   "order_id": "7300110003000000002",
+   "case_id": "S10003",
+   "carrier": "中通快递",
+   "waybill": "ZT1410003000002",
+   "events": [
+    {
+     "status": "已揽收",
+     "at": "2026-06-05 10:05:00",
+     "location": "天津市"
+    },
+    {
+     "status": "运输中",
+     "at": "2026-06-06 04:05:00",
+     "location": "湖北省转运中心"
+    },
+    {
+     "status": "派送中",
+     "at": "2026-06-07 08:05:00",
+     "location": "武汉市"
+    },
+    {
+     "status": "已签收",
+     "at": "2026-06-07 14:05:00",
+     "location": "武汉市",
+     "signed_by": "收件人本人"
+    }
+   ]
+  },
+  {
+   "evidence_id": "DEMO-TRK-7300110004000000001",
+   "order_id": "7300110004000000001",
+   "case_id": "S10004",
+   "carrier": "圆通快递",
+   "waybill": "YT1410004000001",
+   "events": [
+    {
+     "status": "已揽收",
+     "at": "2026-06-01 18:20:00",
+     "location": "广州市"
+    },
+    {
+     "status": "运输中",
+     "at": "2026-06-02 12:20:00",
+     "location": "江苏省转运中心"
+    },
+    {
+     "status": "派送中",
+     "at": "2026-06-03 16:20:00",
+     "location": "南京市"
+    },
+    {
+     "status": "已签收",
+     "at": "2026-06-03 22:20:00",
+     "location": "南京市",
+     "signed_by": "收件人本人"
+    }
+   ]
+  },
+  {
+   "evidence_id": "DEMO-TRK-7300110005000000002",
+   "order_id": "7300110005000000002",
+   "case_id": "S10005",
+   "carrier": "圆通快递",
+   "waybill": "YT1410005000002",
+   "events": [
+    {
+     "status": "已揽收",
+     "at": "2026-06-02 19:45:00",
+     "location": "广州市"
+    },
+    {
+     "status": "运输中",
+     "at": "2026-06-03 13:45:00",
+     "location": "山东省转运中心"
+    },
+    {
+     "status": "派送中",
+     "at": "2026-06-04 17:45:00",
+     "location": "青岛市"
+    },
+    {
+     "status": "已签收",
+     "at": "2026-06-04 23:45:00",
+     "location": "青岛市",
+     "signed_by": "收件人本人"
+    }
+   ]
+  },
+  {
+   "evidence_id": "DEMO-TRK-7300110006000000003",
+   "order_id": "7300110006000000003",
+   "case_id": "S10006",
+   "carrier": "圆通快递",
+   "waybill": "YT1410006000003",
+   "events": [
+    {
+     "status": "已揽收",
+     "at": "2026-06-01 23:00:00",
+     "location": "天津市"
+    },
+    {
+     "status": "运输中",
+     "at": "2026-06-02 17:00:00",
+     "location": "广东省转运中心"
+    },
+    {
+     "status": "派送中",
+     "at": "2026-06-03 21:00:00",
+     "location": "广州市"
+    },
+    {
+     "status": "已签收",
+     "at": "2026-06-04 03:00:00",
+     "location": "广州市",
+     "signed_by": "收件人本人"
+    }
+   ]
+  },
+  {
+   "evidence_id": "DEMO-TRK-7300110007000000004",
+   "order_id": "7300110007000000004",
+   "case_id": "S10007",
+   "carrier": "圆通快递",
+   "waybill": "YT1410007000004",
+   "events": [
+    {
+     "status": "已揽收",
+     "at": "2026-06-03 09:30:00",
+     "location": "广州市"
+    },
+    {
+     "status": "运输中",
+     "at": "2026-06-04 03:30:00",
+     "location": "陕西省转运中心"
+    },
+    {
+     "status": "派送中",
+     "at": "2026-06-05 07:30:00",
+     "location": "西安市"
+    },
+    {
+     "status": "已签收",
+     "at": "2026-06-05 13:30:00",
+     "location": "西安市",
+     "signed_by": "收件人本人"
+    }
+   ]
+  },
+  {
+   "evidence_id": "DEMO-TRK-7300110008000000005",
+   "order_id": "7300110008000000005",
+   "case_id": "S10008",
+   "carrier": "圆通快递",
+   "waybill": "YT1410008000005",
+   "events": [
+    {
+     "status": "已揽收",
+     "at": "2026-05-28 19:00:00",
+     "location": "广州市"
+    },
+    {
+     "status": "运输中",
+     "at": "2026-05-29 13:00:00",
+     "location": "湖南省转运中心"
+    },
+    {
+     "status": "派送中",
+     "at": "2026-05-30 17:00:00",
+     "location": "长沙市"
+    },
+    {
+     "status": "已签收",
+     "at": "2026-05-30 23:00:00",
+     "location": "长沙市",
+     "signed_by": "收件人本人"
+    }
+   ]
+  },
+  {
+   "evidence_id": "DEMO-TRK-7300110009000000001",
+   "order_id": "7300110009000000001",
+   "case_id": "S10009",
+   "carrier": "韵达快递",
+   "waybill": "YD1410009000001",
+   "events": [
+    {
+     "status": "已揽收",
+     "at": "2026-06-02 10:10:00",
+     "location": "广州市"
+    },
+    {
+     "status": "运输中",
+     "at": "2026-06-03 04:10:00",
+     "location": "福建省转运中心"
+    },
+    {
+     "status": "派送中",
+     "at": "2026-06-04 08:10:00",
+     "location": "厦门市"
+    },
+    {
+     "status": "已签收（快递柜代收）",
+     "at": "2026-06-04 14:10:00",
+     "location": "厦门市",
+     "signed_by": "快递柜"
+    }
+   ]
+  },
+  {
+   "evidence_id": "DEMO-TRK-7300110010000000001",
+   "order_id": "7300110010000000001",
+   "case_id": "S10010",
+   "carrier": "顺丰速运",
+   "waybill": "SF1410010000001",
+   "events": [
+    {
+     "status": "已揽收",
+     "at": "2026-05-21 06:00:00",
+     "location": "天津市"
+    },
+    {
+     "status": "运输中",
+     "at": "2026-05-22 00:00:00",
+     "location": "上海市转运中心"
+    },
+    {
+     "status": "派送中",
+     "at": "2026-05-23 04:00:00",
+     "location": "上海市"
+    },
+    {
+     "status": "已签收",
+     "at": "2026-05-23 10:00:00",
+     "location": "上海市",
+     "signed_by": "收件人本人"
+    }
+   ]
+  },
+  {
+   "evidence_id": "DEMO-TRK-7300110011000000001",
+   "order_id": "7300110011000000001",
+   "case_id": "S10011",
+   "carrier": "顺丰速运",
+   "waybill": "SF1410011000001",
+   "events": [
+    {
+     "status": "已揽收",
+     "at": "2026-06-03 18:00:00",
+     "location": "上海市"
+    },
+    {
+     "status": "运输中",
+     "at": "2026-06-04 12:00:00",
+     "location": "四川省转运中心"
+    },
+    {
+     "status": "运输中（到达中转站）",
+     "at": "2026-06-04 22:00:00",
+     "location": "四川省转运中心"
+    }
+   ]
+  },
+  {
+   "evidence_id": "DEMO-TRK-7300110012000000001",
+   "order_id": "7300110012000000001",
+   "case_id": "S10012",
+   "carrier": "顺丰速运",
+   "waybill": "SF1410012000001",
+   "events": [
+    {
+     "status": "已揽收",
+     "at": "2026-06-05 18:00:00",
+     "location": "天津市"
+    },
+    {
+     "status": "运输中",
+     "at": "2026-06-06 12:00:00",
+     "location": "江苏省转运中心"
+    },
+    {
+     "status": "派送中",
+     "at": "2026-06-07 16:00:00",
+     "location": "南京市"
+    },
+    {
+     "status": "已签收",
+     "at": "2026-06-07 22:00:00",
+     "location": "南京市",
+     "signed_by": "收件人本人"
+    }
+   ]
+  },
+  {
+   "evidence_id": "DEMO-TRK-7300110013000000001",
+   "order_id": "7300110013000000001",
+   "case_id": "S10013",
+   "carrier": "中通快递",
+   "waybill": "ZT1410013000001",
+   "events": [
+    {
+     "status": "已揽收",
+     "at": "2026-06-02 19:00:00",
+     "location": "天津市"
+    },
+    {
+     "status": "运输中",
+     "at": "2026-06-03 13:00:00",
+     "location": "浙江省转运中心"
+    },
+    {
+     "status": "派送中",
+     "at": "2026-06-04 17:00:00",
+     "location": "杭州市"
+    },
+    {
+     "status": "已签收",
+     "at": "2026-06-04 23:00:00",
+     "location": "杭州市",
+     "signed_by": "收件人本人"
+    }
+   ]
+  },
+  {
+   "evidence_id": "DEMO-TRK-7300110014000000002",
+   "order_id": "7300110014000000002",
+   "case_id": "S10014",
+   "carrier": "中通快递",
+   "waybill": "ZT1410014000002",
+   "events": [
+    {
+     "status": "已揽收",
+     "at": "2026-06-03 22:00:00",
+     "location": "天津市"
+    },
+    {
+     "status": "运输中",
+     "at": "2026-06-04 16:00:00",
+     "location": "湖北省转运中心"
+    },
+    {
+     "status": "派送中",
+     "at": "2026-06-05 20:00:00",
+     "location": "武汉市"
+    },
+    {
+     "status": "已签收",
+     "at": "2026-06-06 02:00:00",
+     "location": "武汉市",
+     "signed_by": "收件人本人"
+    }
+   ]
+  },
+  {
+   "evidence_id": "DEMO-TRK-7300110015000000001",
+   "order_id": "7300110015000000001",
+   "case_id": "S10015",
+   "carrier": "顺丰速运",
+   "waybill": "SF1410015000001",
+   "events": [
+    {
+     "status": "已揽收",
+     "at": "2026-06-07 08:00:00",
+     "location": "广州市"
+    },
+    {
+     "status": "运输中",
+     "at": "2026-06-08 02:00:00",
+     "location": "广东省转运中心"
+    },
+    {
+     "status": "派送中",
+     "at": "2026-06-09 06:00:00",
+     "location": "广州市"
+    },
+    {
+     "status": "已签收",
+     "at": "2026-06-09 12:00:00",
+     "location": "广州市",
+     "signed_by": "收件人本人"
+    }
+   ]
+  },
+  {
+   "evidence_id": "DEMO-TRK-7300110016000000001",
+   "order_id": "7300110016000000001",
+   "case_id": "S10016",
+   "carrier": "顺丰速运",
+   "waybill": "SF1410016000001",
+   "events": [
+    {
+     "status": "已揽收",
+     "at": "2026-06-02 20:00:00",
+     "location": "天津市"
+    },
+    {
+     "status": "运输中",
+     "at": "2026-06-03 14:00:00",
+     "location": "上海市转运中心"
+    },
+    {
+     "status": "派送中",
+     "at": "2026-06-04 18:00:00",
+     "location": "上海市"
+    },
+    {
+     "status": "已签收",
+     "at": "2026-06-05 00:00:00",
+     "location": "上海市",
+     "signed_by": "收件人本人"
+    }
+   ]
+  },
+  {
+   "evidence_id": "DEMO-TRK-7300110017000000001",
+   "order_id": "7300110017000000001",
+   "case_id": "S10017",
+   "carrier": "中通快递",
+   "waybill": "ZT1410017000001",
+   "events": [
+    {
+     "status": "已揽收",
+     "at": "2026-06-01 18:30:00",
+     "location": "天津市"
+    },
+    {
+     "status": "运输中",
+     "at": "2026-06-02 12:30:00",
+     "location": "山东省转运中心"
+    },
+    {
+     "status": "派送中",
+     "at": "2026-06-03 16:30:00",
+     "location": "青岛市"
+    },
+    {
+     "status": "已签收",
+     "at": "2026-06-03 22:30:00",
+     "location": "青岛市",
+     "signed_by": "收件人本人"
+    }
+   ]
+  },
+  {
+   "evidence_id": "DEMO-TRK-7300110018000000001",
+   "order_id": "7300110018000000001",
+   "case_id": "S10018",
+   "carrier": "顺丰速运",
+   "waybill": "SF1410018000001",
+   "events": [
+    {
+     "status": "已揽收",
+     "at": "2026-06-05 02:00:00",
+     "location": "广州市"
+    },
+    {
+     "status": "运输中",
+     "at": "2026-06-05 20:00:00",
+     "location": "湖南省转运中心"
+    },
+    {
+     "status": "派送中",
+     "at": "2026-06-07 00:00:00",
+     "location": "长沙市"
+    },
+    {
+     "status": "已签收",
+     "at": "2026-06-07 06:00:00",
+     "location": "长沙市",
+     "signed_by": "收件人本人"
+    }
+   ]
+  },
+  {
+   "evidence_id": "DEMO-TRK-7300110019000000001",
+   "order_id": "7300110019000000001",
+   "case_id": "S10019",
+   "carrier": "顺丰速运",
+   "waybill": "SF1410019000001",
+   "events": [
+    {
+     "status": "已揽收",
+     "at": "2026-06-06 10:40:00",
+     "location": "天津市"
+    },
+    {
+     "status": "运输中",
+     "at": "2026-06-07 04:40:00",
+     "location": "陕西省转运中心"
+    },
+    {
+     "status": "派送中",
+     "at": "2026-06-08 08:40:00",
+     "location": "西安市"
+    },
+    {
+     "status": "已签收",
+     "at": "2026-06-08 14:40:00",
+     "location": "西安市",
+     "signed_by": "收件人本人"
+    }
+   ]
+  }
+ ],
+ "members": [
+  {
+   "evidence_id": "DEMO-MEM-07939462",
+   "buyer": "苏m**",
+   "city": "杭州市",
+   "opening_tier": "普通会员",
+   "opening_points": 4885,
+   "benefits": [],
+   "opened_at": "2026-05-12 09:02:10",
+   "history": [],
+   "tier_changes": []
+  },
+  {
+   "evidence_id": "DEMO-MEM-14582750",
+   "buyer": "叶q**",
+   "city": "成都市",
+   "opening_tier": "银卡会员",
+   "opening_points": 4537,
+   "benefits": [],
+   "opened_at": "2026-05-10 19:20:05",
+   "history": [],
+   "tier_changes": []
+  },
+  {
+   "evidence_id": "DEMO-MEM-94584995",
+   "buyer": "何t**",
+   "city": "武汉市",
+   "opening_tier": "银卡会员",
+   "opening_points": 674,
+   "benefits": [],
+   "opened_at": "2026-05-11 22:11:00",
+   "history": [],
+   "tier_changes": []
+  },
+  {
+   "evidence_id": "DEMO-MEM-79552244",
+   "buyer": "朱y**",
+   "city": "南京市",
+   "opening_tier": "银卡会员",
+   "opening_points": 2826,
+   "benefits": [],
+   "opened_at": "2026-05-06 14:02:00",
+   "history": [],
+   "tier_changes": []
+  },
+  {
+   "evidence_id": "DEMO-MEM-74444804",
+   "buyer": "吴k**",
+   "city": "青岛市",
+   "opening_tier": "银卡会员",
+   "opening_points": 4884,
+   "benefits": [],
+   "opened_at": "2026-05-07 20:31:00",
+   "history": [],
+   "tier_changes": []
+  },
+  {
+   "evidence_id": "DEMO-MEM-34814201",
+   "buyer": "郑p**",
+   "city": "广州市",
+   "opening_tier": "普通会员",
+   "opening_points": 2035,
+   "benefits": [],
+   "opened_at": "2026-05-04 11:20:00",
+   "history": [],
+   "tier_changes": []
+  },
+  {
+   "evidence_id": "DEMO-MEM-43255739",
+   "buyer": "冯r**",
+   "city": "西安市",
+   "opening_tier": "普通会员",
+   "opening_points": 1180,
+   "benefits": [],
+   "opened_at": "2026-05-05 09:10:00",
+   "history": [],
+   "tier_changes": []
+  },
+  {
+   "evidence_id": "DEMO-MEM-67340622",
+   "buyer": "钱s**",
+   "city": "长沙市",
+   "opening_tier": "普通会员",
+   "opening_points": 4971,
+   "benefits": [],
+   "opened_at": "2026-05-05 15:00:00",
+   "history": [],
+   "tier_changes": []
+  },
+  {
+   "evidence_id": "DEMO-MEM-90740620",
+   "buyer": "周n**",
+   "city": "厦门市",
+   "opening_tier": "普通会员",
+   "opening_points": 1502,
+   "benefits": [],
+   "opened_at": "2026-05-07 10:05:00",
+   "history": [],
+   "tier_changes": []
+  },
+  {
+   "evidence_id": "DEMO-MEM-49851708",
+   "buyer": "孙l**",
+   "city": "上海市",
+   "opening_tier": "金卡会员",
+   "opening_points": 771,
+   "benefits": [],
+   "opened_at": "2026-05-08 21:00:00",
+   "history": [],
+   "tier_changes": []
+  },
+  {
+   "evidence_id": "DEMO-MEM-16513664",
+   "buyer": "陈h**",
+   "city": "成都市",
+   "opening_tier": "银卡会员",
+   "opening_points": 1243,
+   "benefits": [],
+   "opened_at": "2026-05-10 18:00:00",
+   "history": [],
+   "tier_changes": []
+  },
+  {
+   "evidence_id": "DEMO-MEM-92210822",
+   "buyer": "黄w**",
+   "city": "南京市",
+   "opening_tier": "普通会员",
+   "opening_points": 3514,
+   "benefits": [],
+   "opened_at": "2026-05-09 12:00:00",
+   "history": [],
+   "tier_changes": []
+  },
+  {
+   "evidence_id": "DEMO-MEM-30629639",
+   "buyer": "王j**",
+   "city": "杭州市",
+   "opening_tier": "普通会员",
+   "opening_points": 958,
+   "benefits": [],
+   "opened_at": "2026-05-07 16:00:00",
+   "history": [],
+   "tier_changes": []
+  },
+  {
+   "evidence_id": "DEMO-MEM-44424093",
+   "buyer": "刘c**",
+   "city": "武汉市",
+   "opening_tier": "银卡会员",
+   "opening_points": 578,
+   "benefits": [],
+   "opened_at": "2026-05-08 10:30:00",
+   "history": [],
+   "tier_changes": []
+  },
+  {
+   "evidence_id": "DEMO-MEM-12470203",
+   "buyer": "许a**",
+   "city": "广州市",
+   "opening_tier": "银卡会员",
+   "opening_points": 4530,
+   "benefits": [],
+   "opened_at": "2026-05-09 09:00:00",
+   "history": [],
+   "tier_changes": []
+  },
+  {
+   "evidence_id": "DEMO-MEM-67578095",
+   "buyer": "马d**",
+   "city": "上海市",
+   "opening_tier": "金卡会员",
+   "opening_points": 3231,
+   "benefits": [],
+   "opened_at": "2026-05-09 14:00:00",
+   "history": [],
+   "tier_changes": []
+  },
+  {
+   "evidence_id": "DEMO-MEM-43530366",
+   "buyer": "林b**",
+   "city": "青岛市",
+   "opening_tier": "银卡会员",
+   "opening_points": 3379,
+   "benefits": [],
+   "opened_at": "2026-05-08 20:00:00",
+   "history": [
+    {
+     "at": "2026-06-02 20:00:00",
+     "change": -500,
+     "reason": "Points redeemed for a coupon (demo record)"
+    }
+   ],
+   "tier_changes": []
+  },
+  {
+   "evidence_id": "DEMO-MEM-96247800",
+   "buyer": "罗v**",
+   "city": "长沙市",
+   "opening_tier": "金卡会员",
+   "opening_points": 609,
+   "benefits": [],
+   "opened_at": "2026-05-09 19:00:00",
+   "history": [],
+   "tier_changes": []
+  },
+  {
+   "evidence_id": "DEMO-MEM-33553106",
+   "buyer": "宋f**",
+   "city": "西安市",
+   "opening_tier": "普通会员",
+   "opening_points": 3009,
+   "benefits": [],
+   "opened_at": "2026-05-08 11:00:00",
+   "history": [],
+   "tier_changes": []
+  },
+  {
+   "evidence_id": "DEMO-MEM-31462393",
+   "buyer": "谢e**",
+   "city": "上海市",
+   "opening_tier": "普通会员",
+   "opening_points": 874,
+   "benefits": [],
+   "opened_at": "2026-05-07 13:00:00",
+   "history": [],
+   "tier_changes": []
+  }
+ ],
+ "products": [
+  {
+   "evidence_id": "DEMO-PROD-CR30301",
+   "sku": "CR30301",
+   "name": "示例神经酰胺修护面霜50ml",
+   "category": "护肤",
+   "step": "面霜",
+   "used_with_steps": [
+    "精华",
+    "眼霜",
+    "防晒"
+   ],
+   "tags": [
+    "修护"
+   ],
+   "size": "50ml",
+   "list_price": 268,
+   "ingredients": null,
+   "in_dataset_orders": true,
+   "note": "Sample catalogue for the fictional demo shop. Ingredient lists, efficacy and suitability claims are not provided; tags repeat words in the product name."
+  },
+  {
+   "evidence_id": "DEMO-PROD-CR40401",
+   "sku": "CR40401",
+   "name": "示例舒缓补水面膜(10片)",
+   "category": "护肤",
+   "step": "面膜",
+   "used_with_steps": [
+    "精华",
+    "面霜"
+   ],
+   "tags": [
+    "舒缓"
+   ],
+   "size": null,
+   "list_price": 129,
+   "ingredients": null,
+   "in_dataset_orders": true,
+   "note": "Sample catalogue for the fictional demo shop. Ingredient lists, efficacy and suitability claims are not provided; tags repeat words in the product name."
+  },
+  {
+   "evidence_id": "DEMO-PROD-CR10101",
+   "sku": "CR10101",
+   "name": "示例丝绒唇釉 #01晚霞红",
+   "category": "彩妆",
+   "step": "唇妆",
+   "used_with_steps": [
+    "唇部护理",
+    "卸妆"
+   ],
+   "tags": [],
+   "size": null,
+   "list_price": 159,
+   "ingredients": null,
+   "in_dataset_orders": true,
+   "note": "Sample catalogue for the fictional demo shop. Ingredient lists, efficacy and suitability claims are not provided; tags repeat words in the product name."
+  },
+  {
+   "evidence_id": "DEMO-PROD-CR70701",
+   "sku": "CR70701",
+   "name": "示例清爽防晒乳SPF50+ 50ml",
+   "category": "防晒",
+   "step": "防晒",
+   "used_with_steps": [
+    "卸妆",
+    "晒后"
+   ],
+   "tags": [
+    "清爽"
+   ],
+   "size": "50ml",
+   "list_price": 169,
+   "ingredients": null,
+   "in_dataset_orders": true,
+   "note": "Sample catalogue for the fictional demo shop. Ingredient lists, efficacy and suitability claims are not provided; tags repeat words in the product name."
+  },
+  {
+   "evidence_id": "DEMO-PROD-CR80801",
+   "sku": "CR80801",
+   "name": "示例玻尿酸保湿精华30ml",
+   "category": "护肤",
+   "step": "精华",
+   "used_with_steps": [
+    "面霜",
+    "眼霜",
+    "爽肤水"
+   ],
+   "tags": [
+    "保湿"
+   ],
+   "size": "30ml",
+   "list_price": 329,
+   "ingredients": null,
+   "in_dataset_orders": true,
+   "note": "Sample catalogue for the fictional demo shop. Ingredient lists, efficacy and suitability claims are not provided; tags repeat words in the product name."
+  },
+  {
+   "evidence_id": "DEMO-PROD-CR20201",
+   "sku": "CR20201",
+   "name": "示例柔光粉底液30ml #N02象牙白",
+   "category": "彩妆",
+   "step": "底妆",
+   "used_with_steps": [
+    "妆前",
+    "定妆",
+    "卸妆",
+    "美妆工具"
+   ],
+   "tags": [],
+   "size": "30ml",
+   "list_price": 259,
+   "ingredients": null,
+   "in_dataset_orders": true,
+   "note": "Sample catalogue for the fictional demo shop. Ingredient lists, efficacy and suitability claims are not provided; tags repeat words in the product name."
+  },
+  {
+   "evidence_id": "DEMO-PROD-CR50501",
+   "sku": "CR50501",
+   "name": "示例保湿眼霜15ml",
+   "category": "护肤",
+   "step": "眼霜",
+   "used_with_steps": [
+    "精华",
+    "面霜"
+   ],
+   "tags": [
+    "保湿"
+   ],
+   "size": "15ml",
+   "list_price": 199,
+   "ingredients": null,
+   "in_dataset_orders": true,
+   "note": "Sample catalogue for the fictional demo shop. Ingredient lists, efficacy and suitability claims are not provided; tags repeat words in the product name."
+  },
+  {
+   "evidence_id": "DEMO-PROD-CR60601",
+   "sku": "CR60601",
+   "name": "示例焕颜礼盒(面霜50ml+精华30ml)",
+   "category": "护肤",
+   "step": "礼盒",
+   "used_with_steps": [],
+   "tags": [],
+   "size": "50ml",
+   "list_price": 599,
+   "ingredients": null,
+   "in_dataset_orders": true,
+   "note": "Sample catalogue for the fictional demo shop. Ingredient lists, efficacy and suitability claims are not provided; tags repeat words in the product name."
+  },
+  {
+   "evidence_id": "DEMO-PROD-CR34001",
+   "sku": "CR34001",
+   "name": "示例持妆妆前乳30ml",
+   "category": "彩妆",
+   "step": "妆前",
+   "used_with_steps": [
+    "底妆",
+    "定妆"
+   ],
+   "tags": [
+    "持妆"
+   ],
+   "size": "30ml",
+   "list_price": 189,
+   "ingredients": null,
+   "in_dataset_orders": false,
+   "note": "Sample catalogue for the fictional demo shop. Ingredient lists, efficacy and suitability claims are not provided; tags repeat words in the product name. Added for the demo: no order in the dataset contains it."
+  },
+  {
+   "evidence_id": "DEMO-PROD-CR34002",
+   "sku": "CR34002",
+   "name": "示例柔焦定妆散粉8g",
+   "category": "彩妆",
+   "step": "定妆",
+   "used_with_steps": [
+    "底妆"
+   ],
+   "tags": [],
+   "size": "8g",
+   "list_price": 199,
+   "ingredients": null,
+   "in_dataset_orders": false,
+   "note": "Sample catalogue for the fictional demo shop. Ingredient lists, efficacy and suitability claims are not provided; tags repeat words in the product name. Added for the demo: no order in the dataset contains it."
+  },
+  {
+   "evidence_id": "DEMO-PROD-CR34003",
+   "sku": "CR34003",
+   "name": "示例持久定妆喷雾100ml",
+   "category": "彩妆",
+   "step": "定妆",
+   "used_with_steps": [
+    "底妆"
+   ],
+   "tags": [
+    "持久"
+   ],
+   "size": "100ml",
+   "list_price": 159,
+   "ingredients": null,
+   "in_dataset_orders": false,
+   "note": "Sample catalogue for the fictional demo shop. Ingredient lists, efficacy and suitability claims are not provided; tags repeat words in the product name. Added for the demo: no order in the dataset contains it."
+  },
+  {
+   "evidence_id": "DEMO-PROD-CR34004",
+   "sku": "CR34004",
+   "name": "示例无痕遮瑕液6ml #01浅肤色",
+   "category": "彩妆",
+   "step": "底妆",
+   "used_with_steps": [
+    "妆前",
+    "定妆",
+    "卸妆",
+    "美妆工具"
+   ],
+   "tags": [],
+   "size": "6ml",
+   "list_price": 149,
+   "ingredients": null,
+   "in_dataset_orders": false,
+   "note": "Sample catalogue for the fictional demo shop. Ingredient lists, efficacy and suitability claims are not provided; tags repeat words in the product name. Added for the demo: no order in the dataset contains it."
+  },
+  {
+   "evidence_id": "DEMO-PROD-CR34005",
+   "sku": "CR34005",
+   "name": "示例水润气垫粉底13g #N02自然色",
+   "category": "彩妆",
+   "step": "底妆",
+   "used_with_steps": [
+    "妆前",
+    "定妆",
+    "卸妆",
+    "美妆工具"
+   ],
+   "tags": [
+    "水润"
+   ],
+   "size": "13g",
+   "list_price": 289,
+   "ingredients": null,
+   "in_dataset_orders": false,
+   "note": "Sample catalogue for the fictional demo shop. Ingredient lists, efficacy and suitability claims are not provided; tags repeat words in the product name. Added for the demo: no order in the dataset contains it."
+  },
+  {
+   "evidence_id": "DEMO-PROD-CR34006",
+   "sku": "CR34006",
+   "name": "示例柔雾腮红5g #02蜜桃粉",
+   "category": "彩妆",
+   "step": "腮红",
+   "used_with_steps": [
+    "底妆",
+    "美妆工具"
+   ],
+   "tags": [
+    "柔雾"
+   ],
+   "size": "5g",
+   "list_price": 139,
+   "ingredients": null,
+   "in_dataset_orders": false,
+   "note": "Sample catalogue for the fictional demo shop. Ingredient lists, efficacy and suitability claims are not provided; tags repeat words in the product name. Added for the demo: no order in the dataset contains it."
+  },
+  {
+   "evidence_id": "DEMO-PROD-CR34007",
+   "sku": "CR34007",
+   "name": "示例纤长防水睫毛膏8ml",
+   "category": "彩妆",
+   "step": "眼妆",
+   "used_with_steps": [
+    "卸妆",
+    "眉妆"
+   ],
+   "tags": [
+    "防水"
+   ],
+   "size": "8ml",
+   "list_price": 149,
+   "ingredients": null,
+   "in_dataset_orders": false,
+   "note": "Sample catalogue for the fictional demo shop. Ingredient lists, efficacy and suitability claims are not provided; tags repeat words in the product name. Added for the demo: no order in the dataset contains it."
+  },
+  {
+   "evidence_id": "DEMO-PROD-CR34008",
+   "sku": "CR34008",
+   "name": "示例极细防水眼线液笔 #01黑色",
+   "category": "彩妆",
+   "step": "眼妆",
+   "used_with_steps": [
+    "卸妆",
+    "眉妆"
+   ],
+   "tags": [
+    "防水"
+   ],
+   "size": null,
+   "list_price": 109,
+   "ingredients": null,
+   "in_dataset_orders": false,
+   "note": "Sample catalogue for the fictional demo shop. Ingredient lists, efficacy and suitability claims are not provided; tags repeat words in the product name. Added for the demo: no order in the dataset contains it."
+  },
+  {
+   "evidence_id": "DEMO-PROD-CR34009",
+   "sku": "CR34009",
+   "name": "示例润泽口红3.5g #03豆沙色",
+   "category": "彩妆",
+   "step": "唇妆",
+   "used_with_steps": [
+    "唇部护理",
+    "卸妆"
+   ],
+   "tags": [],
+   "size": "3.5g",
+   "list_price": 199,
+   "ingredients": null,
+   "in_dataset_orders": false,
+   "note": "Sample catalogue for the fictional demo shop. Ingredient lists, efficacy and suitability claims are not provided; tags repeat words in the product name. Added for the demo: no order in the dataset contains it."
+  },
+  {
+   "evidence_id": "DEMO-PROD-CR34010",
+   "sku": "CR34010",
+   "name": "示例滋润护唇膏4g",
+   "category": "彩妆",
+   "step": "唇部护理",
+   "used_with_steps": [],
+   "tags": [],
+   "size": "4g",
+   "list_price": 79,
+   "ingredients": null,
+   "in_dataset_orders": false,
+   "note": "Sample catalogue for the fictional demo shop. Ingredient lists, efficacy and suitability claims are not provided; tags repeat words in the product name. Added for the demo: no order in the dataset contains it."
+  },
+  {
+   "evidence_id": "DEMO-PROD-CR34011",
+   "sku": "CR34011",
+   "name": "示例美妆蛋(2只装)",
+   "category": "彩妆",
+   "step": "美妆工具",
+   "used_with_steps": [],
+   "tags": [],
+   "size": null,
+   "list_price": 49,
+   "ingredients": null,
+   "in_dataset_orders": false,
+   "note": "Sample catalogue for the fictional demo shop. Ingredient lists, efficacy and suitability claims are not provided; tags repeat words in the product name. Added for the demo: no order in the dataset contains it."
+  },
+  {
+   "evidence_id": "DEMO-PROD-CR34012",
+   "sku": "CR34012",
+   "name": "示例粉底刷",
+   "category": "彩妆",
+   "step": "底妆",
+   "used_with_steps": [
+    "妆前",
+    "定妆",
+    "卸妆",
+    "美妆工具"
+   ],
+   "tags": [],
+   "size": null,
+   "list_price": 89,
+   "ingredients": null,
+   "in_dataset_orders": false,
+   "note": "Sample catalogue for the fictional demo shop. Ingredient lists, efficacy and suitability claims are not provided; tags repeat words in the product name. Added for the demo: no order in the dataset contains it."
+  },
+  {
+   "evidence_id": "DEMO-PROD-CR24001",
+   "sku": "CR24001",
+   "name": "示例净透卸妆油150ml",
+   "category": "护肤",
+   "step": "卸妆",
+   "used_with_steps": [
+    "洁面"
+   ],
+   "tags": [
+    "净透"
+   ],
+   "size": "150ml",
+   "list_price": 168,
+   "ingredients": null,
+   "in_dataset_orders": false,
+   "note": "Sample catalogue for the fictional demo shop. Ingredient lists, efficacy and suitability claims are not provided; tags repeat words in the product name. Added for the demo: no order in the dataset contains it."
+  },
+  {
+   "evidence_id": "DEMO-PROD-CR24002",
+   "sku": "CR24002",
+   "name": "示例眼唇卸妆液100ml",
+   "category": "护肤",
+   "step": "卸妆",
+   "used_with_steps": [
+    "洁面"
+   ],
+   "tags": [],
+   "size": "100ml",
+   "list_price": 98,
+   "ingredients": null,
+   "in_dataset_orders": false,
+   "note": "Sample catalogue for the fictional demo shop. Ingredient lists, efficacy and suitability claims are not provided; tags repeat words in the product name. Added for the demo: no order in the dataset contains it."
+  },
+  {
+   "evidence_id": "DEMO-PROD-CR24003",
+   "sku": "CR24003",
+   "name": "示例保湿爽肤水200ml",
+   "category": "护肤",
+   "step": "爽肤水",
+   "used_with_steps": [
+    "精华",
+    "面霜"
+   ],
+   "tags": [
+    "保湿"
+   ],
+   "size": "200ml",
+   "list_price": 189,
+   "ingredients": null,
+   "in_dataset_orders": false,
+   "note": "Sample catalogue for the fictional demo shop. Ingredient lists, efficacy and suitability claims are not provided; tags repeat words in the product name. Added for the demo: no order in the dataset contains it."
+  },
+  {
+   "evidence_id": "DEMO-PROD-CR24004",
+   "sku": "CR24004",
+   "name": "示例舒缓修护精华水150ml",
+   "category": "护肤",
+   "step": "爽肤水",
+   "used_with_steps": [
+    "精华",
+    "面霜"
+   ],
+   "tags": [
+    "修护",
+    "舒缓"
+   ],
+   "size": "150ml",
+   "list_price": 219,
+   "ingredients": null,
+   "in_dataset_orders": false,
+   "note": "Sample catalogue for the fictional demo shop. Ingredient lists, efficacy and suitability claims are not provided; tags repeat words in the product name. Added for the demo: no order in the dataset contains it."
+  },
+  {
+   "evidence_id": "DEMO-PROD-CR24005",
+   "sku": "CR24005",
+   "name": "示例玻尿酸保湿精华30ml",
+   "category": "护肤",
+   "step": "精华",
+   "used_with_steps": [
+    "面霜",
+    "眼霜",
+    "爽肤水"
+   ],
+   "tags": [
+    "保湿"
+   ],
+   "size": "30ml",
+   "list_price": 329,
+   "ingredients": null,
+   "in_dataset_orders": false,
+   "note": "Sample catalogue for the fictional demo shop. Ingredient lists, efficacy and suitability claims are not provided; tags repeat words in the product name. Added for the demo: no order in the dataset contains it."
+  },
+  {
+   "evidence_id": "DEMO-PROD-CR24006",
+   "sku": "CR24006",
+   "name": "示例清爽控油乳液100ml",
+   "category": "护肤",
+   "step": "乳液",
+   "used_with_steps": [
+    "精华",
+    "防晒"
+   ],
+   "tags": [
+    "控油",
+    "清爽"
+   ],
+   "size": "100ml",
+   "list_price": 199,
+   "ingredients": null,
+   "in_dataset_orders": false,
+   "note": "Sample catalogue for the fictional demo shop. Ingredient lists, efficacy and suitability claims are not provided; tags repeat words in the product name. Added for the demo: no order in the dataset contains it."
+  },
+  {
+   "evidence_id": "DEMO-PROD-CR24007",
+   "sku": "CR24007",
+   "name": "示例水润保湿面霜50ml",
+   "category": "护肤",
+   "step": "面霜",
+   "used_with_steps": [
+    "精华",
+    "眼霜",
+    "防晒"
+   ],
+   "tags": [
+    "保湿",
+    "水润"
+   ],
+   "size": "50ml",
+   "list_price": 259,
+   "ingredients": null,
+   "in_dataset_orders": false,
+   "note": "Sample catalogue for the fictional demo shop. Ingredient lists, efficacy and suitability claims are not provided; tags repeat words in the product name. Added for the demo: no order in the dataset contains it."
+  },
+  {
+   "evidence_id": "DEMO-PROD-CR24008",
+   "sku": "CR24008",
+   "name": "示例紧致抗皱眼霜15ml",
+   "category": "护肤",
+   "step": "眼霜",
+   "used_with_steps": [
+    "精华",
+    "面霜"
+   ],
+   "tags": [
+    "紧致"
+   ],
+   "size": "15ml",
+   "list_price": 359,
+   "ingredients": null,
+   "in_dataset_orders": false,
+   "note": "Sample catalogue for the fictional demo shop. Ingredient lists, efficacy and suitability claims are not provided; tags repeat words in the product name. Added for the demo: no order in the dataset contains it."
+  },
+  {
+   "evidence_id": "DEMO-PROD-CR24009",
+   "sku": "CR24009",
+   "name": "示例清洁泥膜100g",
+   "category": "护肤",
+   "step": "面膜",
+   "used_with_steps": [
+    "精华",
+    "面霜"
+   ],
+   "tags": [],
+   "size": "100g",
+   "list_price": 149,
+   "ingredients": null,
+   "in_dataset_orders": false,
+   "note": "Sample catalogue for the fictional demo shop. Ingredient lists, efficacy and suitability claims are not provided; tags repeat words in the product name. Added for the demo: no order in the dataset contains it."
+  },
+  {
+   "evidence_id": "DEMO-PROD-CR24010",
+   "sku": "CR24010",
+   "name": "示例保湿睡眠面膜80ml",
+   "category": "护肤",
+   "step": "面膜",
+   "used_with_steps": [
+    "精华",
+    "面霜"
+   ],
+   "tags": [
+    "保湿"
+   ],
+   "size": "80ml",
+   "list_price": 179,
+   "ingredients": null,
+   "in_dataset_orders": false,
+   "note": "Sample catalogue for the fictional demo shop. Ingredient lists, efficacy and suitability claims are not provided; tags repeat words in the product name. Added for the demo: no order in the dataset contains it."
+  },
+  {
+   "evidence_id": "DEMO-PROD-CR24011",
+   "sku": "CR24011",
+   "name": "示例温和去角质啫喱100ml",
+   "category": "护肤",
+   "step": "洁面",
+   "used_with_steps": [
+    "爽肤水",
+    "卸妆"
+   ],
+   "tags": [
+    "温和"
+   ],
+   "size": "100ml",
+   "list_price": 129,
+   "ingredients": null,
+   "in_dataset_orders": false,
+   "note": "Sample catalogue for the fictional demo shop. Ingredient lists, efficacy and suitability claims are not provided; tags repeat words in the product name. Added for the demo: no order in the dataset contains it."
+  },
+  {
+   "evidence_id": "DEMO-PROD-CR24012",
+   "sku": "CR24012",
+   "name": "示例身体乳250ml",
+   "category": "护肤",
+   "step": "身体护理",
+   "used_with_steps": [],
+   "tags": [],
+   "size": "250ml",
+   "list_price": 119,
+   "ingredients": null,
+   "in_dataset_orders": false,
+   "note": "Sample catalogue for the fictional demo shop. Ingredient lists, efficacy and suitability claims are not provided; tags repeat words in the product name. Added for the demo: no order in the dataset contains it."
+  },
+  {
+   "evidence_id": "DEMO-PROD-CR24013",
+   "sku": "CR24013",
+   "name": "示例护手霜50ml",
+   "category": "护肤",
+   "step": "身体护理",
+   "used_with_steps": [],
+   "tags": [],
+   "size": "50ml",
+   "list_price": 59,
+   "ingredients": null,
+   "in_dataset_orders": false,
+   "note": "Sample catalogue for the fictional demo shop. Ingredient lists, efficacy and suitability claims are not provided; tags repeat words in the product name. Added for the demo: no order in the dataset contains it."
+  },
+  {
+   "evidence_id": "DEMO-PROD-CR25001",
+   "sku": "CR25001",
+   "name": "示例清爽防晒乳SPF50+ 50ml",
+   "category": "防晒",
+   "step": "防晒",
+   "used_with_steps": [
+    "卸妆",
+    "晒后"
+   ],
+   "tags": [
+    "清爽"
+   ],
+   "size": "50ml",
+   "list_price": 169,
+   "ingredients": null,
+   "in_dataset_orders": false,
+   "note": "Sample catalogue for the fictional demo shop. Ingredient lists, efficacy and suitability claims are not provided; tags repeat words in the product name. Added for the demo: no order in the dataset contains it."
+  },
+  {
+   "evidence_id": "DEMO-PROD-CR25002",
+   "sku": "CR25002",
+   "name": "示例轻薄防晒喷雾SPF30 120ml",
+   "category": "防晒",
+   "step": "防晒",
+   "used_with_steps": [
+    "卸妆",
+    "晒后"
+   ],
+   "tags": [
+    "轻薄"
+   ],
+   "size": "120ml",
+   "list_price": 139,
+   "ingredients": null,
+   "in_dataset_orders": false,
+   "note": "Sample catalogue for the fictional demo shop. Ingredient lists, efficacy and suitability claims are not provided; tags repeat words in the product name. Added for the demo: no order in the dataset contains it."
+  },
+  {
+   "evidence_id": "DEMO-PROD-CR25003",
+   "sku": "CR25003",
+   "name": "示例晒后舒缓凝胶150ml",
+   "category": "防晒",
+   "step": "晒后",
+   "used_with_steps": [],
+   "tags": [
+    "舒缓"
+   ],
+   "size": "150ml",
+   "list_price": 99,
+   "ingredients": null,
+   "in_dataset_orders": false,
+   "note": "Sample catalogue for the fictional demo shop. Ingredient lists, efficacy and suitability claims are not provided; tags repeat words in the product name. Added for the demo: no order in the dataset contains it."
+  },
+  {
+   "evidence_id": "DEMO-PROD-CR46001",
+   "sku": "CR46001",
+   "name": "示例丰盈蓬松洗发水500ml",
+   "category": "护发",
+   "step": "洗发",
+   "used_with_steps": [
+    "护发素",
+    "发膜",
+    "护发精油"
+   ],
+   "tags": [
+    "蓬松",
+    "丰盈"
+   ],
+   "size": "500ml",
+   "list_price": 129,
+   "ingredients": null,
+   "in_dataset_orders": false,
+   "note": "Sample catalogue for the fictional demo shop. Ingredient lists, efficacy and suitability claims are not provided; tags repeat words in the product name. Added for the demo: no order in the dataset contains it."
+  },
+  {
+   "evidence_id": "DEMO-PROD-CR46002",
+   "sku": "CR46002",
+   "name": "示例修护滋养洗发水500ml",
+   "category": "护发",
+   "step": "洗发",
+   "used_with_steps": [
+    "护发素",
+    "发膜",
+    "护发精油"
+   ],
+   "tags": [
+    "修护",
+    "滋养"
+   ],
+   "size": "500ml",
+   "list_price": 139,
+   "ingredients": null,
+   "in_dataset_orders": false,
+   "note": "Sample catalogue for the fictional demo shop. Ingredient lists, efficacy and suitability claims are not provided; tags repeat words in the product name. Added for the demo: no order in the dataset contains it."
+  },
+  {
+   "evidence_id": "DEMO-PROD-CR46003",
+   "sku": "CR46003",
+   "name": "示例轻盈护发素500ml",
+   "category": "护发",
+   "step": "护发素",
+   "used_with_steps": [
+    "洗发",
+    "发膜"
+   ],
+   "tags": [],
+   "size": "500ml",
+   "list_price": 129,
+   "ingredients": null,
+   "in_dataset_orders": false,
+   "note": "Sample catalogue for the fictional demo shop. Ingredient lists, efficacy and suitability claims are not provided; tags repeat words in the product name. Added for the demo: no order in the dataset contains it."
+  },
+  {
+   "evidence_id": "DEMO-PROD-CR46004",
+   "sku": "CR46004",
+   "name": "示例修护滋养护发素500ml",
+   "category": "护发",
+   "step": "护发素",
+   "used_with_steps": [
+    "洗发",
+    "发膜"
+   ],
+   "tags": [
+    "修护",
+    "滋养"
+   ],
+   "size": "500ml",
+   "list_price": 139,
+   "ingredients": null,
+   "in_dataset_orders": false,
+   "note": "Sample catalogue for the fictional demo shop. Ingredient lists, efficacy and suitability claims are not provided; tags repeat words in the product name. Added for the demo: no order in the dataset contains it."
+  },
+  {
+   "evidence_id": "DEMO-PROD-CR46005",
+   "sku": "CR46005",
+   "name": "示例头皮净化磨砂膏200g",
+   "category": "护发",
+   "step": "头皮护理",
+   "used_with_steps": [],
+   "tags": [],
+   "size": "200g",
+   "list_price": 159,
+   "ingredients": null,
+   "in_dataset_orders": false,
+   "note": "Sample catalogue for the fictional demo shop. Ingredient lists, efficacy and suitability claims are not provided; tags repeat words in the product name. Added for the demo: no order in the dataset contains it."
+  },
+  {
+   "evidence_id": "DEMO-PROD-CR46006",
+   "sku": "CR46006",
+   "name": "示例免洗护发喷雾150ml",
+   "category": "护发",
+   "step": "护发精油",
+   "used_with_steps": [
+    "洗发",
+    "发膜"
+   ],
+   "tags": [],
+   "size": "150ml",
+   "list_price": 109,
+   "ingredients": null,
+   "in_dataset_orders": false,
+   "note": "Sample catalogue for the fictional demo shop. Ingredient lists, efficacy and suitability claims are not provided; tags repeat words in the product name. Added for the demo: no order in the dataset contains it."
+  },
+  {
+   "evidence_id": "DEMO-PROD-CR46007",
+   "sku": "CR46007",
+   "name": "示例蓬松造型喷雾120ml",
+   "category": "护发",
+   "step": "造型",
+   "used_with_steps": [],
+   "tags": [
+    "蓬松"
+   ],
+   "size": "120ml",
+   "list_price": 99,
+   "ingredients": null,
+   "in_dataset_orders": false,
+   "note": "Sample catalogue for the fictional demo shop. Ingredient lists, efficacy and suitability claims are not provided; tags repeat words in the product name. Added for the demo: no order in the dataset contains it."
+  },
+  {
+   "evidence_id": "DEMO-PROD-CR50001",
+   "sku": "CR50001",
+   "name": "示例白茶淡香水30ml",
+   "category": "香水",
+   "step": "香水",
+   "used_with_steps": [],
+   "tags": [],
+   "size": "30ml",
+   "list_price": 399,
+   "ingredients": null,
+   "in_dataset_orders": false,
+   "note": "Sample catalogue for the fictional demo shop. Ingredient lists, efficacy and suitability claims are not provided; tags repeat words in the product name. Added for the demo: no order in the dataset contains it."
+  },
+  {
+   "evidence_id": "DEMO-PROD-CR50002",
+   "sku": "CR50002",
+   "name": "示例柑橘淡香水30ml",
+   "category": "香水",
+   "step": "香水",
+   "used_with_steps": [],
+   "tags": [],
+   "size": "30ml",
+   "list_price": 399,
+   "ingredients": null,
+   "in_dataset_orders": false,
+   "note": "Sample catalogue for the fictional demo shop. Ingredient lists, efficacy and suitability claims are not provided; tags repeat words in the product name. Added for the demo: no order in the dataset contains it."
+  },
+  {
+   "evidence_id": "DEMO-PROD-CR60001",
+   "sku": "CR60001",
+   "name": "示例旅行洗护三件套(洗发水50ml+护发素50ml+发膜30ml)",
+   "category": "护发",
+   "step": "礼盒",
+   "used_with_steps": [],
+   "tags": [],
+   "size": "50ml",
+   "list_price": 89,
+   "ingredients": null,
+   "in_dataset_orders": false,
+   "note": "Sample catalogue for the fictional demo shop. Ingredient lists, efficacy and suitability claims are not provided; tags repeat words in the product name. Added for the demo: no order in the dataset contains it."
+  },
+  {
+   "evidence_id": "DEMO-PROD-CR60002",
+   "sku": "CR60002",
+   "name": "示例彩妆入门礼盒(唇釉+眼影盘+眉笔)",
+   "category": "彩妆",
+   "step": "礼盒",
+   "used_with_steps": [],
+   "tags": [],
+   "size": null,
+   "list_price": 329,
+   "ingredients": null,
+   "in_dataset_orders": false,
+   "note": "Sample catalogue for the fictional demo shop. Ingredient lists, efficacy and suitability claims are not provided; tags repeat words in the product name. Added for the demo: no order in the dataset contains it."
+  },
+  {
+   "evidence_id": "DEMO-PROD-CR60003",
+   "sku": "CR60003",
+   "name": "示例化妆棉(100片)",
+   "category": "其他",
+   "step": "美妆工具",
+   "used_with_steps": [],
+   "tags": [],
+   "size": null,
+   "list_price": 29,
+   "ingredients": null,
+   "in_dataset_orders": false,
+   "note": "Sample catalogue for the fictional demo shop. Ingredient lists, efficacy and suitability claims are not provided; tags repeat words in the product name. Added for the demo: no order in the dataset contains it."
+  }
+ ],
+ "fulfilment": [
+  {
+   "evidence_id": "DEMO-FUL-7300110002000000001",
+   "order_id": "7300110002000000001",
+   "case_id": "S10002",
+   "warehouse": "华北一仓",
+   "warehouse_city": "天津市",
+   "packed_at": "2026-06-04 08:40:00",
+   "dispatch_weight_g": 691,
+   "lines": [
+    {
+     "line": "item",
+     "sku": "CR40401",
+     "name": "示例舒缓补水面膜(10片)",
+     "ordered": 1,
+     "scanned": 1,
+     "scan_check": "Scanned SKU matches the order line.",
+     "batch_code": "2507H32",
+     "made_on": "2025-07-18",
+     "best_before": "2028-07-17"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "evidence_id": "DEMO-FUL-7300110003000000002",
+   "order_id": "7300110003000000002",
+   "case_id": "S10003",
+   "warehouse": "华北一仓",
+   "warehouse_city": "天津市",
+   "packed_at": "2026-06-05 05:05:00",
+   "dispatch_weight_g": 456,
+   "lines": [
+    {
+     "line": "item",
+     "sku": "CR40401",
+     "name": "示例舒缓补水面膜(10片)",
+     "ordered": 1,
+     "scanned": 1,
+     "scan_check": "Scanned SKU matches the order line.",
+     "batch_code": "2507H32",
+     "made_on": "2025-07-18",
+     "best_before": "2028-07-17"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "evidence_id": "DEMO-FUL-7300110004000000001",
+   "order_id": "7300110004000000001",
+   "case_id": "S10004",
+   "warehouse": "华南一仓",
+   "warehouse_city": "广州市",
+   "packed_at": "2026-06-01 13:20:00",
+   "dispatch_weight_g": 810,
+   "lines": [
+    {
+     "line": "item",
+     "sku": "CR10101",
+     "name": "示例丝绒唇釉 #01晚霞红",
+     "ordered": 1,
+     "scanned": 1,
+     "scan_check": "Scanned SKU differs from the order line; the scanned SKU is not recorded.",
+     "batch_code": "2511F64",
+     "made_on": "2025-11-13",
+     "best_before": "2028-11-12"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "evidence_id": "DEMO-FUL-7300110005000000002",
+   "order_id": "7300110005000000002",
+   "case_id": "S10005",
+   "warehouse": "华南一仓",
+   "warehouse_city": "广州市",
+   "packed_at": "2026-06-02 14:45:00",
+   "dispatch_weight_g": 730,
+   "lines": [
+    {
+     "line": "item",
+     "sku": "CR10101",
+     "name": "示例丝绒唇釉 #01晚霞红",
+     "ordered": 1,
+     "scanned": 1,
+     "scan_check": "Scanned SKU differs from the order line; the scanned SKU is not recorded.",
+     "batch_code": "2508A63",
+     "made_on": "2025-08-13",
+     "best_before": "2028-08-12"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "evidence_id": "DEMO-FUL-7300110006000000003",
+   "order_id": "7300110006000000003",
+   "case_id": "S10006",
+   "warehouse": "华北一仓",
+   "warehouse_city": "天津市",
+   "packed_at": "2026-06-01 18:00:00",
+   "dispatch_weight_g": 238,
+   "lines": [
+    {
+     "line": "item",
+     "sku": "CR10101",
+     "name": "示例丝绒唇釉 #01晚霞红",
+     "ordered": 1,
+     "scanned": 1,
+     "scan_check": "Scanned SKU matches the order line.",
+     "batch_code": "2511F64",
+     "made_on": "2025-11-13",
+     "best_before": "2028-11-12"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "evidence_id": "DEMO-FUL-7300110007000000004",
+   "order_id": "7300110007000000004",
+   "case_id": "S10007",
+   "warehouse": "华南一仓",
+   "warehouse_city": "广州市",
+   "packed_at": "2026-06-03 04:30:00",
+   "dispatch_weight_g": 715,
+   "lines": [
+    {
+     "line": "item",
+     "sku": "CR10101",
+     "name": "示例丝绒唇釉 #01晚霞红",
+     "ordered": 1,
+     "scanned": 1,
+     "scan_check": "Scanned SKU matches the order line.",
+     "batch_code": "2508A63",
+     "made_on": "2025-08-13",
+     "best_before": "2028-08-12"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "evidence_id": "DEMO-FUL-7300110008000000005",
+   "order_id": "7300110008000000005",
+   "case_id": "S10008",
+   "warehouse": "华南一仓",
+   "warehouse_city": "广州市",
+   "packed_at": "2026-05-28 14:00:00",
+   "dispatch_weight_g": 221,
+   "lines": [
+    {
+     "line": "item",
+     "sku": "CR10101",
+     "name": "示例丝绒唇釉 #01晚霞红",
+     "ordered": 1,
+     "scanned": 1,
+     "scan_check": "Scanned SKU matches the order line.",
+     "batch_code": "2508A63",
+     "made_on": "2025-08-13",
+     "best_before": "2028-08-12"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "evidence_id": "DEMO-FUL-7300110009000000001",
+   "order_id": "7300110009000000001",
+   "case_id": "S10009",
+   "warehouse": "华南一仓",
+   "warehouse_city": "广州市",
+   "packed_at": "2026-06-02 05:10:00",
+   "dispatch_weight_g": 732,
+   "lines": [
+    {
+     "line": "item",
+     "sku": "CR70701",
+     "name": "示例清爽防晒乳SPF50+ 50ml",
+     "ordered": 1,
+     "scanned": 1,
+     "scan_check": "Scanned SKU matches the order line.",
+     "batch_code": "2510F33",
+     "made_on": "2025-10-07",
+     "best_before": "2028-10-06"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "evidence_id": "DEMO-FUL-7300110010000000001",
+   "order_id": "7300110010000000001",
+   "case_id": "S10010",
+   "warehouse": "华北一仓",
+   "warehouse_city": "天津市",
+   "packed_at": "2026-05-21 01:00:00",
+   "dispatch_weight_g": 186,
+   "lines": [
+    {
+     "line": "item",
+     "sku": "CR80801",
+     "name": "示例玻尿酸保湿精华30ml",
+     "ordered": 1,
+     "scanned": 1,
+     "scan_check": "Scanned SKU matches the order line.",
+     "batch_code": "2603E46",
+     "made_on": "2026-03-01",
+     "best_before": "2029-02-28"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "evidence_id": "DEMO-FUL-7300110011000000001",
+   "order_id": "7300110011000000001",
+   "case_id": "S10011",
+   "warehouse": "华东一仓",
+   "warehouse_city": "上海市",
+   "packed_at": "2026-06-03 13:00:00",
+   "dispatch_weight_g": 472,
+   "lines": [
+    {
+     "line": "item",
+     "sku": "CR20201",
+     "name": "示例柔光粉底液30ml #N02象牙白",
+     "ordered": 1,
+     "scanned": 1,
+     "scan_check": "Scanned SKU matches the order line.",
+     "batch_code": "2509C20",
+     "made_on": "2025-09-24",
+     "best_before": "2028-09-23"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "evidence_id": "DEMO-FUL-7300110012000000001",
+   "order_id": "7300110012000000001",
+   "case_id": "S10012",
+   "warehouse": "华北一仓",
+   "warehouse_city": "天津市",
+   "packed_at": "2026-06-05 13:00:00",
+   "dispatch_weight_g": 381,
+   "lines": [
+    {
+     "line": "item",
+     "sku": "CR80801",
+     "name": "示例玻尿酸保湿精华30ml",
+     "ordered": 1,
+     "scanned": 1,
+     "scan_check": "Scanned SKU matches the order line.",
+     "batch_code": "2511C32",
+     "made_on": "2025-11-11",
+     "best_before": "2028-11-10"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "evidence_id": "DEMO-FUL-7300110013000000001",
+   "order_id": "7300110013000000001",
+   "case_id": "S10013",
+   "warehouse": "华北一仓",
+   "warehouse_city": "天津市",
+   "packed_at": "2026-06-02 14:00:00",
+   "dispatch_weight_g": 778,
+   "lines": [
+    {
+     "line": "item",
+     "sku": "CR50501",
+     "name": "示例保湿眼霜15ml",
+     "ordered": 1,
+     "scanned": 1,
+     "scan_check": "Scanned SKU matches the order line.",
+     "batch_code": "2509A36",
+     "made_on": "2025-09-24",
+     "best_before": "2028-09-23"
+    },
+    {
+     "line": "gift",
+     "name": "示例眼霜小样5ml",
+     "ordered": 1,
+     "scanned": 0
+    }
+   ],
+   "notes": []
+  },
+  {
+   "evidence_id": "DEMO-FUL-7300110014000000002",
+   "order_id": "7300110014000000002",
+   "case_id": "S10014",
+   "warehouse": "华北一仓",
+   "warehouse_city": "天津市",
+   "packed_at": "2026-06-03 17:00:00",
+   "dispatch_weight_g": 648,
+   "lines": [
+    {
+     "line": "item",
+     "sku": "CR50501",
+     "name": "示例保湿眼霜15ml",
+     "ordered": 1,
+     "scanned": 1,
+     "scan_check": "Scanned SKU matches the order line.",
+     "batch_code": "2509F94",
+     "made_on": "2025-09-04",
+     "best_before": "2028-09-03"
+    },
+    {
+     "line": "gift",
+     "name": "示例眼霜小样5ml",
+     "ordered": 1,
+     "scanned": 0
+    }
+   ],
+   "notes": []
+  },
+  {
+   "evidence_id": "DEMO-FUL-7300110015000000001",
+   "order_id": "7300110015000000001",
+   "case_id": "S10015",
+   "warehouse": "华南一仓",
+   "warehouse_city": "广州市",
+   "packed_at": "2026-06-07 03:00:00",
+   "dispatch_weight_g": 185,
+   "lines": [
+    {
+     "line": "item",
+     "sku": "CR80801",
+     "name": "示例玻尿酸保湿精华30ml",
+     "ordered": 1,
+     "scanned": 1,
+     "scan_check": "Scanned SKU matches the order line.",
+     "batch_code": "2511C32",
+     "made_on": "2025-11-11",
+     "best_before": "2028-11-10"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "evidence_id": "DEMO-FUL-7300110016000000001",
+   "order_id": "7300110016000000001",
+   "case_id": "S10016",
+   "warehouse": "华北一仓",
+   "warehouse_city": "天津市",
+   "packed_at": "2026-06-02 15:00:00",
+   "dispatch_weight_g": 228,
+   "lines": [
+    {
+     "line": "item",
+     "sku": "CR60601",
+     "name": "示例焕颜礼盒(面霜50ml+精华30ml)",
+     "ordered": 1,
+     "scanned": 1,
+     "scan_check": "Scanned SKU matches the order line.",
+     "batch_code": "2601F17",
+     "made_on": "2026-01-16",
+     "best_before": "2029-01-15"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "evidence_id": "DEMO-FUL-7300110017000000001",
+   "order_id": "7300110017000000001",
+   "case_id": "S10017",
+   "warehouse": "华北一仓",
+   "warehouse_city": "天津市",
+   "packed_at": "2026-06-01 13:30:00",
+   "dispatch_weight_g": 688,
+   "lines": [
+    {
+     "line": "item",
+     "sku": "CR50501",
+     "name": "示例保湿眼霜15ml",
+     "ordered": 1,
+     "scanned": 1,
+     "scan_check": "Scanned SKU matches the order line.",
+     "batch_code": "2509F94",
+     "made_on": "2025-09-04",
+     "best_before": "2028-09-03"
+    },
+    {
+     "line": "gift",
+     "name": "示例眼霜小样5ml",
+     "ordered": 1,
+     "scanned": 1
+    }
+   ],
+   "notes": []
+  },
+  {
+   "evidence_id": "DEMO-FUL-7300110018000000001",
+   "order_id": "7300110018000000001",
+   "case_id": "S10018",
+   "warehouse": "华南一仓",
+   "warehouse_city": "广州市",
+   "packed_at": "2026-06-04 21:00:00",
+   "dispatch_weight_g": 706,
+   "lines": [
+    {
+     "line": "item",
+     "sku": "CR20201",
+     "name": "示例柔光粉底液30ml #N02象牙白",
+     "ordered": 1,
+     "scanned": 1,
+     "scan_check": "Scanned SKU matches the order line.",
+     "batch_code": "2509C20",
+     "made_on": "2025-09-24",
+     "best_before": "2028-09-23"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "evidence_id": "DEMO-FUL-7300110019000000001",
+   "order_id": "7300110019000000001",
+   "case_id": "S10019",
+   "warehouse": "华北一仓",
+   "warehouse_city": "天津市",
+   "packed_at": "2026-06-06 05:40:00",
+   "dispatch_weight_g": 306,
+   "lines": [
+    {
+     "line": "item",
+     "sku": "CR20201",
+     "name": "示例柔光粉底液30ml #N02象牙白",
+     "ordered": 1,
+     "scanned": 1,
+     "scan_check": "Scanned SKU matches the order line.",
+     "batch_code": "2511H62",
+     "made_on": "2025-11-21",
+     "best_before": "2028-11-20"
+    }
+   ],
+   "notes": []
+  }
+ ],
+ "prices": [
+  {
+   "sku": "CR10101",
+   "at": "2026-05-28 13:00:00",
+   "price": 159,
+   "reason": "Listed price when this order was placed"
+  },
+  {
+   "sku": "CR10101",
+   "at": "2026-06-01 10:20:00",
+   "price": 159,
+   "reason": "Listed price when this order was placed"
+  },
+  {
+   "sku": "CR10101",
+   "at": "2026-06-01 16:00:00",
+   "price": 159,
+   "reason": "Listed price when this order was placed"
+  },
+  {
+   "sku": "CR10101",
+   "at": "2026-06-02 08:45:00",
+   "price": 159,
+   "reason": "Listed price when this order was placed"
+  },
+  {
+   "sku": "CR10101",
+   "at": "2026-06-02 19:30:00",
+   "price": 159,
+   "reason": "Listed price when this order was placed"
+  },
+  {
+   "sku": "CR20201",
+   "at": "2026-06-03 09:00:00",
+   "price": 259,
+   "reason": "Listed price when this order was placed"
+  },
+  {
+   "sku": "CR20201",
+   "at": "2026-06-04 18:00:00",
+   "price": 259,
+   "reason": "Listed price when this order was placed"
+  },
+  {
+   "sku": "CR20201",
+   "at": "2026-06-05 20:40:00",
+   "price": 259,
+   "reason": "Listed price when this order was placed"
+  },
+  {
+   "sku": "CR30301",
+   "at": "2026-06-02 20:14:00",
+   "price": 268,
+   "reason": "Listed price when this order was placed"
+  },
+  {
+   "sku": "CR40401",
+   "at": "2026-06-03 21:40:00",
+   "price": 129,
+   "reason": "Listed price when this order was placed"
+  },
+  {
+   "sku": "CR40401",
+   "at": "2026-06-04 12:05:00",
+   "price": 129,
+   "reason": "Listed price when this order was placed"
+  },
+  {
+   "sku": "CR50501",
+   "at": "2026-06-01 09:30:00",
+   "price": 199,
+   "reason": "Listed price when this order was placed"
+  },
+  {
+   "sku": "CR50501",
+   "at": "2026-06-02 11:00:00",
+   "price": 199,
+   "reason": "Listed price when this order was placed"
+  },
+  {
+   "sku": "CR50501",
+   "at": "2026-06-03 15:00:00",
+   "price": 199,
+   "reason": "Listed price when this order was placed"
+  },
+  {
+   "sku": "CR60601",
+   "at": "2026-05-25 10:00:00",
+   "price": 599,
+   "reason": "Listed price when this order was placed"
+  },
+  {
+   "sku": "CR60601",
+   "at": "2026-06-01 20:00:00",
+   "price": 599,
+   "reason": "Listed price when this order was placed"
+  },
+  {
+   "sku": "CR70701",
+   "at": "2026-06-01 22:10:00",
+   "price": 169,
+   "reason": "Listed price when this order was placed"
+  },
+  {
+   "sku": "CR80801",
+   "at": "2026-05-20 20:00:00",
+   "price": 329,
+   "reason": "Listed price when this order was placed"
+  },
+  {
+   "sku": "CR80801",
+   "at": "2026-06-05 10:00:00",
+   "price": 329,
+   "reason": "Listed price when this order was placed"
+  },
+  {
+   "sku": "CR80801",
+   "at": "2026-06-06 20:00:00",
+   "price": 329,
+   "reason": "Listed price when this order was placed"
+  },
+  {
+   "sku": "CR80801",
+   "at": "2026-06-07 12:00:00",
+   "price": 283,
+   "reason": "Promotion price (demo record)"
+  }
+ ],
+ "stock": [
+  {
+   "evidence_id": "DEMO-STK-435820",
+   "sku": "CR30301",
+   "name": "示例神经酰胺修护面霜50ml",
+   "warehouses": [
+    {
+     "warehouse": "华东一仓",
+     "city": "上海市",
+     "available": 40
+    },
+    {
+     "warehouse": "华南一仓",
+     "city": "广州市",
+     "available": 4
+    },
+    {
+     "warehouse": "华北一仓",
+     "city": "天津市",
+     "available": 8
+    }
+   ]
+  },
+  {
+   "evidence_id": "DEMO-STK-336855",
+   "sku": "CR40401",
+   "name": "示例舒缓补水面膜(10片)",
+   "warehouses": [
+    {
+     "warehouse": "华东一仓",
+     "city": "上海市",
+     "available": 45
+    },
+    {
+     "warehouse": "华南一仓",
+     "city": "广州市",
+     "available": 38
+    },
+    {
+     "warehouse": "华北一仓",
+     "city": "天津市",
+     "available": 16
+    }
+   ]
+  },
+  {
+   "evidence_id": "DEMO-STK-854266",
+   "sku": "CR10101",
+   "name": "示例丝绒唇釉 #01晚霞红",
+   "warehouses": [
+    {
+     "warehouse": "华东一仓",
+     "city": "上海市",
+     "available": 12
+    },
+    {
+     "warehouse": "华南一仓",
+     "city": "广州市",
+     "available": 59
+    },
+    {
+     "warehouse": "华北一仓",
+     "city": "天津市",
+     "available": 29
+    }
+   ]
+  },
+  {
+   "evidence_id": "DEMO-STK-677201",
+   "sku": "CR70701",
+   "name": "示例清爽防晒乳SPF50+ 50ml",
+   "warehouses": [
+    {
+     "warehouse": "华东一仓",
+     "city": "上海市",
+     "available": 0
+    },
+    {
+     "warehouse": "华南一仓",
+     "city": "广州市",
+     "available": 0
+    },
+    {
+     "warehouse": "华北一仓",
+     "city": "天津市",
+     "available": 0
+    }
+   ]
+  },
+  {
+   "evidence_id": "DEMO-STK-975829",
+   "sku": "CR80801",
+   "name": "示例玻尿酸保湿精华30ml",
+   "warehouses": [
+    {
+     "warehouse": "华东一仓",
+     "city": "上海市",
+     "available": 43
+    },
+    {
+     "warehouse": "华南一仓",
+     "city": "广州市",
+     "available": 55
+    },
+    {
+     "warehouse": "华北一仓",
+     "city": "天津市",
+     "available": 41
+    }
+   ]
+  },
+  {
+   "evidence_id": "DEMO-STK-501875",
+   "sku": "CR20201",
+   "name": "示例柔光粉底液30ml #N02象牙白",
+   "warehouses": [
+    {
+     "warehouse": "华东一仓",
+     "city": "上海市",
+     "available": 22
+    },
+    {
+     "warehouse": "华南一仓",
+     "city": "广州市",
+     "available": 30
+    },
+    {
+     "warehouse": "华北一仓",
+     "city": "天津市",
+     "available": 28
+    }
+   ]
+  },
+  {
+   "evidence_id": "DEMO-STK-956435",
+   "sku": "CR50501",
+   "name": "示例保湿眼霜15ml",
+   "warehouses": [
+    {
+     "warehouse": "华东一仓",
+     "city": "上海市",
+     "available": 28
+    },
+    {
+     "warehouse": "华南一仓",
+     "city": "广州市",
+     "available": 5
+    },
+    {
+     "warehouse": "华北一仓",
+     "city": "天津市",
+     "available": 18
+    }
+   ]
+  },
+  {
+   "evidence_id": "DEMO-STK-246053",
+   "sku": null,
+   "name": "示例眼霜小样5ml",
+   "warehouses": [
+    {
+     "warehouse": "华东一仓",
+     "city": "上海市",
+     "available": 0
+    },
+    {
+     "warehouse": "华南一仓",
+     "city": "广州市",
+     "available": 0
+    },
+    {
+     "warehouse": "华北一仓",
+     "city": "天津市",
+     "available": 0
+    }
+   ]
+  },
+  {
+   "evidence_id": "DEMO-STK-308249",
+   "sku": "CR60601",
+   "name": "示例焕颜礼盒(面霜50ml+精华30ml)",
+   "warehouses": [
+    {
+     "warehouse": "华东一仓",
+     "city": "上海市",
+     "available": 5
+    },
+    {
+     "warehouse": "华南一仓",
+     "city": "广州市",
+     "available": 30
+    },
+    {
+     "warehouse": "华北一仓",
+     "city": "天津市",
+     "available": 40
+    }
+   ]
+  },
+  {
+   "evidence_id": "DEMO-STK-352228",
+   "sku": "CR34001",
+   "name": "示例持妆妆前乳30ml",
+   "warehouses": [
+    {
+     "warehouse": "华东一仓",
+     "city": "上海市",
+     "available": 0
+    },
+    {
+     "warehouse": "华南一仓",
+     "city": "广州市",
+     "available": 0
+    },
+    {
+     "warehouse": "华北一仓",
+     "city": "天津市",
+     "available": 0
+    }
+   ]
+  },
+  {
+   "evidence_id": "DEMO-STK-710007",
+   "sku": "CR34002",
+   "name": "示例柔焦定妆散粉8g",
+   "warehouses": [
+    {
+     "warehouse": "华东一仓",
+     "city": "上海市",
+     "available": 0
+    },
+    {
+     "warehouse": "华南一仓",
+     "city": "广州市",
+     "available": 0
+    },
+    {
+     "warehouse": "华北一仓",
+     "city": "天津市",
+     "available": 0
+    }
+   ]
+  },
+  {
+   "evidence_id": "DEMO-STK-098634",
+   "sku": "CR34003",
+   "name": "示例持久定妆喷雾100ml",
+   "warehouses": [
+    {
+     "warehouse": "华东一仓",
+     "city": "上海市",
+     "available": 28
+    },
+    {
+     "warehouse": "华南一仓",
+     "city": "广州市",
+     "available": 57
+    },
+    {
+     "warehouse": "华北一仓",
+     "city": "天津市",
+     "available": 4
+    }
+   ]
+  },
+  {
+   "evidence_id": "DEMO-STK-303672",
+   "sku": "CR34004",
+   "name": "示例无痕遮瑕液6ml #01浅肤色",
+   "warehouses": [
+    {
+     "warehouse": "华东一仓",
+     "city": "上海市",
+     "available": 46
+    },
+    {
+     "warehouse": "华南一仓",
+     "city": "广州市",
+     "available": 45
+    },
+    {
+     "warehouse": "华北一仓",
+     "city": "天津市",
+     "available": 48
+    }
+   ]
+  },
+  {
+   "evidence_id": "DEMO-STK-379551",
+   "sku": "CR34005",
+   "name": "示例水润气垫粉底13g #N02自然色",
+   "warehouses": [
+    {
+     "warehouse": "华东一仓",
+     "city": "上海市",
+     "available": 50
+    },
+    {
+     "warehouse": "华南一仓",
+     "city": "广州市",
+     "available": 14
+    },
+    {
+     "warehouse": "华北一仓",
+     "city": "天津市",
+     "available": 15
+    }
+   ]
+  },
+  {
+   "evidence_id": "DEMO-STK-304744",
+   "sku": "CR34006",
+   "name": "示例柔雾腮红5g #02蜜桃粉",
+   "warehouses": [
+    {
+     "warehouse": "华东一仓",
+     "city": "上海市",
+     "available": 25
+    },
+    {
+     "warehouse": "华南一仓",
+     "city": "广州市",
+     "available": 40
+    },
+    {
+     "warehouse": "华北一仓",
+     "city": "天津市",
+     "available": 56
+    }
+   ]
+  },
+  {
+   "evidence_id": "DEMO-STK-217216",
+   "sku": "CR34007",
+   "name": "示例纤长防水睫毛膏8ml",
+   "warehouses": [
+    {
+     "warehouse": "华东一仓",
+     "city": "上海市",
+     "available": 38
+    },
+    {
+     "warehouse": "华南一仓",
+     "city": "广州市",
+     "available": 27
+    },
+    {
+     "warehouse": "华北一仓",
+     "city": "天津市",
+     "available": 57
+    }
+   ]
+  },
+  {
+   "evidence_id": "DEMO-STK-562508",
+   "sku": "CR34008",
+   "name": "示例极细防水眼线液笔 #01黑色",
+   "warehouses": [
+    {
+     "warehouse": "华东一仓",
+     "city": "上海市",
+     "available": 47
+    },
+    {
+     "warehouse": "华南一仓",
+     "city": "广州市",
+     "available": 49
+    },
+    {
+     "warehouse": "华北一仓",
+     "city": "天津市",
+     "available": 33
+    }
+   ]
+  },
+  {
+   "evidence_id": "DEMO-STK-859985",
+   "sku": "CR34009",
+   "name": "示例润泽口红3.5g #03豆沙色",
+   "warehouses": [
+    {
+     "warehouse": "华东一仓",
+     "city": "上海市",
+     "available": 1
+    },
+    {
+     "warehouse": "华南一仓",
+     "city": "广州市",
+     "available": 40
+    },
+    {
+     "warehouse": "华北一仓",
+     "city": "天津市",
+     "available": 29
+    }
+   ]
+  },
+  {
+   "evidence_id": "DEMO-STK-721643",
+   "sku": "CR34010",
+   "name": "示例滋润护唇膏4g",
+   "warehouses": [
+    {
+     "warehouse": "华东一仓",
+     "city": "上海市",
+     "available": 51
+    },
+    {
+     "warehouse": "华南一仓",
+     "city": "广州市",
+     "available": 58
+    },
+    {
+     "warehouse": "华北一仓",
+     "city": "天津市",
+     "available": 4
+    }
+   ]
+  },
+  {
+   "evidence_id": "DEMO-STK-488945",
+   "sku": "CR34011",
+   "name": "示例美妆蛋(2只装)",
+   "warehouses": [
+    {
+     "warehouse": "华东一仓",
+     "city": "上海市",
+     "available": 52
+    },
+    {
+     "warehouse": "华南一仓",
+     "city": "广州市",
+     "available": 23
+    },
+    {
+     "warehouse": "华北一仓",
+     "city": "天津市",
+     "available": 17
+    }
+   ]
+  },
+  {
+   "evidence_id": "DEMO-STK-350872",
+   "sku": "CR34012",
+   "name": "示例粉底刷",
+   "warehouses": [
+    {
+     "warehouse": "华东一仓",
+     "city": "上海市",
+     "available": 51
+    },
+    {
+     "warehouse": "华南一仓",
+     "city": "广州市",
+     "available": 26
+    },
+    {
+     "warehouse": "华北一仓",
+     "city": "天津市",
+     "available": 56
+    }
+   ]
+  },
+  {
+   "evidence_id": "DEMO-STK-822837",
+   "sku": "CR24001",
+   "name": "示例净透卸妆油150ml",
+   "warehouses": [
+    {
+     "warehouse": "华东一仓",
+     "city": "上海市",
+     "available": 17
+    },
+    {
+     "warehouse": "华南一仓",
+     "city": "广州市",
+     "available": 58
+    },
+    {
+     "warehouse": "华北一仓",
+     "city": "天津市",
+     "available": 14
+    }
+   ]
+  },
+  {
+   "evidence_id": "DEMO-STK-200629",
+   "sku": "CR24002",
+   "name": "示例眼唇卸妆液100ml",
+   "warehouses": [
+    {
+     "warehouse": "华东一仓",
+     "city": "上海市",
+     "available": 29
+    },
+    {
+     "warehouse": "华南一仓",
+     "city": "广州市",
+     "available": 55
+    },
+    {
+     "warehouse": "华北一仓",
+     "city": "天津市",
+     "available": 15
+    }
+   ]
+  },
+  {
+   "evidence_id": "DEMO-STK-645515",
+   "sku": "CR24003",
+   "name": "示例保湿爽肤水200ml",
+   "warehouses": [
+    {
+     "warehouse": "华东一仓",
+     "city": "上海市",
+     "available": 15
+    },
+    {
+     "warehouse": "华南一仓",
+     "city": "广州市",
+     "available": 24
+    },
+    {
+     "warehouse": "华北一仓",
+     "city": "天津市",
+     "available": 42
+    }
+   ]
+  },
+  {
+   "evidence_id": "DEMO-STK-743791",
+   "sku": "CR24004",
+   "name": "示例舒缓修护精华水150ml",
+   "warehouses": [
+    {
+     "warehouse": "华东一仓",
+     "city": "上海市",
+     "available": 34
+    },
+    {
+     "warehouse": "华南一仓",
+     "city": "广州市",
+     "available": 37
+    },
+    {
+     "warehouse": "华北一仓",
+     "city": "天津市",
+     "available": 2
+    }
+   ]
+  },
+  {
+   "evidence_id": "DEMO-STK-004516",
+   "sku": "CR24006",
+   "name": "示例清爽控油乳液100ml",
+   "warehouses": [
+    {
+     "warehouse": "华东一仓",
+     "city": "上海市",
+     "available": 0
+    },
+    {
+     "warehouse": "华南一仓",
+     "city": "广州市",
+     "available": 0
+    },
+    {
+     "warehouse": "华北一仓",
+     "city": "天津市",
+     "available": 0
+    }
+   ]
+  },
+  {
+   "evidence_id": "DEMO-STK-529352",
+   "sku": "CR24007",
+   "name": "示例水润保湿面霜50ml",
+   "warehouses": [
+    {
+     "warehouse": "华东一仓",
+     "city": "上海市",
+     "available": 24
+    },
+    {
+     "warehouse": "华南一仓",
+     "city": "广州市",
+     "available": 29
+    },
+    {
+     "warehouse": "华北一仓",
+     "city": "天津市",
+     "available": 7
+    }
+   ]
+  },
+  {
+   "evidence_id": "DEMO-STK-470692",
+   "sku": "CR24008",
+   "name": "示例紧致抗皱眼霜15ml",
+   "warehouses": [
+    {
+     "warehouse": "华东一仓",
+     "city": "上海市",
+     "available": 55
+    },
+    {
+     "warehouse": "华南一仓",
+     "city": "广州市",
+     "available": 20
+    },
+    {
+     "warehouse": "华北一仓",
+     "city": "天津市",
+     "available": 50
+    }
+   ]
+  },
+  {
+   "evidence_id": "DEMO-STK-092400",
+   "sku": "CR24009",
+   "name": "示例清洁泥膜100g",
+   "warehouses": [
+    {
+     "warehouse": "华东一仓",
+     "city": "上海市",
+     "available": 45
+    },
+    {
+     "warehouse": "华南一仓",
+     "city": "广州市",
+     "available": 36
+    },
+    {
+     "warehouse": "华北一仓",
+     "city": "天津市",
+     "available": 13
+    }
+   ]
+  },
+  {
+   "evidence_id": "DEMO-STK-385261",
+   "sku": "CR24010",
+   "name": "示例保湿睡眠面膜80ml",
+   "warehouses": [
+    {
+     "warehouse": "华东一仓",
+     "city": "上海市",
+     "available": 37
+    },
+    {
+     "warehouse": "华南一仓",
+     "city": "广州市",
+     "available": 35
+    },
+    {
+     "warehouse": "华北一仓",
+     "city": "天津市",
+     "available": 16
+    }
+   ]
+  },
+  {
+   "evidence_id": "DEMO-STK-607033",
+   "sku": "CR24011",
+   "name": "示例温和去角质啫喱100ml",
+   "warehouses": [
+    {
+     "warehouse": "华东一仓",
+     "city": "上海市",
+     "available": 19
+    },
+    {
+     "warehouse": "华南一仓",
+     "city": "广州市",
+     "available": 58
+    },
+    {
+     "warehouse": "华北一仓",
+     "city": "天津市",
+     "available": 59
+    }
+   ]
+  },
+  {
+   "evidence_id": "DEMO-STK-959197",
+   "sku": "CR24012",
+   "name": "示例身体乳250ml",
+   "warehouses": [
+    {
+     "warehouse": "华东一仓",
+     "city": "上海市",
+     "available": 4
+    },
+    {
+     "warehouse": "华南一仓",
+     "city": "广州市",
+     "available": 56
+    },
+    {
+     "warehouse": "华北一仓",
+     "city": "天津市",
+     "available": 44
+    }
+   ]
+  },
+  {
+   "evidence_id": "DEMO-STK-107937",
+   "sku": "CR24013",
+   "name": "示例护手霜50ml",
+   "warehouses": [
+    {
+     "warehouse": "华东一仓",
+     "city": "上海市",
+     "available": 48
+    },
+    {
+     "warehouse": "华南一仓",
+     "city": "广州市",
+     "available": 38
+    },
+    {
+     "warehouse": "华北一仓",
+     "city": "天津市",
+     "available": 2
+    }
+   ]
+  },
+  {
+   "evidence_id": "DEMO-STK-107446",
+   "sku": "CR25002",
+   "name": "示例轻薄防晒喷雾SPF30 120ml",
+   "warehouses": [
+    {
+     "warehouse": "华东一仓",
+     "city": "上海市",
+     "available": 43
+    },
+    {
+     "warehouse": "华南一仓",
+     "city": "广州市",
+     "available": 14
+    },
+    {
+     "warehouse": "华北一仓",
+     "city": "天津市",
+     "available": 54
+    }
+   ]
+  },
+  {
+   "evidence_id": "DEMO-STK-938809",
+   "sku": "CR25003",
+   "name": "示例晒后舒缓凝胶150ml",
+   "warehouses": [
+    {
+     "warehouse": "华东一仓",
+     "city": "上海市",
+     "available": 0
+    },
+    {
+     "warehouse": "华南一仓",
+     "city": "广州市",
+     "available": 0
+    },
+    {
+     "warehouse": "华北一仓",
+     "city": "天津市",
+     "available": 0
+    }
+   ]
+  },
+  {
+   "evidence_id": "DEMO-STK-654003",
+   "sku": "CR46001",
+   "name": "示例丰盈蓬松洗发水500ml",
+   "warehouses": [
+    {
+     "warehouse": "华东一仓",
+     "city": "上海市",
+     "available": 1
+    },
+    {
+     "warehouse": "华南一仓",
+     "city": "广州市",
+     "available": 19
+    },
+    {
+     "warehouse": "华北一仓",
+     "city": "天津市",
+     "available": 50
+    }
+   ]
+  },
+  {
+   "evidence_id": "DEMO-STK-080698",
+   "sku": "CR46002",
+   "name": "示例修护滋养洗发水500ml",
+   "warehouses": [
+    {
+     "warehouse": "华东一仓",
+     "city": "上海市",
+     "available": 8
+    },
+    {
+     "warehouse": "华南一仓",
+     "city": "广州市",
+     "available": 17
+    },
+    {
+     "warehouse": "华北一仓",
+     "city": "天津市",
+     "available": 52
+    }
+   ]
+  },
+  {
+   "evidence_id": "DEMO-STK-740612",
+   "sku": "CR46003",
+   "name": "示例轻盈护发素500ml",
+   "warehouses": [
+    {
+     "warehouse": "华东一仓",
+     "city": "上海市",
+     "available": 41
+    },
+    {
+     "warehouse": "华南一仓",
+     "city": "广州市",
+     "available": 39
+    },
+    {
+     "warehouse": "华北一仓",
+     "city": "天津市",
+     "available": 25
+    }
+   ]
+  },
+  {
+   "evidence_id": "DEMO-STK-799099",
+   "sku": "CR46004",
+   "name": "示例修护滋养护发素500ml",
+   "warehouses": [
+    {
+     "warehouse": "华东一仓",
+     "city": "上海市",
+     "available": 13
+    },
+    {
+     "warehouse": "华南一仓",
+     "city": "广州市",
+     "available": 0
+    },
+    {
+     "warehouse": "华北一仓",
+     "city": "天津市",
+     "available": 43
+    }
+   ]
+  },
+  {
+   "evidence_id": "DEMO-STK-028656",
+   "sku": "CR46005",
+   "name": "示例头皮净化磨砂膏200g",
+   "warehouses": [
+    {
+     "warehouse": "华东一仓",
+     "city": "上海市",
+     "available": 11
+    },
+    {
+     "warehouse": "华南一仓",
+     "city": "广州市",
+     "available": 45
+    },
+    {
+     "warehouse": "华北一仓",
+     "city": "天津市",
+     "available": 41
+    }
+   ]
+  },
+  {
+   "evidence_id": "DEMO-STK-407674",
+   "sku": "CR46006",
+   "name": "示例免洗护发喷雾150ml",
+   "warehouses": [
+    {
+     "warehouse": "华东一仓",
+     "city": "上海市",
+     "available": 24
+    },
+    {
+     "warehouse": "华南一仓",
+     "city": "广州市",
+     "available": 14
+    },
+    {
+     "warehouse": "华北一仓",
+     "city": "天津市",
+     "available": 44
+    }
+   ]
+  },
+  {
+   "evidence_id": "DEMO-STK-699355",
+   "sku": "CR46007",
+   "name": "示例蓬松造型喷雾120ml",
+   "warehouses": [
+    {
+     "warehouse": "华东一仓",
+     "city": "上海市",
+     "available": 3
+    },
+    {
+     "warehouse": "华南一仓",
+     "city": "广州市",
+     "available": 37
+    },
+    {
+     "warehouse": "华北一仓",
+     "city": "天津市",
+     "available": 21
+    }
+   ]
+  },
+  {
+   "evidence_id": "DEMO-STK-814007",
+   "sku": "CR50001",
+   "name": "示例白茶淡香水30ml",
+   "warehouses": [
+    {
+     "warehouse": "华东一仓",
+     "city": "上海市",
+     "available": 4
+    },
+    {
+     "warehouse": "华南一仓",
+     "city": "广州市",
+     "available": 37
+    },
+    {
+     "warehouse": "华北一仓",
+     "city": "天津市",
+     "available": 28
+    }
+   ]
+  },
+  {
+   "evidence_id": "DEMO-STK-375072",
+   "sku": "CR50002",
+   "name": "示例柑橘淡香水30ml",
+   "warehouses": [
+    {
+     "warehouse": "华东一仓",
+     "city": "上海市",
+     "available": 31
+    },
+    {
+     "warehouse": "华南一仓",
+     "city": "广州市",
+     "available": 42
+    },
+    {
+     "warehouse": "华北一仓",
+     "city": "天津市",
+     "available": 50
+    }
+   ]
+  },
+  {
+   "evidence_id": "DEMO-STK-883573",
+   "sku": "CR60001",
+   "name": "示例旅行洗护三件套(洗发水50ml+护发素50ml+发膜30ml)",
+   "warehouses": [
+    {
+     "warehouse": "华东一仓",
+     "city": "上海市",
+     "available": 2
+    },
+    {
+     "warehouse": "华南一仓",
+     "city": "广州市",
+     "available": 53
+    },
+    {
+     "warehouse": "华北一仓",
+     "city": "天津市",
+     "available": 46
+    }
+   ]
+  },
+  {
+   "evidence_id": "DEMO-STK-985908",
+   "sku": "CR60002",
+   "name": "示例彩妆入门礼盒(唇釉+眼影盘+眉笔)",
+   "warehouses": [
+    {
+     "warehouse": "华东一仓",
+     "city": "上海市",
+     "available": 0
+    },
+    {
+     "warehouse": "华南一仓",
+     "city": "广州市",
+     "available": 0
+    },
+    {
+     "warehouse": "华北一仓",
+     "city": "天津市",
+     "available": 0
+    }
+   ]
+  },
+  {
+   "evidence_id": "DEMO-STK-312341",
+   "sku": "CR60003",
+   "name": "示例化妆棉(100片)",
+   "warehouses": [
+    {
+     "warehouse": "华东一仓",
+     "city": "上海市",
+     "available": 0
+    },
+    {
+     "warehouse": "华南一仓",
+     "city": "广州市",
+     "available": 0
+    },
+    {
+     "warehouse": "华北一仓",
+     "city": "天津市",
+     "available": 0
+    }
+   ]
+  }
+ ]
+}

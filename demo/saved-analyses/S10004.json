@@ -1,0 +1,656 @@
+{
+ "schema": "analysis-reuse-v1",
+ "fingerprint": "cc4e77f877eb3998b5be141839464c13e94124ea711db703037f49b9068aad1d",
+ "saved_utc": "2026-11-29T08:15:07.683130+00:00",
+ "components": {
+  "schema": "analysis-reuse-v1",
+  "case_id": "S10004",
+  "cutoff_message_id": "S10004-M6",
+  "image_mode": "mapped",
+  "rag_enabled": false,
+  "review_enabled": false,
+  "model": "qwen3.7-plus",
+  "endpoint_sha256": "d90a3968a35616068cf253e66d722c12955d1940658b285b33966b2c545566f0",
+  "evidence_sha256": "844b97caf85d9b7a2d0bd33bd73d965cd99b06d002dc0f517c4e5ad78b61c751",
+  "images_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "retrieval_sha256": "1cb8113f1416dd961517e6287c94e7ec1bbc74d906fe7e3e831fb777ce63c3cf",
+  "prompt_sha256": "601aa9180b69fc68f9f12c5d2de0c5ec666f98c85d0d21adaa432808a70f4fac",
+  "pipeline_sha256": {
+   "backend.py": "2321d2fef4d7093e22f260420eb1c1620d822d495b7146d46386f27501c266f2",
+   "multimodal.py": "d73ad44f26a094de8096977261eb628358a4e5dbf98853dc4fea6b235526cb5e",
+   "knowledge.py": "4e77f5eab6554e051f3f15e8d51aef962c4bc8db17228c533dcef6594cd57ebf",
+   "priority_definitions.py": "780e911e803c0bad9abb1efd5805ebd2e8a4c0eab24c3062db085e86a0e60863",
+   "quality_guardrails.py": "188a347a94e367016c2ccce09f716940772b5d7169adfb4f0a76a6e5750e2412"
+  },
+  "workflow": "multi-agent-v2",
+  "grown_team_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "specialist_team_sha256": {
+   "specialists/generalist/knowledge.json": "7da4ac8c2f6601de3339df2b7b11d56e37ef76617aed7ae351d2cfde563da5ed",
+   "specialists/generalist/rules.md": "5c0311f500d5712dbfc5dfb437a2fd027fe9c88ada91ee73b4aa6e5d36c53634",
+   "specialists/health_safety/knowledge.json": "7d227ca4fc31c886cf71689e54bd847f4ea1d076b1aa1b9e0927e4d6d5378eab",
+   "specialists/health_safety/rules.md": "e18cc3812e725802967ac24f3ef9a5a20ebadf4e110502678d81795f78019bfc",
+   "specialists/logistics/knowledge.json": "6ee2d2a91f37eadec26ae7bce934fa74a5a9379241a767e4d9c0d16dfc424a31",
+   "specialists/logistics/rules.md": "82812b24f7f861c320e5f2c18c98e0bdf0bf4e7973f4b13791fbe3cbc8b4c47c",
+   "specialists/orders_membership/knowledge.json": "e24561e502f9f14b5a72b0067f8aefe6a6735e2662f3c02e5b8bd749904eb0a3",
+   "specialists/orders_membership/rules.md": "0c95984e18eb218b0e5a9b85650b98254eaff20aee425359b424738649ad80d7",
+   "specialists/product_advisor/knowledge.json": "e9da692b906474bcf69cf0c9ebd63b49524527b6c1dc2b897e827a0e844f8c2d",
+   "specialists/product_advisor/rules.md": "7ad1eff52464f67a86fcdcba0fa59bf626d8aa0fa51fc938d1f9af4a7b61dccb",
+   "specialists/refund/knowledge.json": "6a886836f5f7a237bf7f64710ed56d848e21f0f07398daf3d54e47d62468267a",
+   "specialists/refund/rules.md": "a6daa8fcf482a8f149a87a4151443f293d245a062e25ed843b004b6382bd3397",
+   "specialists/replacement/knowledge.json": "babccad0c0b0e8b3079760710a648192d11c935d4ca9dd8b0fd86e0ea06f76e7",
+   "specialists/replacement/rules.md": "a537bc435d2341bf783a2b067c9af380ce3a3c1814c698f30f0861838fdd3f35",
+   "specialists/returns/knowledge.json": "07e8440cacbdf99d7946597a24382857ed5da24ac15e46fe77761610b55d1af2",
+   "specialists/returns/rules.md": "e7c28d8d3f663d449d7d366e36af8ca52dea198fed59e2583f82913172591470",
+   "specialists/roster.json": "d63f19df44c08d73a952c770341c2f2019adc53227c7c1f597506992c619eba8",
+   "demo/business_records.json": "22c1660cad4131b611dc51dfc47cb12095651a235ddf647b4d771222de22d69f",
+   "knowledge/sample_policy.json": "1302f4b2602d436706b08986415f8015904fc6eea4985dfbfd356c52cfc1a5b0",
+   "knowledge/sources.json": "e7c9e2f681c6f0aa3dd186505e54d65c3e0d5711e05394100271d0ab109309de",
+   "scripts/specialist_team.py": "127d71090f2332f405d80a9612526e15bfe92719fc448c7e1bebf86cee83c622",
+   "scripts/specialist_tools_server.py": "d7e9ab57418270d81ee99e95192eea3aaea75812595a7ef1dbafc2eaa052f807",
+   "scripts/business_records.py": "07930ddea27811a520ff8add6360553ca66843be6cdd60b3f52f0a40c0bb9507",
+   "scripts/agent_workflow.py": "84e8b43b1dbc3c3350841cf601d3a57211d230eb99379a66941e269f8b7bb4c9",
+   "scripts/prepared_actions.py": "b38967fed3343bf48445916c230eea422d1223887adf43ba07b0e4b1af86cec9",
+   "scripts/reply_memory.py": "986f19129c4d11b7e507ef4f28db460bafcb515bc5bcece6629a980199fd4e8b",
+   "scripts/team_growth.py": "ee937b9914ddb6b454f59efff7144cb2cf50dabb131867e15f68589b3cc6718e"
+  }
+ },
+ "result": {
+  "case_id": "S10004",
+  "cutoff_message_id": "S10004-M6",
+  "cutoff_time": "2026-06-05 14:10:02",
+  "model": "qwen3.7-plus",
+  "analysis": {
+   "customer_concern": "客户反馈订单收到的唇釉色号与购买不符（买#01收到#05），询问能否换货，并希望尽快收到正确商品。",
+   "intent": {
+    "label": "错发商品换货咨询",
+    "explanation": "客户明确指出收到的商品色号错误，并询问是否可以换货，属于售后换货需求。",
+    "evidence_ids": [
+     "S10004-M1",
+     "S10004-M2"
+    ]
+   },
+   "emotion": {
+    "label": "medium",
+    "intensity": "medium",
+    "explanation": "客户表示“我等着用”，显示出对时效的急切和因发错货带来的不便产生的轻微焦虑。",
+    "evidence_ids": [
+     "S10004-M6"
+    ]
+   },
+   "outstanding_issue": "客服此前回复“为您登记换货，请您稍等”，但未说明具体流程。根据政策KB-POL-03，错发换货需遵循“先退后换”流程，即需客户先寄回错误商品，仓库验收后再发出新商品。目前需向客户澄清此流程，避免客户误以为会直接补发。",
+   "potential_risk": {
+    "level": "low",
+    "triggers": [],
+    "explanation": "常规错发售后问题，无健康风险或重大财务争议信号。",
+    "evidence_ids": []
+   },
+   "suggested_action": {
+    "steps": [
+     "核对工单BH7400100041的状态及备注，确认是否已记录为“待退货”或“待处理”。",
+     "查看客户在S10004-M4中提到的照片（若系统可见），确认外盒标签确实为#05。",
+     "联系客户，致歉并说明公司“先退后换”的政策流程，提供退货地址及运费承担说明（因错发由店铺承担）。",
+     "告知客户一旦仓库收到退回商品并验收无误，将立即安排发出正确的#01晚霞红，并提供新运单号。",
+     "跟进物流DEMO-TRK-7300110004000000001，确认原包裹签收状态，作为后续可能的核查依据。"
+    ],
+    "verification_needed": [
+     "核实KB-POL-03政策在当前案例中的具体执行细节（如是否必须退回原包装、运费支付方式）。",
+     "确认库存DEMO-STK-854266中#01晚霞红的实时可用量，确保换货发出时有货。"
+    ]
+   },
+   "draft_reply": "朱y**您好，非常抱歉发错了色号，给您添麻烦了。您提到的照片我这边暂时没有看到，麻烦您再发一次。关于换货，根据公司规定，我们需要您先将收到的#05珊瑚橘寄回，仓库检查无误后会立即为您发出正确的#01晚霞红。因为是我们的失误，退回的运费由我们承担。我会马上把退货地址和注意事项发给您，麻烦您配合一下，我们会尽快为您处理。",
+   "evidence": [
+    {
+     "id": "7300110004000000001",
+     "supports": "订单显示购买的是示例丝绒唇釉 #01晚霞红。"
+    },
+    {
+     "id": "S10004-M1",
+     "supports": "客户反馈收到的是#05珊瑚橘。"
+    },
+    {
+     "id": "S10004-M4",
+     "supports": "客户称已提供外盒照片证明色号为#05。"
+    },
+    {
+     "id": "KB-POL-03",
+     "supports": "错发商品适用“先退后换”流程，店铺收到退回商品并检查无误后再发出新商品。"
+    },
+    {
+     "id": "KB-POL-05",
+     "supports": "因质量问题或错发导致的退换，运费由店铺承担。"
+    },
+    {
+     "id": "DEMO-STK-854266",
+     "supports": "#01晚霞红当前库存充足。"
+    }
+   ],
+   "missing_information": [],
+   "safety_notes": [],
+   "service_priority": {
+    "level": "medium",
+    "explanation": "客户明确表达“等着用”，存在时效诉求，且涉及错发商品的逆向物流流程，需要人工介入解释政策并引导操作",
+    "evidence_ids": [
+     "S10004-M6"
+    ]
+   }
+  },
+  "learning": {
+   "examples": [],
+   "corrections": {
+    "staff_removed": [],
+    "staff_added": []
+   }
+  },
+  "workflow": {
+   "id": "multi-agent-v2",
+   "framework": "Qwen-Agent",
+   "routing": {
+    "specialists": [
+     {
+      "id": "replacement",
+      "reason": "The customer received the wrong shade (#05 instead of #01) and requested an exchange. A replacement ticket has already been created, so the specialist needs to manage the resend process.",
+      "added_by": "orchestrator",
+      "evidence_ids": [
+       "S10004-M1",
+       "S10004-M2",
+       "S10004-M4",
+       "S10004-M6",
+       "BH740010000041"
+      ],
+      "effort": "medium",
+      "words": []
+     }
+    ],
+    "notes": []
+   },
+   "specialists": [
+    {
+     "id": "replacement",
+     "name": "Replacement specialist",
+     "name_zh": "补发换货专员",
+     "task": "Verify the replacement ticket BH740010000041 is active for order 7300110004000000001, confirm the correct shade #01 is being sent, and provide the new tracking number to the customer.",
+     "issue_type": "错发色号换货",
+     "tools_called": [
+      {
+       "tool": "get_fulfilment_record",
+       "arguments": "{\"order_id\": \"7300110004000000001\"}"
+      },
+      {
+       "tool": "get_tracking",
+       "arguments": "{\"order_id\": \"7300110004000000001\"}"
+      },
+      {
+       "tool": "get_product_info",
+       "arguments": "{\"sku_or_name\": \"CR10101\"}"
+      },
+      {
+       "tool": "get_stock",
+       "arguments": "{\"sku_or_name\": \"CR10101\"}"
+      },
+      {
+       "tool": "lookup_policy",
+       "arguments": "{\"query\": \"错发 换货\"}"
+      },
+      {
+       "tool": "get_customer_history",
+       "arguments": "{}"
+      },
+      {
+       "tool": "get_related_products",
+       "arguments": "{\"sku_or_name\": \"CR10101\"}"
+      }
+     ],
+     "tool_results": [
+      {
+       "tool": "get_fulfilment_record",
+       "arguments": "{\"order_id\": \"7300110004000000001\"}",
+       "result": {
+        "evidence_id": "DEMO-FUL-7300110004000000001",
+        "order_id": "7300110004000000001",
+        "warehouse": "华南一仓",
+        "warehouse_city": "广州市",
+        "packed_at": "2026-06-01 13:20:00",
+        "dispatch_weight_g": 810,
+        "lines": [
+         {
+          "line": "item",
+          "sku": "CR10101",
+          "name": "示例丝绒唇釉 #01晚霞红",
+          "ordered": 1,
+          "scanned": 1,
+          "scan_check": "Scanned SKU differs from the order line; the scanned SKU is not recorded.",
+          "batch_code": "2511F64",
+          "made_on": "2025-11-13",
+          "best_before": "2028-11-12"
+         }
+        ],
+        "notes": [],
+        "found": true,
+        "limits": "Shows what the warehouse scanned at packing. It does not show what the customer received or who is at fault.",
+        "synthetic": true,
+        "source": "ClearReply demo business system (synthetic)"
+       }
+      },
+      {
+       "tool": "get_tracking",
+       "arguments": "{\"order_id\": \"7300110004000000001\"}",
+       "result": {
+        "evidence_id": "DEMO-TRK-7300110004000000001",
+        "order_id": "7300110004000000001",
+        "carrier": "圆通快递",
+        "waybill": "YT1410004000001",
+        "found": true,
+        "events": [
+         {
+          "status": "已揽收",
+          "at": "2026-06-01 18:20:00",
+          "location": "广州市"
+         },
+         {
+          "status": "运输中",
+          "at": "2026-06-02 12:20:00",
+          "location": "江苏省转运中心"
+         },
+         {
+          "status": "派送中",
+          "at": "2026-06-03 16:20:00",
+          "location": "南京市"
+         },
+         {
+          "status": "已签收",
+          "at": "2026-06-03 22:20:00",
+          "location": "南京市",
+          "signed_by": "收件人本人"
+         }
+        ],
+        "hours_since_last_event": null,
+        "limits": "Courier events only. A signed status does not prove the customer received the parcel.",
+        "synthetic": true,
+        "source": "ClearReply demo business system (synthetic)"
+       }
+      },
+      {
+       "tool": "get_product_info",
+       "arguments": "{\"sku_or_name\": \"CR10101\"}",
+       "result": {
+        "query": "CR10101",
+        "found": true,
+        "products": [
+         {
+          "evidence_id": "DEMO-PROD-CR10101",
+          "sku": "CR10101",
+          "name": "示例丝绒唇釉 #01晚霞红",
+          "category": "彩妆",
+          "step": "唇妆",
+          "used_with_steps": [
+           "唇部护理",
+           "卸妆"
+          ],
+          "tags": [],
+          "size": null,
+          "list_price": 159,
+          "ingredients": null,
+          "in_dataset_orders": true,
+          "note": "Sample catalogue for the fictional demo shop. Ingredient lists, efficacy and suitability claims are not provided; tags repeat words in the product name.",
+          "same_line": []
+         }
+        ],
+        "total_matches": 1,
+        "synthetic": true,
+        "source": "ClearReply demo business system (synthetic)"
+       }
+      },
+      {
+       "tool": "get_stock",
+       "arguments": "{\"sku_or_name\": \"CR10101\"}",
+       "result": {
+        "query": "CR10101",
+        "found": true,
+        "items": [
+         {
+          "evidence_id": "DEMO-STK-854266",
+          "sku": "CR10101",
+          "name": "示例丝绒唇釉 #01晚霞红",
+          "warehouses": [
+           {
+            "warehouse": null,
+            "city": null,
+            "available": null
+           },
+           {
+            "warehouse": null,
+            "city": null,
+            "available": null
+           },
+           {
+            "warehouse": null,
+            "city": null,
+            "available": null
+           }
+          ],
+          "total_available": 100
+         }
+        ],
+        "as_of": "2026-06-05 14:10:02",
+        "limits": "A demo snapshot. Stock is not reserved, and it does not mean a resend has been approved.",
+        "synthetic": true,
+        "source": "ClearReply demo business system (synthetic)"
+       }
+      },
+      {
+       "tool": "lookup_policy",
+       "arguments": "{\"query\": \"错发 换货\"}",
+       "result": {
+        "synthetic": false,
+        "source": "Team sample shop policy (行业通用参考, not L’Oréal official policy)",
+        "review_overdue": true,
+        "lines": [
+         {
+          "evidence_id": "KB-POL-03",
+          "topic": "退换货",
+          "title": "质量问题与错发",
+          "text": "收到的商品有质量问题或与订单不符的，可以联系客服申请退货或换货；客服核实时可能需要顾客提供照片。换货按“先退后换”办理：店铺收到退回的商品并检查无误后，再发出新商品。",
+          "tell_customer": true,
+          "staff_note": ""
+         }
+        ]
+       }
+      },
+      {
+       "tool": "get_customer_history",
+       "arguments": "{}",
+       "result": {
+        "synthetic": false,
+        "source": "Hackathon dataset conversations",
+        "match_rule": "Same masked nickname and delivery city. A masked nickname can belong to a different person: confirm before relying on it.",
+        "found": false,
+        "conversations": []
+       }
+      },
+      {
+       "tool": "get_related_products",
+       "arguments": "{\"sku_or_name\": \"CR10101\"}",
+       "result": {
+        "kind": "related_products",
+        "found": true,
+        "products": [
+         {
+          "evidence_id": "DEMO-PROD-CR34010",
+          "sku": "CR34010",
+          "name": "示例滋润护唇膏4g",
+          "category": "彩妆",
+          "step": "唇部护理",
+          "tags": [],
+          "list_price": 79,
+          "basis": "Used together with the product on this order",
+          "goes_with": "示例丝绒唇釉 #01晚霞红",
+          "stock": {
+           "evidence_id": "DEMO-STK-721643",
+           "available": 113
+          }
+         },
+         {
+          "evidence_id": "DEMO-PROD-CR24002",
+          "sku": "CR24002",
+          "name": "示例眼唇卸妆液100ml",
+          "category": "护肤",
+          "step": "卸妆",
+          "tags": [],
+          "list_price": 98,
+          "basis": "Used together with the product on this order",
+          "goes_with": "示例丝绒唇釉 #01晚霞红",
+          "stock": {
+           "evidence_id": "DEMO-STK-200629",
+           "available": 99
+          }
+         },
+         {
+          "evidence_id": "DEMO-PROD-CR24001",
+          "sku": "CR24001",
+          "name": "示例净透卸妆油150ml",
+          "category": "护肤",
+          "step": "卸妆",
+          "tags": [
+           "净透"
+          ],
+          "list_price": 168,
+          "basis": "Used together with the product on this order",
+          "goes_with": "示例丝绒唇釉 #01晚霞红",
+          "stock": {
+           "evidence_id": "DEMO-STK-822837",
+           "available": 89
+          }
+         }
+        ],
+        "as_of": "2026-06-05 14:10:02",
+        "customer": {
+         "orders_before": 1,
+         "categories": {
+          "彩妆": 1
+         },
+         "recent_products": [
+          "示例丝绒唇釉 #01晚霞红"
+         ]
+        },
+        "limits": "Matched by routine step, category, purchase history and stock only. The catalogue has no ingredient or skin-suitability data, so this is not skin advice. Demo records.",
+        "synthetic": true,
+        "source": "ClearReply demo business system (synthetic)"
+       }
+      }
+     ],
+     "tool_evidence_ids": [
+      "DEMO-FUL-7300110004000000001",
+      "DEMO-PROD-CR10101",
+      "DEMO-PROD-CR24001",
+      "DEMO-PROD-CR24002",
+      "DEMO-PROD-CR34010",
+      "DEMO-STK-200629",
+      "DEMO-STK-721643",
+      "DEMO-STK-822837",
+      "DEMO-STK-854266",
+      "DEMO-TRK-7300110004000000001",
+      "KB-POL-03"
+     ],
+     "needs_staff": true,
+     "urgent": false,
+     "checks_needed": [
+      "员工需查看客户提供的照片，确认收到的商品确为 #05珊瑚橘。",
+      "员工需向客户说明“先退后换”的具体操作流程，包括退货地址和注意事项。",
+      "员工需在收到客户退回的错误商品并验收合格后，安排发出正确的 #01晚霞红，并提供新的物流追踪号。"
+     ],
+     "wrapped_up": false,
+     "elapsed_seconds": 59.58,
+     "effort": "medium",
+     "lookup_budget": 8,
+     "search_rounds": 2,
+     "lookups_refused": 0,
+     "prepared_action": {
+      "proposal_id": "41a832beefadb40a12ae",
+      "case_id": "S10004",
+      "specialist": "replacement",
+      "type": "resend_request",
+      "name": "Resend or exchange request",
+      "name_zh": "补发或换货申请",
+      "team": "Warehouse team",
+      "team_zh": "仓库团队",
+      "summary": "客户收到错发色号 #05，申请换货为订单原定的 #01晚霞红。需执行“先退后换”流程：待客户寄回错发商品并经仓库验收无误后，发出正确的 #01晚霞红 (SKU: CR10101)。当前库存充足。",
+      "evidence_ids": [
+       "S10004-M1",
+       "S10004-M4",
+       "KB-POL-03",
+       "DEMO-STK-854266",
+       "7300110004000000001"
+      ],
+      "added_by": "specialist",
+      "synthetic": true,
+      "status": "awaiting_staff_approval"
+     },
+     "follow_up": {
+      "sku": "CR34010",
+      "name": "示例滋润护唇膏4g",
+      "list_price": 79,
+      "available": 113,
+      "basis": "Used together with the product on this order",
+      "reason": "该产品是唇部护理步骤，与客户购买的示例丝绒唇釉 #01晚霞红搭配使用。",
+      "reply_sentence": "在处理完换货事宜后，如果您有兴趣，可以了解一下示例滋润护唇膏4g，它常与示例丝绒唇釉 #01晚霞红搭配使用。",
+      "standard_wording": false,
+      "evidence_ids": [
+       "DEMO-PROD-CR34010",
+       "DEMO-STK-721643"
+      ]
+     },
+     "grown": false
+    }
+   ],
+   "growth": null,
+   "grown_before": null,
+   "calls": 6,
+   "human_review_required": true
+  },
+  "retrieval": {
+   "enabled": false,
+   "reason": "Baseline retrieval off"
+  },
+  "knowledge_sources": [],
+  "review": {
+   "passes": 6,
+   "method": "Orchestrator + specialists (Qwen-Agent) + combine; code guardrails; staff review required",
+   "guardrails": {
+    "applied": [
+     "Removed hypothetical predictions from the service priority explanation; level unchanged.",
+     "Added a sentence saying the 照片 the customer mentioned is not in the record."
+    ],
+    "before_guardrails": {
+     "customer_concern": "客户反馈订单收到的唇釉色号与购买不符（买#01收到#05），询问能否换货，并希望尽快收到正确商品。",
+     "intent": {
+      "label": "错发商品换货咨询",
+      "explanation": "客户明确指出收到的商品色号错误，并询问是否可以换货，属于售后换货需求。",
+      "evidence_ids": [
+       "S10004-M1",
+       "S10004-M2"
+      ]
+     },
+     "emotion": {
+      "label": "medium",
+      "intensity": "medium",
+      "explanation": "客户表示“我等着用”，显示出对时效的急切和因发错货带来的不便产生的轻微焦虑。",
+      "evidence_ids": [
+       "S10004-M6"
+      ]
+     },
+     "outstanding_issue": "客服此前回复“为您登记换货，请您稍等”，但未说明具体流程。根据政策KB-POL-03，错发换货需遵循“先退后换”流程，即需客户先寄回错误商品，仓库验收后再发出新商品。目前需向客户澄清此流程，避免客户误以为会直接补发。",
+     "potential_risk": {
+      "level": "low",
+      "triggers": [],
+      "explanation": "常规错发售后问题，无健康风险或重大财务争议信号。",
+      "evidence_ids": []
+     },
+     "suggested_action": {
+      "steps": [
+       "核对工单BH7400100041的状态及备注，确认是否已记录为“待退货”或“待处理”。",
+       "查看客户在S10004-M4中提到的照片（若系统可见），确认外盒标签确实为#05。",
+       "联系客户，致歉并说明公司“先退后换”的政策流程，提供退货地址及运费承担说明（因错发由店铺承担）。",
+       "告知客户一旦仓库收到退回商品并验收无误，将立即安排发出正确的#01晚霞红，并提供新运单号。",
+       "跟进物流DEMO-TRK-7300110004000000001，确认原包裹签收状态，作为后续可能的核查依据。"
+      ],
+      "verification_needed": [
+       "核实KB-POL-03政策在当前案例中的具体执行细节（如是否必须退回原包装、运费支付方式）。",
+       "确认库存DEMO-STK-854266中#01晚霞红的实时可用量，确保换货发出时有货。"
+      ]
+     },
+     "draft_reply": "朱y**您好，非常抱歉发错了色号，给您添麻烦了。关于换货，根据公司规定，我们需要您先将收到的#05珊瑚橘寄回，仓库检查无误后会立即为您发出正确的#01晚霞红。因为是我们的失误，退回的运费由我们承担。我会马上把退货地址和注意事项发给您，麻烦您配合一下，我们会尽快为您处理。",
+     "evidence": [
+      {
+       "id": "7300110004000000001",
+       "supports": "订单显示购买的是示例丝绒唇釉 #01晚霞红。"
+      },
+      {
+       "id": "S10004-M1",
+       "supports": "客户反馈收到的是#05珊瑚橘。"
+      },
+      {
+       "id": "S10004-M4",
+       "supports": "客户称已提供外盒照片证明色号为#05。"
+      },
+      {
+       "id": "KB-POL-03",
+       "supports": "错发商品适用“先退后换”流程，店铺收到退回商品并检查无误后再发出新商品。"
+      },
+      {
+       "id": "KB-POL-05",
+       "supports": "因质量问题或错发导致的退换，运费由店铺承担。"
+      },
+      {
+       "id": "DEMO-STK-854266",
+       "supports": "#01晚霞红当前库存充足。"
+      }
+     ],
+     "missing_information": [],
+     "safety_notes": [],
+     "service_priority": {
+      "level": "medium",
+      "explanation": "客户明确表达“等着用”，存在时效诉求，且涉及错发商品的逆向物流流程，需要人工介入解释政策并引导操作，避免误解升级。",
+      "evidence_ids": [
+       "S10004-M6"
+      ]
+     }
+    },
+    "warnings": [
+     "Human review: the reply admits fault (因为是我们的失误) before the records confirm what happened."
+    ]
+   }
+  },
+  "validation_warnings": [
+   "Human review: the reply admits fault (因为是我们的失误) before the records confirm what happened."
+  ],
+  "visible_evidence_ids": [
+   "7300110004000000001",
+   "BH740010000041",
+   "DEMO-FUL-7300110004000000001",
+   "DEMO-PROD-CR10101",
+   "DEMO-PROD-CR24001",
+   "DEMO-PROD-CR24002",
+   "DEMO-PROD-CR34010",
+   "DEMO-STK-200629",
+   "DEMO-STK-721643",
+   "DEMO-STK-822837",
+   "DEMO-STK-854266",
+   "DEMO-TRK-7300110004000000001",
+   "KB-CN-CPL-24",
+   "KB-CN-CPL-52",
+   "KB-CN-CPLIR-PROMISE",
+   "KB-CN-PROMOTION",
+   "KB-POL-03",
+   "KB-POL-05",
+   "KB-POL-11",
+   "KB-POL-17",
+   "KB-POL-18",
+   "S10004-M1",
+   "S10004-M2",
+   "S10004-M3",
+   "S10004-M4",
+   "S10004-M5",
+   "S10004-M6"
+  ],
+  "data_limitations": [
+   "Records after the cutoff are intentionally excluded.",
+   "Scenario labels are intentionally excluded because they reveal the answer.",
+   "Workbook status fields are final snapshots and are excluded from replay.",
+   "Order fields are conservatively limited to purchase facts; ticket fields to creation identifiers because field-level history is unavailable.",
+   "Historical agent replies are examples, not approved company policy.",
+   "No approved policy or product-ingredient knowledge base is supplied yet.",
+   "DEMO- records come from a synthetic demo business system, not L’Oréal systems.",
+   "HIST- records are earlier conversations matched by masked nickname and city; confirm it is the same customer.",
+   "KB-POL lines are the team sample policy (行业通用参考), not L’Oréal official policy."
+  ],
+  "images_sent": [],
+  "usage": {
+   "complete": true,
+   "input_tokens": 36762,
+   "output_tokens": 4639,
+   "total_tokens": 41401
+  },
+  "run_id": "20261129T081344Z-9a0e748740",
+  "elapsed_seconds": 83.4
+ }
+}

@@ -1,0 +1,70 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environment
+loreal/
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# VS Code/local settings
+.vscode/
+*.code-workspace
+
+# Local backups
+.backups/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary archives
+*.zip
+
+# Local evaluation traces (contain conversation evidence)
+/evaluation/runs/
+
+# Independent staff UI practice logs
+/staff-practice-runs/
+
+# Saved workstation results for reuse (contain conversation evidence)
+/analysis-reuse/
+
+# Practice logs from the normal workstation (contain conversation evidence)
+/workstation-runs/
+
+# Follow-up board records (staff notes about customers)
+/followups/
+
+# Experimental traces may contain customer data
+/multi-agent-runs/
+
+# Local synthetic approvals, ticket receipts and MCP traces
+/demo-runtime/
+
+# Approved replies saved for learning (contain conversation evidence)
+/reply-memory/
+
+# Growing specialist team: counted questions and grown specialists (contain conversation text)
+/team-growth/
+/pattern-watch/
+
+# demo-start/ is kept in the repository: it is the starting state that 重置演示 restores and a fresh copy starts from
+
+# Front-end build tools (npm install)
+node_modules/
+
+# Local tool settings
+.claude/
+
+# Created by the Qwen-Agent library at run time
+/workspace/

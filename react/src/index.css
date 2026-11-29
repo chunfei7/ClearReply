@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+/* ClearReply's own look on top of the shadcn-style parts: black, warm paper, gold; serif headings; tight corners. */
+@theme {
+  --color-ink: #161616;
+  --color-night: #0b0b0b;
+  --color-paper: #f7f5f1;
+  --color-card: #ffffff;
+  --color-soft: #f1ece4;
+  --color-edge: #d3c9ba;
+  --color-line: #e7e1d8;
+  --color-mute: #5c5446;
+  --color-faint: #726a5c;
+  --color-gold: #b08d57;
+  --color-goldink: #7d5a17;
+  --color-ok: #1d6b3a;
+  --color-okbg: #e8f4ec;
+  --color-warn: #7d5a17;
+  --color-warnbg: #fff4d9;
+  --color-bad: #8b3f35;
+  --color-badbg: #fde9e6;
+  --font-sans: "Segoe UI", "Microsoft YaHei", system-ui, sans-serif;
+  --font-display: "Bodoni MT", "Didot", "STZhongsong", Georgia, serif;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+}
+
+html, body, #root { height: 100%; }
+body { margin: 0; background: var(--color-paper); color: var(--color-ink); font-family: var(--font-sans); font-size: 14px; -webkit-font-smoothing: antialiased; caret-color: var(--color-goldink); }
+::selection { background: #ecd9ae; color: var(--color-ink); }
+textarea, input { accent-color: var(--color-ink); }
+/* touch: every control is at least 44 px tall to the finger, whatever it looks like */
+@media (pointer: coarse) { .tap { min-height: 44px; } }
+:focus-visible { outline: 3px solid #96763c; outline-offset: 2px; }
+/* a text box that sits inside a frame: the frame shows the focus, so the box itself draws none */
+.in-frame:focus-visible { outline: none; }
+button { cursor: pointer; }
+
+@keyframes rise { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+.rise { animation: rise .18s cubic-bezier(.16,1,.3,1) both; }
+@keyframes fold-down { from { height: 0; opacity: 0; } to { height: var(--radix-collapsible-content-height); opacity: 1; } }
+@keyframes fold-up { from { height: var(--radix-collapsible-content-height); opacity: 1; } to { height: 0; opacity: 0; } }
+.fold[data-state="open"] { animation: fold-down .2s cubic-bezier(.16,1,.3,1); overflow: hidden; }
+.fold[data-state="closed"] { animation: fold-up .18s ease-in; overflow: hidden; }
+@media (prefers-reduced-motion: reduce) { .rise, .fold { animation: none !important; } }

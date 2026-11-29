@@ -1,0 +1,22 @@
+{
+  "specialist": "returns",
+  "policy_lines": [
+    "KB-POL-01",
+    "KB-POL-02",
+    "KB-POL-03",
+    "KB-POL-04",
+    "KB-POL-16",
+    "KB-POL-21"
+  ],
+  "sources": [
+    "KB-CN-CPL-25",
+    "KB-CN-7DAY-MEASURES",
+    "KB-CN-7DAY-REFUND",
+    "KB-CN-CPLIR-REFUND",
+    "KB-CN-GUIDE-LOOKUP"
+  ],
+  "checklist": [
+    "Reason for return -> item condition (customer's words) -> existing records -> policy line -> what staff confirms."
+  ],
+  "note": "IDs resolve to knowledge/sample_policy.json and knowledge/sources.json, so the text has one source of truth."
+}

@@ -1,0 +1,13 @@
+{
+  "synthetic": true,
+  "version": "refund-demo-v1",
+  "notice": "Entirely fictional ClearReply demo data. Not L’Oreal records or policy.",
+  "cutoff": "2026-11-13T10:00:00+00:00",
+  "order_id": "DEMO-ORDER-001",
+  "customer_message": "我等了一周还没收到退款，能帮我查一下吗？",
+  "events": [
+    {"evidence_id":"DEMO-REFUND-001","order_id":"DEMO-ORDER-001","recorded_at":"2026-11-06T09:00:00+00:00","status":"submitted","refund_amount":"228.00","currency":"CNY"},
+    {"evidence_id":"DEMO-REFUND-002","order_id":"DEMO-ORDER-001","recorded_at":"2026-11-12T09:00:00+00:00","status":"pending_investigation","refund_amount":"228.00","currency":"CNY","note":"Mock refund service reports investigation pending; cause and arrival time unknown."},
+    {"evidence_id":"DEMO-REFUND-FUTURE","order_id":"DEMO-ORDER-001","recorded_at":"2026-11-14T09:00:00+00:00","status":"completed","refund_amount":"228.00","currency":"CNY"}
+  ]
+}

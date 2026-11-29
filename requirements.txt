@@ -1,0 +1,13 @@
+openpyxl==3.1.5
+openai>=1.109.0,<3
+python-dotenv>=1.0.1,<2
+
+# Official MCP SDK v1 API, tested with 1.30.0
+mcp==1.30.0
+
+# Specialist team (workflow multi-agent-v2), tested with Qwen-Agent 0.0.34.
+qwen-agent==0.0.34
+# Qwen-Agent 0.0.34 imports these at start-up without declaring them.
+numpy>=2,<3
+soundfile>=0.13,<1
+python-dateutil>=2.8,<5

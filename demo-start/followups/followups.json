@@ -1,0 +1,64 @@
+{
+  "items": [
+    {
+      "id": "cb76709533",
+      "case_id": "DEMO-WAIT-01",
+      "status": "in_progress",
+      "owner": "",
+      "reason": "退款申请已通过审核，等待退款到账。",
+      "ai_suggestion": null,
+      "evidence_ids": [],
+      "next_action": "",
+      "commitments": [],
+      "closing_note": "",
+      "created_utc": "2026-11-29T08:23:08+00:00",
+      "updated_utc": "2026-11-29T08:23:08+00:00",
+      "history": [
+        {
+          "at": "2026-11-29T08:23:08+00:00",
+          "change": "Added to follow-up board for the live demo"
+        }
+      ]
+    },
+    {
+      "id": "b71bbed5e8",
+      "case_id": "DEMO-WAIT-02",
+      "status": "in_progress",
+      "owner": "",
+      "reason": "包裹运输中，等待顾客签收。",
+      "ai_suggestion": null,
+      "evidence_ids": [],
+      "next_action": "",
+      "commitments": [],
+      "closing_note": "",
+      "created_utc": "2026-11-29T08:23:08+00:00",
+      "updated_utc": "2026-11-29T08:23:08+00:00",
+      "history": [
+        {
+          "at": "2026-11-29T08:23:08+00:00",
+          "change": "Added to follow-up board for the live demo"
+        }
+      ]
+    },
+    {
+      "id": "b105b4cca1",
+      "case_id": "DEMO-WAIT-03",
+      "owner": "",
+      "ai_suggestion": null,
+      "evidence_ids": [],
+      "next_action": "",
+      "commitments": [],
+      "created_utc": "2026-11-29T08:23:08+00:00",
+      "history": [
+        {
+          "at": "2026-11-29T08:23:08+00:00",
+          "change": "Added to follow-up board for the live demo"
+        }
+      ],
+      "status": "in_progress",
+      "closing_note": "",
+      "reason": "顾客对退款进度不满，会话结束时情绪没有恢复。",
+      "updated_utc": "2026-11-29T08:23:08+00:00"
+    }
+  ]
+}

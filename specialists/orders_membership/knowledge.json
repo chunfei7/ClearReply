@@ -1,0 +1,27 @@
+{
+  "specialist": "orders_membership",
+  "policy_lines": [
+    "KB-POL-13",
+    "KB-POL-14",
+    "KB-POL-15",
+    "KB-POL-16",
+    "KB-POL-19",
+    "KB-POL-20",
+    "KB-POL-22",
+    "KB-POL-23",
+    "KB-POL-24"
+  ],
+  "sources": [
+    "KB-CN-CIVIL-DEPOSIT",
+    "KB-CN-TAX-INVOICE",
+    "KB-CN-CPL-20-22",
+    "KB-CN-CPLIR-LIVESTREAM",
+    "KB-CN-ONLINE-TRADE",
+    "KB-CN-PROMOTION",
+    "KB-CN-PLATFORM-PRICE"
+  ],
+  "checklist": [
+    "Request -> order facts -> member record -> policy line -> what staff confirms."
+  ],
+  "note": "IDs resolve to knowledge/sample_policy.json and knowledge/sources.json, so the text has one source of truth."
+}
