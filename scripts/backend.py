@@ -982,7 +982,9 @@ class ServiceStudioHandler(SimpleHTTPRequestHandler):
                 self.send_json(HTTPStatus.OK, result)
                 return
             if urlparse(self.path).path == "/api/translate":
-                result = translate_texts(payload.get("texts"), qwen_config, OpenAI, ROOT)
+                # saved translations answer without a key; new text is one paid call, never in offline mode
+                result = translate_texts(payload.get("texts"), qwen_config, OpenAI, ROOT,
+                                         allow_paid=os.getenv("CLEARREPLY_LIVE_DRAFTS", "1") != "0")
                 self.send_json(HTTPStatus.OK, result)
                 return
             case_id = str(payload.get("case_id", "")).strip()

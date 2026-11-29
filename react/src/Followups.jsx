@@ -8,6 +8,7 @@ import { ArrowLeft, ArrowRight, Check, ChevronDown, Loader2, Plus, Search, Spark
 import { Badge, Button, Card, ScrollArea, cn } from './components/ui/parts.jsx';
 import { FU_KEYS, fuNext, fuReason, fuStatus, level, plain, post } from './lib/data.js';
 import { T, isDev, isEn } from './lib/ui.js';
+import { EnglishOf } from './lib/english.jsx';
 
 const DOT = { needs_review: 'bg-bad', in_progress: 'bg-[#d9a441]', resolved: 'bg-ok' };
 const LIMIT_H = 48;                                            // a follow-up waiting longer than this is overdue
@@ -258,6 +259,7 @@ export default function Followups({ cases, fu, onOpen, reloadFu }) {
                               <div className="mt-2 rounded-md border border-dashed border-gold bg-[#fffdf8] p-2">
                                 <p className="font-semibold">{T('回访顾客', 'Check back with the customer')}</p>
                                 <textarea value={ck[x.id] ?? CHECKIN_TEXT()} onChange={(e) => setCk({ ...ck, [x.id]: e.target.value })} rows={4} maxLength={300} aria-label={T('回访消息', 'Check-in message')} className="mt-1 w-full rounded-md border border-[#8f8778] bg-card p-2 text-sm leading-6" />
+                                <EnglishOf text={ck[x.id] ?? CHECKIN_TEXT()} />
                                 <div className="mt-2"><Button size="sm" variant="primary" onClick={() => sendCk(x)} disabled={!(ck[x.id] ?? CHECKIN_TEXT()).trim()}>{T('发送回访', 'Send check-in')}</Button></div>
                               </div>
                             )}
@@ -276,6 +278,7 @@ export default function Followups({ cases, fu, onOpen, reloadFu }) {
                               <div className="mt-2 rounded-md border border-dashed border-gold bg-[#fffdf8] p-2">
                                 <p className="font-semibold">{T('给顾客的进展同步 · 待批准', 'Update for the customer · waiting for approval')}</p>
                                 <textarea value={upd[x.id] ?? x.pending_update.text} onChange={(e) => setUpd({ ...upd, [x.id]: e.target.value })} rows={3} maxLength={300} aria-label={T('给顾客的进展同步', 'Update for the customer')} className="mt-1 w-full rounded-md border border-[#8f8778] bg-card p-2 text-sm leading-6" />
+                                <EnglishOf text={upd[x.id] ?? x.pending_update.text} />
                                 <div className="mt-2 flex gap-2"><Button size="sm" variant="primary" onClick={() => approve(x)}><Check className="h-4 w-4" />{T('批准', 'Approve')}</Button><Button size="sm" onClick={() => dismiss(x)}>{T('忽略', 'Dismiss')}</Button></div>
                               </div>
                             )}

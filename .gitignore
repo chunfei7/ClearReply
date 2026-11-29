@@ -58,6 +58,10 @@ Thumbs.db
 /team-growth/
 /pattern-watch/
 
+# English translations the site saves while you use it (the copy that ships is demo/translations.en.json)
+/data/translations.en.json
+/data/translations.en.tmp
+
 # demo-start/ is kept in the repository: it is the starting state that 重置演示 restores and a fresh copy starts from
 
 # Front-end build tools (npm install)

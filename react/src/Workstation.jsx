@@ -8,6 +8,7 @@ import { Badge, Button, Card, Fold, FoldContent, FoldTrigger, ScrollArea, Tabs, 
 import { D, HELD_OUT, plural, fuReason, fuStatus, getJSON, level, plain, post, riskGuide, riskName, riskTone, signals } from './lib/data.js';
 import { T, addReview, isDev, isEn, removeReview } from './lib/ui.js';
 import { FollowCard } from './FollowTab.jsx';
+import { EnglishOf } from './lib/english.jsx';
 import { Folds, Live, REPLAY_MS, Replay, ReplyCheck, SentTo, Split, tagInk, tagsFor } from './Checked.jsx';
 
 const IMAGE_CASES = new Set();   // chats with customer photos to preview (none in the public sample data)
@@ -398,6 +399,7 @@ function Assist({ c, ai, can, hints, cases, fu, onOpen, onNav, onApprove, approv
                 <label htmlFor="draft" className="block px-4 pt-3 text-sm text-faint">{T('回复草稿，可以直接修改', 'Reply draft, edit it freely')}</label>
                 <textarea id="draft" rows={7} value={draft} onChange={(e) => setDraft(e.target.value)} onKeyDown={(e) => { if ((e.ctrlKey || e.metaKey) && e.key === 'Enter') { e.preventDefault(); onApprove(draft); } }}
                   className="in-frame block w-full resize-y bg-transparent px-4 py-2 text-base leading-7" />
+                <EnglishOf text={draft} className="px-4 pb-2" />
                 {checks.length > 0 && (
                   <fieldset className="border-t border-line px-4 pb-2 pt-3">
                     <legend className="sr-only">{T('批准前请核对', 'Check before approving')}</legend>
