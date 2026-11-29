@@ -4,7 +4,7 @@
 
 ClearReply helps customer-service staff answer customers well, and makes sure no customer is forgotten.
 
-It was built by **Team ILoveSP** (Singapore Polytechnic) for the **2026 L'Oréal Beauty Tech Hackathon**, Track 1 (数据共情者 · Data Empathizer: AI that helps human customer service). We placed **9th of the 14 finalist teams** at the offline finals in Shanghai.
+It was built by **Team ILoveSP** (Singapore Polytechnic) for the **2026 L'Oréal Beauty Tech Hackathon**, Track 1 (数据共情者 · Data Empathizer: AI that helps human customer service). Out of **1,800 teams**, we were one of the **14 finalist teams** and placed **9th** at the offline finals in Shanghai.
 
 [![ClearReply demo video, 1 min 49 s: click to watch on Vimeo](docs/demo-video-preview.jpg)](https://vimeo.com/1251005881)
 
