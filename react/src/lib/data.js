@@ -8,12 +8,15 @@ export async function post(url, body, okText) {
   try {
     const r = await fetch(url, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
     const d = await r.json().catch(() => ({}));
-    if (!r.ok && r.status !== 409) { toast.error(T('没有完成', 'That did not go through'), { description: isDev() ? String(d.error || r.status).slice(0, 200) : why(r.status) }); return null; }
+    if (!r.ok && r.status !== 409) { toast.error(T('没有完成', 'That did not go through'), { description: isDev() ? String(d.error || r.status).slice(0, 200) : why(r.status, d.error) }); return null; }
     if (okText) toast.success(okText);
     return d;
   } catch (e) { toast.error(T('没有完成', 'That did not go through'), { description: isDev() ? String(e.message || e) : T('连不上服务，请检查网络后再试。', 'The service could not be reached. Check the connection and try again.') }); return null; }
 }
-const why = (status) => (status === 503 ? T('AI 服务现在不可用，没有产生费用。请稍后再试。', 'The AI service is not available right now and nothing was charged. Try again later.')
+// no API key set up yet: say so, instead of "try again later"
+const NO_KEY = /DASHSCOPE_|\.env|placeholder in DASHSCOPE/;
+const why = (status, error = '') => (NO_KEY.test(String(error)) ? T('还没有设置 AI Key：请在 .env 中填写阿里云百炼 API Key（见 SETUP.md）。没有产生费用。', 'No AI key is set up yet: add an Alibaba Cloud Model Studio API key to .env (see SETUP.md). Nothing was charged.')
+  : status === 503 ? T('AI 服务现在不可用，没有产生费用。请稍后再试。', 'The AI service is not available right now and nothing was charged. Try again later.')
   : status === 404 ? T('找不到这条记录，可能已被别人处理。请刷新后再看。', 'That record was not found; someone may have handled it. Refresh and look again.')
   : status === 400 ? T('这一步缺少必要的内容，请检查后再试。', 'Something needed for this step is missing. Check and try again.')
   : T('请稍后再试。', 'Try again in a moment.'));
