@@ -6,6 +6,7 @@ import { Fragment, useEffect, useMemo, useState } from 'react';
 import { AlertTriangle, Check, ChevronDown, Info } from 'lucide-react';
 import { Badge, Button, Fold, FoldContent, FoldTrigger, cn } from './components/ui/parts.jsx';
 import { lookups } from './lib/checked.js';
+import { EnglishOf } from './lib/english.jsx';
 import { checks } from './lib/replycheck.js';
 import { getJSON, plain, post } from './lib/data.js';
 import { T, isDev, isEn } from './lib/ui.js';
@@ -155,6 +156,7 @@ export function Folds({ result, chat, draft, setDraft }) {
                 <p className="text-faint">{p.added_by === 'fixed rule' ? T('由固定安全规则准备', 'Prepared by a fixed safety rule') : `${T('准备：', 'Prepared by ')}${who}`}{isDev() && (p.evidence_ids || []).length ? ` · ${p.evidence_ids.join(' ')}` : ''}</p>
                 <label className="sr-only" htmlFor={`act-${p.proposal_id}`}>{T('提交内容', 'Details to submit')}</label>
                 <textarea id={`act-${p.proposal_id}`} rows={3} maxLength={1500} disabled={!!done || busy === p.proposal_id} value={val} onChange={(e) => setText({ ...text, [p.proposal_id]: e.target.value })} className="mt-2 w-full resize-y rounded-md border border-[#8f8778] bg-card p-2 leading-6 disabled:border-line disabled:text-mute" />
+                <EnglishOf text={val} />
                 <div className="mt-2 flex flex-wrap items-center gap-3">
                   <Button size="sm" variant="primary" disabled={!!done || short || busy === p.proposal_id} onClick={() => approve(p)}><Check className="h-4 w-4" />{done ? T('模拟工单已创建', 'Mock ticket created') : busy === p.proposal_id ? T('正在创建…', 'Creating…') : T('批准并创建模拟工单', 'Approve and create mock ticket')}</Button>
                   <span role="status" className="text-faint">{done ? `${T('已创建', 'Created')}: ${done.ticket_id}` : short ? T('请至少输入 10 个字。', 'Enter at least 10 characters.') : T('仅为准备，尚未创建或发送，也未告知客户。', 'Prepared only. Nothing is created or sent, and the customer has not been told.')}</span>

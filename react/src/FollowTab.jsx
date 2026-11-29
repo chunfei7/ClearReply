@@ -6,6 +6,7 @@ import { ChevronDown } from 'lucide-react';
 import { Badge, Button, Card, Fold, FoldContent, FoldTrigger, cn } from './components/ui/parts.jsx';
 import { fuReason, fuStatus } from './lib/data.js';
 import { T, isEn } from './lib/ui.js';
+import { EnglishOf } from './lib/english.jsx';
 
 const ST = { needs_review: '待核查', in_progress: '进行中', resolved: '已完成' };
 const RULES = [
@@ -60,7 +61,7 @@ export function FollowCard({ x, moveFu, saveFu }) {
           <label className="block text-sm"><span className="mb-1 block text-faint">{T('负责人', 'Owner')}</span>
             <input value={owner} onChange={(e) => setOwner(e.target.value)} placeholder={T('未指定', 'Not set')} className={cn(field, 'h-9')} /></label>
           <label className="block text-sm"><span className="mb-1 block text-faint">{T('下一步（只是记录，不会自动执行）', 'Next step (a note only; nothing runs)')}</span>
-            <textarea value={next} onChange={(e) => setNext(e.target.value)} rows={2} className={cn(field, 'py-2 leading-6')} /></label>
+            <textarea value={next} onChange={(e) => setNext(e.target.value)} rows={2} className={cn(field, 'py-2 leading-6')} /><EnglishOf text={next} /></label>
           {changed && <Button size="sm" variant="primary" onClick={() => saveFu({ id: x.id, owner: owner.trim(), next_action: next.trim() }, T('已保存', 'Saved'))}>{T('保存', 'Save')}</Button>}
         </div>
       )}

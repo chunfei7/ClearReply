@@ -64,8 +64,13 @@ Then open **http://127.0.0.1:8768** in your browser. Keep the terminal open; pre
 | The reply check (moment 2) | AI-written progress updates |
 | The follow-up board, timers and automatic updates (moment 3) | Reading a customer's reply with AI (without a key, a keyword rule reads it) |
 | Customer alerts (moment 4) | |
+| **English content** for the sample shop (saved translations) | English for new text, such as a fresh analysis |
 
 To use the AI features, add an **Alibaba Cloud Model Studio** (阿里云百炼) API key: see [SETUP.md](SETUP.md).
+
+### Reading it in English
+
+Click **EN** (top right) for English menus, then **English** next to it: the Chinese chats, drafts, records and alerts show in English. This is machine translation (Qwen). The sample shop's translations come with the repo, so they are free and need no key. Text boxes keep the original Chinese, with the English underneath, because that text is what would be sent to the customer.
 
 ---
 
@@ -118,7 +123,7 @@ python scripts/generate_batch_register.py     # sample buyers per product batch
 python -m unittest discover -s tests
 ```
 
-456 tests, no AI calls. During the competition the full suite (about 520 tests) also ran against the confidential competition chats; the tests that quote those chats are not included here.
+468 tests, no AI calls. During the competition the full suite (about 520 tests) also ran against the confidential competition chats; the tests that quote those chats are not included here.
 
 ## Demo-only features
 

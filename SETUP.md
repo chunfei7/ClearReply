@@ -90,6 +90,7 @@ Open **http://127.0.0.1:8768** in your browser.
 | **跟进看板** (Follow-up board) | Every open case, its timer, automatic updates and customers who are not happy yet. |
 | **团队看板** (Team board) | For managers: customer alerts, the AI specialist team, new specialists to approve, reply review. |
 | **中文 / EN** | Switches the website language. |
+| **Original / English** (EN only) | Shows the Chinese chats, drafts, records and alerts in English (machine translation). Text boxes keep the original, with the English underneath. |
 
 ### Buttons for the demo
 
@@ -98,7 +99,7 @@ Open **http://127.0.0.1:8768** in your browser.
 
 ### Running without internet
 
-To stop the site from making AI calls by itself, start it like this. The reply check, timers, automatic updates and the check-in still work; a keyword rule reads the customer's reply instead of the AI:
+To stop the site from making AI calls by itself, start it like this. The reply check, timers, automatic updates and the check-in still work; a keyword rule reads the customer's reply instead of the AI, and English content uses saved translations only:
 
 ```powershell
 $env:CLEARREPLY_LIVE_DRAFTS = "0"; .venv\Scripts\python.exe scripts\backend.py --port 8768
@@ -137,8 +138,11 @@ For safety, ClearReply only listens on the machine it runs on. To use it on a cl
 | The reply check | **重新分析** (analyse again) |
 | The follow-up board, timers and automatic updates | Drafting a new AI specialist |
 | Customer alerts | AI-written progress updates and AI reading of a customer's reply |
+| English content for the sample shop (saved translations) | English content for new text (one call per batch of up to 25 texts) |
 
 Nothing is ever sent to a real customer, and no refund or order change is ever made.
+
+To ship translations the site saved while you used it (`data/translations.en.json`) with the repo, run `python scripts/translation.py save`: it copies them into `demo/translations.en.json`.
 
 ## Tests
 
@@ -146,7 +150,7 @@ Nothing is ever sent to a real customer, and no refund or order change is ever m
 python -m unittest discover -s tests
 ```
 
-456 tests. They use fake AI answers, so they cost nothing.
+468 tests. They use fake AI answers, so they cost nothing.
 
 ## Common problems
 
