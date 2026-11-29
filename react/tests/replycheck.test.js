@@ -35,3 +35,27 @@ test('a Chinese reply still names the issue in Chinese', () => {
   assert.equal(chip.level, 'ok');
   assert.match(chip.label, /退款/);
 });
+
+// Words inside other words must not count: "delivered" is not "red", "remember" is not "member".
+const skin = { messages: [{ 角色: '买家', message_text: '用了两次，脸颊泛红还刺痒' }] };
+const skinChip = (text) => checks(skin).warmthChips(text).find((c) => /issue|问题/.test(c.label));
+for (const reply of ['Your order was delivered yesterday.', 'We have ordered a new one for you.', 'I will switch you to our care team.', 'Please remember to keep the box.']) {
+  test(`"${reply}" does not name a redness or itching issue`, () => {
+    setLang('en');
+    assert.equal(skinChip(reply).level, 'info');
+  });
+}
+
+test('the whole English word still counts: "redness" and "itching"', () => {
+  setLang('en');
+  const chip = skinChip('Sorry about the redness and itching on your cheeks.');
+  assert.equal(chip.level, 'ok');
+  assert.match(chip.label, /redness/);
+});
+
+test('"genuinely" and "feel free" do not count as naming an authenticity or gift issue', () => {
+  setLang('en');
+  const gifts = { messages: [{ 角色: '买家', message_text: '赠品没收到，是正品吗' }] };
+  const chip = checks(gifts).warmthChips('I am genuinely sorry, feel free to ask.').find((c) => /issue|问题/.test(c.label));
+  assert.equal(chip.level, 'info');
+});

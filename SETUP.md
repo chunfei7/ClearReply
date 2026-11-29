@@ -152,7 +152,7 @@ python -m unittest discover -s tests
 
 468 tests. They use fake AI answers, so they cost nothing.
 
-The page's own reply checks have 3 tests too (needs Node.js 18 or newer): `cd react` then `npm test`.
+The page's own reply checks have 9 tests too (needs Node.js 18 or newer): `cd react` then `npm test`.
 
 ## Common problems
 
